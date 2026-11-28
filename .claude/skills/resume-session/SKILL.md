@@ -22,6 +22,9 @@ description: Retoma el proyecto en un chat nuevo. Lee CLAUDE.md, docs/PIPELINE_S
 3a. **Plan del martes 1-dic (pedido por el usuario el 28-nov, recordárselo SIEMPRE mientras siga pendiente):** primero la PRUEBA de la tarea
    diaria («lanza una ahora» → `fire_trigger`, medir el % de uso, y si va bien activarla); DESPUÉS implementar el **ciclo de aprendizaje
    completo** (medir → diagnosticar → decidir → experimentar → informe de los lunes; detalle en `docs/PIPELINE_STATE.md` §15, punto 0).
+   Después, también pedido el 28-nov («lo querré implementado»): **aprendizaje continuo en lo VISUAL** (animaciones/vídeo, no solo ideas)
+   y una **variante estética nueva** desde `referencias/estetica/tiktok-referencia-01.mov` (solo estética; ver `LEEME.md`).
+   **Dar al usuario la lista COMPLETA de todo lo pendiente** (él lo pidió), en este orden: prueba → ciclo de aprendizaje → visual → variante.
    Ya hecho el 28-nov: clave nueva de ElevenLabs operativa (saldo y voz probados).
 3c. **Mejoras pendientes que el usuario pidió recordar** (`docs/PIPELINE_STATE.md` §15, «Recordar al usuario»): mencionarlas en una línea al
    final del resumen mientras sigan pendientes: (1) limpieza de MP4 con una rama aparte que se vacía cada mes (necesita su permiso; urgente
