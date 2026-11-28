@@ -262,6 +262,7 @@
 
 ## 14. Pendiente y siguiente paso exacto
 000000000. **SIGUIENTE PASO EXACTO (martes 1-dic, tras las 07:00):** el usuario abre `/resume-session` → recordarle que la tarea diaria `trig_01LnEdK2H5uTmnoDDv9AAi9z` está pausada → si dice que sí, `update_trigger enabled=true` (y, si quiere, `fire_trigger` para estrenarla en el momento). Luego medir el % de uso de una ejecución. Pendientes de mejora: ver `docs/sessions/2026-11-28-04.md` → «Cierre definitivo».
+000000000. **LO SIGUIENTE (28-nov noche, sesión «Nueva API de ElevenLabs»; el usuario vuelve el MARTES 1-dic por la mañana, tras el reinicio de su uso a las 07:00):** (1) **PRUEBA de la tarea diaria**: el usuario dirá «lanza una ahora» → `fire_trigger trig_01LnEdK2H5uTmnoDDv9AAi9z` (sigue PAUSADA; no activarla antes para que no falle el domingo/lunes sin uso); medir el % de uso que gasta; si sale bien, activarla (`update_trigger enabled=true`). (2) **DESPUÉS**, implementar el **ciclo de aprendizaje completo** (§15 «Recordar al usuario», punto 0). ElevenLabs ya funciona (clave nueva con saldo).
 00000000. **Lo siguiente (final de la 28-04)**: (1) que el usuario fusione la PR #10; (2) tras el martes (reinicio de su uso de Claude), una orden manual «haz 2 vídeos y distribúyelos» para medir el gasto de uso; (3) con ese dato, crear la tarea programada diaria (ver `docs/sessions/2026-11-28-04.md`, «Automatización diaria»). Ideas listas para producir: atascos sin accidente, veces que verás a tus padres, parálisis del sueño (`ideas/rondas/2026-11-28-3ideas.md`). ElevenLabs: Creator 100k/mes, ~62k libres el 28-nov, ~1.400 por vídeo.
 0000000. **Lo siguiente (sesión 28-04)**: el usuario pedirá vídeos (sueltos o `/loteN`) → producir con el pipeline completo y **distribuir sin pedir OK** con `/distribuir` (`.claude/skills/distribuir/SKILL.md`): `publicacion.json` con su estilo, MP4 empujado, URL raw por hash (comprobar 200 y tamaño), un post por red (`createScheduledPost`, `isAiGenerated`/`isAiGeneratedContent`/`isAigc` = true; sin `videoCoverMilliseconds` en YouTube), `calendario.json` actualizado, verificación con `getScheduledPosts`, informe con tabla y enlaces. Tras el 2/3-dic: comprobar que los posts del 21 se publicaron.
 000000. **Lo siguiente (sesión 28-03)**: distribución con Metricool → `docs/DISTRIBUCION.md` §7 paso 3 (aplicar §5 con OK del usuario) y paso 4 (prueba controlada; el conector no puede borrar posts). No generar vídeos salvo que el usuario lo pida.
@@ -280,11 +281,16 @@
 
 ## 15. Decisiones que debe tomar el usuario
 - **Recordar al usuario (lo pidió el 28-nov; `/resume-session` lo menciona):**
+  0. **(Pedido el 28-nov noche; hacerlo el martes 1-dic DESPUÉS de la prueba de la tarea diaria) Ciclo de aprendizaje completo:**
+     (1) medir a diario en Metricool los vídeos con ≥ 72 h (vistas, tiempo medio visto/retención si existe, guardados, compartidos);
+     (2) diagnosticar dónde falla cada vídeo (gancho 0–3 s, medio, final, tema) y guardar el motivo; (3) convertir lo aprendido en reglas
+     concretas de ideas, guion, gancho, duración y texto de publicación (tope de cambios por semana, mínimo de muestra);
+     (4) experimentos: 1 de cada 2 vídeos prueba UNA variable nueva y se anota el resultado; (5) informe de los lunes
+     («aprendimos X → cambiamos Y → esta semana probamos Z»). Hoy solo existe la parte de elegir ideas (`ideas/aprendizaje.json`, Fase 1b).
   1. **Limpieza de MP4**: borrar de `main` no reduce el repo (el historial los guarda). Propuesta: los MP4 en una rama aparte (p. ej. `medios`)
      que se vacía y se recrea cada mes, porque Metricool ya guarda su copia al programar. Requiere su permiso explícito (borrar/recrear esa rama).
      A ~1,5 GB/mes con 2 vídeos al día, hacerlo antes de ~febrero 2027.
-  2. **Saldo real de ElevenLabs**: herramienta `tools/eleven_saldo.py` HECHA (28-nov); falta que el usuario ponga en el entorno una clave con
-     «User: Read» (si `tools/eleven_saldo.py` ya da el saldo, quitar este recordatorio).
+  2. ~~Saldo real de ElevenLabs~~: RESUELTO el 28-nov (la clave nueva lee el saldo con `tools/eleven_saldo.py`: 62.910 de 122.197 créditos, renovación 26-dic; voz probada con TTS: ok).
 - (28-04) Confirmar en la app de Metricool que ve los 3 posts del 21 (marca de `telocuentobro` y la misma cuenta que el conector); si la cuenta del conector no es la suya, reconectarlo y reprogramar. Unir `claude/confident-goodall-spemin` a `main` cuando quiera. Pendientes de `docs/DISTRIBUCION.md` §6: qué vídeos ya hechos (01–20) publicar y si alguno ya está subido a mano.
 - (28-03) Distribución (`docs/DISTRIBUCION.md` §6): declaración de IA por red; TikTok automático o manual tras la prueba; qué vídeos ya hechos (01–20) publicar primero y si alguno ya está subido a mano; aviso a suscriptores de YouTube; OK a los cambios del §5.
 - (28-02) Comando `/loteN` creado (skill `lote` + atajos `lote2`…`lote10`): úsalo para el próximo lote.
