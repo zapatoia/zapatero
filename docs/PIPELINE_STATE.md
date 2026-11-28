@@ -280,6 +280,12 @@
 
 ## 15. Decisiones que debe tomar el usuario
 - **Recordar al usuario (lo pidió el 28-nov; `/resume-session` lo menciona):**
+  0. **(Pedido el 28-nov noche; hacerlo el martes 1-dic DESPUÉS de la prueba de la tarea diaria) Ciclo de aprendizaje completo:**
+     (1) medir a diario en Metricool los vídeos con ≥ 72 h (vistas, tiempo medio visto/retención si existe, guardados, compartidos);
+     (2) diagnosticar dónde falla cada vídeo (gancho 0–3 s, medio, final, tema) y guardar el motivo; (3) convertir lo aprendido en reglas
+     concretas de ideas, guion, gancho, duración y texto de publicación (tope de cambios por semana, mínimo de muestra);
+     (4) experimentos: 1 de cada 2 vídeos prueba UNA variable nueva y se anota el resultado; (5) informe de los lunes
+     («aprendimos X → cambiamos Y → esta semana probamos Z»). Hoy solo existe la parte de elegir ideas (`ideas/aprendizaje.json`, Fase 1b).
   1. **Limpieza de MP4**: borrar de `main` no reduce el repo (el historial los guarda). Propuesta: los MP4 en una rama aparte (p. ej. `medios`)
      que se vacía y se recrea cada mes, porque Metricool ya guarda su copia al programar. Requiere su permiso explícito (borrar/recrear esa rama).
      A ~1,5 GB/mes con 2 vídeos al día, hacerlo antes de ~febrero 2027.
