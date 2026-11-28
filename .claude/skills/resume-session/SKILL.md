@@ -24,6 +24,9 @@ description: Retoma el proyecto en un chat nuevo. Lee CLAUDE.md, docs/PIPELINE_S
    completo** (medir → diagnosticar → decidir → experimentar → informe de los lunes; detalle en `docs/PIPELINE_STATE.md` §15, punto 0).
    Después, también pedido el 28-nov («lo querré implementado»): **aprendizaje continuo en lo VISUAL** (animaciones/vídeo, no solo ideas)
    y una **variante estética nueva** desde `referencias/estetica/tiktok-referencia-01.mov` (solo estética; ver `LEEME.md`).
+   **Antes de lanzar la prueba, PEDIR al usuario una captura de su pantalla «Uso» (y otra al terminar)**: Claude no puede leer el %;
+   con la diferencia se calcula el gasto semanal de un día de tarea. Si el límite de sesión (5 h) corta la ejecución → 1 vídeo por
+   ejecución, 2 ejecuciones al día.
    **Dar al usuario la lista COMPLETA de todo lo pendiente** (él lo pidió), en este orden: prueba → ciclo de aprendizaje → visual → variante.
    Ya hecho el 28-nov: clave nueva de ElevenLabs operativa (saldo y voz probados).
 3c. **Mejoras pendientes que el usuario pidió recordar** (`docs/PIPELINE_STATE.md` §15, «Recordar al usuario»): mencionarlas en una línea al
