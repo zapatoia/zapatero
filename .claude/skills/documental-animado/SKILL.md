@@ -187,8 +187,8 @@ Corrige y vuelve a revisar hasta que todo pase.
      fotograma 0 va sin subtítulo). Es igual en todos los vídeos: solo cambian el título y el dibujo. Título ≤ 6 palabras con gancho
      («¿POR QUÉ TE TIEMBLA EL OJO?»). **La primera escena deja su objeto o personaje principal por debajo de y≈560** (la placa ocupa
      y≈330–520) y bien visible en el recorte 3:4 del perfil (y 240–1680). Al distribuir, `portada_ms: 0`. Comprobar con `prueba 0`.
-  6. La entrega es `final/<proyecto>.mp4` (ya no hay `-v2`). La primera palabra sigue empezando en ≤ 0,3 s (mejor ≤ 0,1 s) para que el empalme
-     suene continuo; el `gancho_pantalla` sigue apareciendo en el fotograma 0.
+  6. La entrega es `final/<proyecto>.mp4` (ya no hay `-v2`). **La primera palabra empieza a 0,30 s exactos** (lo hace `voz_eleven.py` solo; `"margen_inicio"` lo cambia): Instagram y TikTok se
+     comen las primeras centésimas de audio y sin margen se perdía la primera letra («Te» → «e», 29-nov). La imagen se mueve desde el fotograma 0; el `gancho_pantalla` sigue apareciendo en el fotograma 0.
 **Del usuario (27 nov 2026)**
 - Voz: SIEMPRE su voz favorita de ElevenLabs, voice_id `851ejYcv2BoNPjrkw93G` (ya en `perfil.json → voz_id`). No cambiarla por cuenta propia.
 - Clave: la de su cuenta, en la variable de entorno `ELEVENLABS_API_KEY` de este servidor. No guardarla en archivos ni mostrarla. Es una clave restringida (sin permiso de leer voces, modelos ni saldo): `voz_ia.py` y `voz.py … saldo` dan 401; se ignora y se genera directamente; el coste se estima ≈1 crédito por carácter.

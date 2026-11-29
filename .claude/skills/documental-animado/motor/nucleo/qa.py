@@ -45,14 +45,15 @@ def _rms_db(x, ven=240):
     n = len(x) // ven; r = np.sqrt((x[:n * ven].reshape(n, ven) ** 2).mean(1)) + 1e-9; return 20 * np.log10(r)
 
 
-def voz_en_cuadro_0(voz_wav, video=None, palabras=None):
+def voz_en_cuadro_0(voz_wav, video=None, palabras=None, margen=0.0):
     """La voz arranca en el cuadro 0: energía ≥ −45 dB rel. al pico dentro de los primeros 33 ms de voz.wav y marca de 1.ª palabra ≤ 1 cuadro."""
     v = _leer_mono(voz_wav); pk = np.abs(v).max() + 1e-9; n = int(SR / FPS); db = 20 * np.log10(np.abs(v[:n]).max() / pk + 1e-9)
     prim = next((i for i, m in enumerate(np.abs(v)) if m > pk * .03), 0) / SR
     r = dict(onset_s=round(prim, 4), pico_cuadro0_db=round(float(db), 1), primera_palabra_s=palabras[0]["s"] if palabras else None)
     if video:
         a = _leer_mono(video); r["video_cuadro0_rms_db"] = round(float(_rms_db(a[:n]).max()), 1)
-    r["ok"] = prim <= 1 / FPS and (not palabras or palabras[0]["s"] <= 1 / FPS)
+    lim = margen + 1 / FPS; r["margen_s"] = margen                  # con margen (vídeos con bucle): la voz entra a ~0,30 s, a propósito
+    r["ok"] = prim <= lim and (not palabras or palabras[0]["s"] <= lim) and (margen == 0 or prim >= margen * .6)
     return r
 
 
@@ -140,7 +141,7 @@ def reporte(e, video):
     rep["contenido"] = contenido_prohibido(e.guion, leer_texto(plan) if plan.exists() else "")
     voz = e.proy / "voz.wav"
     if voz.exists() and e.palabras:
-        rep["voz_cuadro_0"] = voz_en_cuadro_0(voz, video, e.palabras)
+        rep["voz_cuadro_0"] = voz_en_cuadro_0(voz, video, e.palabras, float(e.guion.get("margen_inicio", .30 if e.guion.get("bucle") else 0)))
         rep["pausas"] = pausas_y_cierre(voz, e.palabras, e.fin_s)
         rep["palabras_completas"] = palabras_completas(voz, e.palabras)
         rep["literal_final"] = literal_final(e.proy, voz)

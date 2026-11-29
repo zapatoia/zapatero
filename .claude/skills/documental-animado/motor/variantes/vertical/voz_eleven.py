@@ -144,6 +144,12 @@ def armar(proy, g, t):
         y = y.copy(); y[max(0, i0 - f6):i0] *= np.linspace(1, 0, min(f6, i0))
         y = np.concatenate([y[:i0], np.zeros(int(sil_s * SR), y.dtype), y[i0:]])
         for w in pal[ult + 1:]: w["s"] = round(w["s"] + sil_s, 3); w["e"] = round(w["e"] + sil_s, 3)
+    # margen de entrada (usuario, 29-nov): Instagram y TikTok se comen las primeras centésimas de audio («Te» → «e»). En los vídeos con bucle
+    # la primera palabra empieza a 0,30 s (guion.json → "margen_inicio"); la imagen ya se mueve desde el fotograma 0.
+    margen = float(g.get("margen_inicio", .30 if g.get("bucle") else 0))
+    if pal and pal[0]["s"] < margen:
+        add = margen - pal[0]["s"]; y = np.concatenate([np.zeros(int(round(add * SR)), y.dtype), y])
+        for w in pal: w["s"] = round(w["s"] + add, 3); w["e"] = round(w["e"] + add, 3)
     sf.write(str(proy / "voz.wav"), y, SR, subtype="FLOAT")
     (proy / "palabras.json").write_text(json.dumps(pal, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"voz.wav {len(y) / SR:.2f} s · {len(pal)} palabras · pausas recortadas {len(cortes) - 1} · {t['caracteres']} caracteres ({t['modelo']})")
