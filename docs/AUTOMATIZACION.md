@@ -10,7 +10,9 @@
 - **Ojo:** esta organización no deja guardar conectores en la tarea al crearla desde Claude, así que **la tarea no tiene el conector de Metricool**.
   Antes de activarla, el usuario debe añadírselo en claude.ai (rutinas/tareas programadas → esta tarea → conectores → Metricool); si no, la
   ejecución se para en el paso 1 («la tarea no tiene el conector de Metricool»).
-- Siguiente: la prueba manual (`fire_trigger`) con capturas de «Uso» antes y después; si va bien, activarla (`update_trigger enabled=true`).
+- **Prueba manual lanzada el 2026-11-29 a las 09:44 (Madrid)** → sesión `cse_01V3nka2KQBUEHhmwRYxkGgM`. Uso ANTES (captura del usuario): sesión 3 %, semana 0 %. Uso DESPUÉS: pendiente.
+  Conector de Metricool añadido a la tarea por el usuario (comprobado con `get_trigger`).
+- Siguiente: terminar la prueba manual (`fire_trigger`) con capturas de «Uso» antes y después; si va bien, activarla (`update_trigger enabled=true`).
 - Tarea antigua (cuenta anterior): `trig_01LnEdK2H5uTmnoDDv9AAi9z`, PAUSADA; no se usa (dejarla pausada o borrarla en la cuenta antigua).
 
 ## Permiso del usuario (2026-11-28)
