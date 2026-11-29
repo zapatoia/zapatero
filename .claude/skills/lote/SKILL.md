@@ -40,6 +40,11 @@ y del gasto viene implícito (regla de oro del kit). Formato activo: documentale
 
 ---
 
+## Aprendizaje (29-nov, se añade sin cambiar el prompt del usuario)
+Antes de cada guion: `python3 tools/aprendizaje.py experimento <proyecto>` (si sale brazo B, aplicar esa UNA variante) y leer
+`aprendizaje/reglas.json`. Tras programar cada vídeo: `python3 tools/aprendizaje.py registrar <proyecto>` (si se sube a mano:
+`... registrar <proyecto> instagram=AAAA-MM-DDTHH:MM tiktok=... youtube=...`). Detalle en `docs/AUTOMATIZACION.md` (1c, 2b, 4b).
+
 ## PROMPT ORIGINAL DEL USUARIO (ejecutarlo tal cual, con N y los títulos nuevos)
 
 PRODUCCIÓN DE LOTE DE VÍDEOS — PIPELINE COMPLETO

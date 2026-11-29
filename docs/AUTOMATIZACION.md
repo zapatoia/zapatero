@@ -48,6 +48,11 @@
 1b. **Lo de ayer (solo en la ejecución de las 07:47):** paso 0 de `/distribuir` (comprobar que lo programado se publicó y reprogramar lo que
    falló). El día 1 de cada mes, además, `getBestTimeToPostByNetwork` (solo INFORMAR; los huecos 14:30 y 19:30 los fijó el usuario y
    **nunca se cambian sin que él lo pida**).
+1c. **Medir y aprender (solo a las 07:47; barato, el cálculo lo hace el script):** `python3 tools/aprendizaje.py pendientes` → por cada red
+   que liste, UNA llamada `getAnalyticsDataByMetrics` con los parámetros EXACTOS que imprime; guardar la respuesta tal cual en
+   `aprendizaje/crudo/AAAA-MM-DD-<red>.json` y `python3 tools/aprendizaje.py cargar <red> <archivo>`. Después
+   `python3 tools/aprendizaje.py diagnosticar` (éxito, motivo del fallo, multiplicadores, calibración de ideas, experimento).
+   **Los lunes:** `python3 tools/aprendizaje.py informe` → `docs/aprendizaje/semana-*.md` y su resumen de 2 líneas en el mensaje final.
 2. **Idea (barata):**
    - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` con datos
      frescos de Metricool (competidores de Instagram como fuente principal) y devuelve SOLO las 2 mejores (título, gancho, concepto, fuentes
@@ -55,6 +60,9 @@
      `"siguiente"` para las 12:47. Así las webs y las ~80 ideas no entran en el contexto principal.
    - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda). Si no hay, tomar la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
+2b. **Experimento y reglas (cada ejecución):** `python3 tools/aprendizaje.py experimento <proyecto>` asigna al vídeo su brazo: si es **B**,
+   aplicar la variante que imprime (UNA sola variable; todo lo demás igual); si es **A**, vídeo normal. Leer `aprendizaje/reglas.json` y
+   aplicar las reglas aprendidas (son pocas y concretas). Apuntar en `guion.json` → `"experimento"` el brazo asignado.
 3. **Producción (1 vídeo, pipeline completo, misma calidad):** duración 45 s–1:30 según la idea.
    - **Escenas: piezas sí, escenas enteras no.** Antes de escribir código, mirar qué módulos `escenas_*.py` y piezas del motor ya existen
      (coches, carreteras, mapas, contadores, barras, personajes, globos, transiciones…) y montar con ellos. Programar nuevo SOLO lo propio
@@ -68,6 +76,8 @@
    **no se programa** (queda en el repo marcado «pendiente de revisión»). QA (`qa.json`) en verde con aceptadas medidas; si no, no se programa.
 4. **Distribuir:** `/distribuir` con el vídeo si pasó (textos con el estilo del usuario, sin pedir OK; Instagram, YouTube y TikTok en los
    siguientes huecos de cada red; verificar con `getScheduledPosts`; actualizar `calendario.json`).
+4b. **Registrar para aprender:** tras programarlo, `python3 tools/aprendizaje.py registrar <proyecto>` (toma las publicaciones de
+   `calendario.json`). Sin este paso el vídeo nunca se mide. En el log, la línea de `python3 tools/aprendizaje.py resumen`.
 5. **Guardar (breve):** log del día `docs/automatizacion/AAAA-MM-DD.md` (una sección por ejecución: idea y por qué, duración, créditos
    gastados y restantes, posts con fecha/hora y enlace del planner, avisos de Whisper, errores). Sin `/save-session` completo: solo una
    línea en el índice de `docs/PIPELINE_STATE.md` §16 si hubo algo nuevo. Commit y **push a `main`**.

@@ -58,6 +58,13 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
   de acción retienen un 20 % más», «lo de cuerpo funciona, lo de mapas no») en `conclusiones` e `historial_semanal`, y un párrafo en el informe.
 - En la Fase 4, el criterio «Encaje con tu canal» = nota base × multiplicador de su categoría × el de su fórmula (máx. 5).
 
+- **Ciclo de aprendizaje completo (29-nov, `tools/aprendizaje.py`):** el éxito por vídeo, los multiplicadores (`por_categoria`, `por_formula`,
+  `por_gancho`, `duracion`, y los VISUALES `por_protagonista`, `por_ritmo`, `por_kit`) y `salto_3s_por_gancho` los calcula el script
+  (`diagnosticar`); aquí solo se LEEN de `ideas/aprendizaje.json`. Si existe `pesos_rubrica` (calibración semanal: el criterio que mejor
+  predice el éxito sube ×1,10 y el que peor ×0,90, entre 0,6 y 1,5), multiplicar con ellos los pesos de la Fase 4. Aplicar también
+  `aprendizaje/reglas.json`. **Al pasar una idea a `hechas`, guardar `"nota"` (total) y `"desglose"` ({criterio: nota 1–5})**: sin eso
+  no se puede calibrar el generador.
+
 ## Fase 1c · Fichas de éxito → biblioteca (`ideas/biblioteca_exito.json`) (pedido del usuario, 28-nov)
 Para los **10 Reels de competidores con más «veces su media»** (sin promocionales), una ficha cada uno:
 `cuenta · fecha · interacciones · veces su media · tema · gancho literal (1.ª frase del texto) · por qué engancha · estructura deducida

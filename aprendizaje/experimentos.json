@@ -1,0 +1,57 @@
+{
+ "_doc": "1 de cada 2 vídeos prueba UNA variable (B); el otro es el control (A = lo de siempre). Lo gestiona tools/aprendizaje.py.",
+ "catalogo": [
+  {
+   "id": "gancho_tipo",
+   "area": "gancho",
+   "objetivo": "salto_3s",
+   "desc": "Tipo de gancho de la 1.ª frase",
+   "A": "pregunta directa («¿Por qué…?»)",
+   "B": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"
+  },
+  {
+   "id": "ritmo_visual",
+   "area": "visual",
+   "objetivo": "retencion",
+   "desc": "Ritmo de cambios de escena",
+   "A": "una escena nueva cada ~8–10 s",
+   "B": "una escena nueva cada ~4–5 s (más escenas cortas, mismas piezas)"
+  },
+  {
+   "id": "duracion",
+   "area": "duracion",
+   "objetivo": "retencion",
+   "desc": "Duración del vídeo",
+   "A": "60–75 s",
+   "B": "45–55 s (misma idea, menos detalle)"
+  },
+  {
+   "id": "protagonista",
+   "area": "visual",
+   "objetivo": "retencion",
+   "desc": "Quién protagoniza las escenas",
+   "A": "objetos y diagramas",
+   "B": "un personaje con cara (cara_b) que vive la situación"
+  },
+  {
+   "id": "gancho_escrito",
+   "area": "gancho",
+   "objetivo": "salto_3s",
+   "desc": "Texto del gancho escrito (gancho_pantalla)",
+   "A": "la misma pregunta del título",
+   "B": "una cifra o dato sorprendente («22 COCHES. NINGÚN ACCIDENTE.»)"
+  },
+  {
+   "id": "cierre",
+   "area": "guion",
+   "objetivo": "valor",
+   "desc": "Última frase antes de la outro",
+   "A": "dato útil / consejo",
+   "B": "giro final inesperado que obliga a revisarlo (bucle)"
+  }
+ ],
+ "activo": 0,
+ "contador": 0,
+ "asignaciones": {},
+ "cerrados": []
+}

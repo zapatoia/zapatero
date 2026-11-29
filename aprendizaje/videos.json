@@ -1,0 +1,48 @@
+{
+ "_doc": "Un registro por vídeo publicado (lo escribe tools/aprendizaje.py).",
+ "videos": [
+  {
+   "id": "21-parpado-tiembla",
+   "titulo": "¿Por qué de repente te tiembla el párpado?",
+   "registrado": "2026-11-29",
+   "duracion_s": 77.3,
+   "tramo": "70-85s",
+   "gancho_texto": "¿De repente te tiembla el párpado?",
+   "gancho_tipo": "pregunta",
+   "gancho_pantalla": null,
+   "idea": {
+    "nota": null,
+    "categoria": "cuerpo humano/salud",
+    "formula": "por qué",
+    "desglose": null
+   },
+   "visual": {
+    "kit": "kit1",
+    "protagonista": null,
+    "estructura": null,
+    "n_escenas": 9,
+    "escenas": [
+     "parpado",
+     "anillo",
+     "nervio",
+     "sospechosos",
+     "vaso",
+     "magnesio",
+     "sevasolo",
+     "medico",
+     "parpado"
+    ],
+    "seg_por_escena": 8.6
+   },
+   "experimento": null,
+   "publicaciones": {
+    "instagram": "2026-12-02T20:30",
+    "youtube": "2026-12-02T20:30",
+    "tiktok": "2026-12-03T15:30"
+   },
+   "metricas": {},
+   "exito": null,
+   "diagnostico": null
+  }
+ ]
+}

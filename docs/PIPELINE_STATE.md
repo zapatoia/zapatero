@@ -280,6 +280,15 @@
 4. Unir la rama `claude/hopeful-einstein-ix8p37` a `main` cuando el usuario lo pida (PR).
 5. Mejoras opcionales: las de §13.
 
+## 14b. Hecho el 29-nov (cuenta nueva) — ver `docs/sessions/2026-11-29-02.md`
+- Prueba de la tarea diaria: 1 vídeo (22, atascos) = sesión 3→34 %, semana 0→5 %; no se subió (la tarea no tenía el repo). Automatización
+  rehecha: 1 vídeo por ejecución a las 07:47 y 12:47, push comprobado antes de gastar, ideas con subagente, piezas reutilizadas, script del entorno.
+- **Ciclo de aprendizaje COMPLETO** hecho: `tools/aprendizaje.py` (medir → diagnosticar → multiplicadores de texto Y visuales → calibrar
+  ideas → experimentos 1 de cada 2 → informe de los lunes → `aprendizaje/reglas.json`). Integrado en `docs/AUTOMATIZACION.md` (1c, 2b, 4b),
+  `ideas/SKILL.md` y `lote/SKILL.md`. Esto cubre también el **aprendizaje en lo visual** (protagonista, ritmo de escenas, kit; experimentos visuales).
+- **Kit 2.0** primera versión (`motor/variantes/kit2/motor.py`, aparte: NO entra en el flujo). Muestra de 24 s del 21. Decisión pendiente del usuario.
+- 22 (atascos): lo sube el usuario a mano; huecos reservados en `calendario.json`: IG/YT 3-dic 14:30, TikTok 3-dic 19:30.
+
 ## 15. Decisiones que debe tomar el usuario
 - **Recordar al usuario (lo pidió el 28-nov; `/resume-session` lo menciona):**
   0. **(Pedido el 28-nov noche; hacerlo el martes 1-dic DESPUÉS de la prueba de la tarea diaria) Ciclo de aprendizaje completo:**
@@ -330,3 +339,4 @@
 - [2026-11-29-01](sessions/2026-11-29-01.md) — **ElevenLabs v4, primeros 2 s, plan del martes (aprendizaje, kit 2.0), cambio de cuenta preparado**
 - [2026-11-28-03](sessions/2026-11-28-03.md) — **distribución**: investigación Metricool/Buffer/APIs; Metricool Starter contratado y conectado a Claude (IG, YouTube, TikTok); plan en `docs/DISTRIBUCION.md`; sin vídeos ni cambios en la pipeline.
 - [2026-11-28-04](sessions/2026-11-28-04.md) — **distribución operativa**: §5 aplicado (`config/redes.json`, `publicaciones/calendario.json`, skill `/distribuir`); documental 21 (párpado, `escenas_parpado.py`) programado en IG/YouTube/TikTok; estilo de textos del usuario y textos sin OK.
+- [2026-11-29-02](sessions/2026-11-29-02.md) — **cuenta nueva**, prueba de la tarea (22 hecho sin subir), automatización 1 vídeo × 2 ejecuciones, kit 2.0 v1, **ciclo de aprendizaje completo**.

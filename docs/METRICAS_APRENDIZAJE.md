@@ -18,6 +18,13 @@ Consulta hecha con `getAnalyticsAvailableMetrics`, preparando el ciclo de aprend
 - `views`, `reach`, `likes`, `comments`, `shares`, `engagement`.
 - Origen de las vistas: `forYou` (TKPO16), `follow`, `hashtag`, `sound`, `personalProfile`, `search` → si el algoritmo lo empuja (Para ti).
 
-## YouTube
-- El conector `videos` está **entero obsoleto** («Do not use»). El martes, probar `getAnalyticsAvailableMetrics` con `network=youtube`
-  y los conectores `videos published in range` / `all videos` para encontrar vistas y duración media de visualización de los Shorts.
+## YouTube (`network=youtube`, conector `videos published in range`, comprobado el 29-nov)
+- `YTVP02` fecha y hora, `YTVP17` título, `YTVP06` vistas, `YTVP08` duración media vista, `YTVP09` likes, `YTVP11` comentarios, `YTVP12` compartidos.
+- El conector `videos` (YTVI*) está obsoleto: no usar.
+
+## Comprobado el 29-nov con datos reales
+- Cada fila = una publicación; la 1.ª columna pedida (`IGRE02` / `TKPO02` / `YTVP02`) es la fecha y hora de publicación (`20261128143007`):
+  así se casa cada fila con su vídeo (`publicaciones/calendario.json`, ±20 min).
+- TikTok: `TKPO06` = duración (s), `TKPO07` = vistas; `TKPO13`/`TKPO15`/`TKPO16` pueden venir vacías en vídeos de pocos días.
+- Instagram: `IGRE27` (retención) puede venir vacía; el script usa entonces `IGRE24` ÷ duración.
+- Todo esto lo usa `tools/aprendizaje.py` (consultas exactas: `python3 tools/aprendizaje.py pendientes`).
