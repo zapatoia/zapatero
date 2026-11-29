@@ -227,8 +227,8 @@ Corrige y vuelve a revisar hasta que todo pase.
   `camara_lenta`. Usarlos con generosidad pero puntuales (eventos cortos, nunca en bucle). **Ojo:** `zumbido` ahora es un mosquito REAL: no
   usarlo para «miedo» (para eso `tension`). ¿Hace falta uno que no existe? `python3 tools/sfx_eleven.py nuevo <nombre> "<prompt en inglés>" <s>`
   (≈ 9 créditos; queda en la biblioteca para siempre). Lista: `python3 tools/sfx_eleven.py lista`.
-- **Más altos y con variantes (usuario, 29-nov noche):** `sfx_db` por defecto **14** (antes 8) y la bajada sobre la voz **3 dB** (antes 5):
-  el efecto más fuerte queda ~3 dB bajo la voz y el máster sigue en −14 LUFS / −1,2 dBTP. **Variantes:** `<nombre>__2.mp3`, `__3`… (whoosh ×5,
+- **Volumen (decisión FINAL del usuario, 29-nov noche):** `sfx_db` **8** y bajada sobre la voz **5 dB** (se probó 14 / 3 dB y le pareció
+  demasiado alto: NO volver a subirlo sin que lo pida). **Variantes:** `<nombre>__2.mp3`, `__3`… (whoosh ×5,
   pop ×4, zum, barrido, desliz, destello, golpe, impacto, subida ×3, bajada, ding ×3, sello, revelacion, riser, clac, noti, correcto, tension,
   latido); el motor alterna solo entre ellas según el momento. Para añadir variantes: entrada `<nombre>__N` en `tools/sfx_eleven.py` y `generar`.
 - **29-nov (usuario): otros +4 dB → +8 dB por defecto** en `motor.py` y `outro.py` (vídeos nuevos). Comprobado con el 21: el pico de los efectos queda en −12 dBFS antes del máster; la voz no cambia. Para volver al nivel anterior en un vídeo: `"sfx_db": 4`.

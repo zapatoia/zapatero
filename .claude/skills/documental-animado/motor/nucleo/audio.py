@@ -122,7 +122,7 @@ def musica_bajo_voz(V, hab, n, cfg):
     return m, dict(musica=pista.name, desde_s=round(desde, 1), musica_menos_voz=mv)
 
 
-def mezclar(salida, fin_s, voz=None, palabras=None, eventos=(), musica=None, base=None, sep_min=.09, baja_sobre_voz=3.0):          # 3 dB (antes 5): el usuario los oía bajos (29-nov)
+def mezclar(salida, fin_s, voz=None, palabras=None, eventos=(), musica=None, base=None, sep_min=.09, baja_sobre_voz=5.0):          # 5 dB (probado 3 y descartado por el usuario, 29-nov)
     """Escribe mezcla float. voz=wav mono; palabras=[{s,e}]; musica=cfg de pista; base=(n,2) ya sintetizada (RelojMusical). SFX bajan al caer sobre una palabra."""
     n = int(round(fin_s * SR)); info = {}; M = np.zeros((n, 2)); hab = np.zeros(n, bool); pal_on = np.zeros(n, bool)
     if voz is not None:
