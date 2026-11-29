@@ -37,7 +37,13 @@ def biblioteca():
     nota = lambda x: (float(x.get("veces_velocidad") or 0) + float(x.get("veces_media") or 0), x.get("fecha", ""))
     resto.sort(key=nota, reverse=True)
     quedan = resto[:max(0, TOPE_FICHAS - len(usuario))]
-    archivar("biblioteca", [x for x in resto if x not in quedan])
+    fuera = [x for x in resto if x not in quedan]
+    hist = b.setdefault("patrones_historico", {})                   # la memoria de los PATRONES no se pierde al archivar fichas
+    for x in fuera:
+        k = x.get("patron") or "sin patrón"; h = hist.setdefault(k, dict(n=0, suma_veces=0.0, ejemplos=[]))
+        h["n"] += 1; h["suma_veces"] += float(x.get("veces_media") or 0)
+        if len(h["ejemplos"]) < 3 and x.get("tema"): h["ejemplos"].append(x["tema"])
+    archivar("biblioteca", fuera)
     b["fichas"] = usuario + quedan; escribir(p, b)
     return f"biblioteca {len(f)} → {len(b['fichas'])} fichas"
 

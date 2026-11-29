@@ -84,7 +84,8 @@ Para los **10 Reels de competidores con más «veces su media»** (sin promocion
 - Las fichas de reels analizados (`/analizar-reel`) traen además la estructura MEDIDA (`palabras_3s`, `t_primer_corte`, `cortes_por_min`,
   `palabras_por_s`, `gancho_visual`): pasarla en la ficha de la idea elegida para que el guion y las escenas la imiten (ritmo y arranque).
 - Añadirlas a `biblioteca_exito.json → fichas` (acumulativo, sin duplicar el mismo Reel) y recalcular `patrones`: cada patrón reutilizable con
-  cuántas fichas lo respaldan y su «veces su media» medio. La biblioteca crece ronda a ronda: es la memoria de **por qué** funciona en tu nicho.
+  cuántas fichas lo respaldan y su «veces su media» medio, **SUMANDO `patrones_historico`** (lo que dejaron las fichas archivadas por
+  `tools/mantenimiento.py`: n y suma de «veces su media»), para que la memoria de qué funciona no se pierda nunca. La biblioteca crece ronda a ronda: es la memoria de **por qué** funciona en tu nicho.
 
 ## Fase 2 · Generar MUCHAS ideas (≥ 80)
 Mezclar señales con fórmulas probadas. **Cada idea nace como MINI CONCEPTO** (no solo título): `gancho · situación · estructura (3–5 pasos)
