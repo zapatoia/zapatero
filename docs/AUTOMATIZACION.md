@@ -32,7 +32,7 @@
 2. **Ideas:** `/ideas 2` (competidores de Instagram en Metricool + tu canal + web, datos frescos), duración variable 45 s–1:30 según la idea.
 3. **Producción:** `/lote 2` con esas ideas, pipeline completo. **Control de voz obligatorio:** tras `voz_eleven.py`, `PY motor/nucleo/voz.py <proy> verificar`
    (Whisper). Cada falla real (palabra cambiada/comida, baja confianza confirmada al medir, vocal estirada, pausa rara): regrabar SOLO esa frase y
-   encajarla (método del documental 16, `documentales/16-partida-unica/audio/parche_l1.py`), máximo 2 intentos por vídeo; si sigue mal, ese vídeo
+   encajarla (método del documental 16, `documentales/16-partida-unica/audio/parche_l1.py`, pero con `model_id="eleven_v4"` y sin etiquetas, igual que la toma), máximo 2 intentos por vídeo; si sigue mal, ese vídeo
    **no se programa** (queda en el repo marcado «pendiente de revisión»). QA (`qa.json`) en verde con aceptadas medidas; si no, no se programa.
 4. **Distribuir:** `/distribuir` con los vídeos que pasaron (textos con el estilo del usuario, sin pedir OK; Instagram, YouTube y TikTok en los
    siguientes huecos de cada red; verificar con `getScheduledPosts`; actualizar `calendario.json`).
