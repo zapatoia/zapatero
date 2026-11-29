@@ -18,18 +18,18 @@ Lo único que está en la cuenta de Claude y hay que rehacer es lo de esta lista
 
 ## 2 · La tarea diaria (la vuelve a crear Claude en la cuenta nueva, con `create_trigger`)
 - Nombre: `Vídeos diarios: 2 vídeos + distribución`
-- Horario: `CRON_TZ=Europe/Madrid 47 7 * * *` · sesión NUEVA en cada disparo · aviso push (sin email) · conector: Metricool.
+- Horario: `CRON_TZ=Europe/Madrid 47 7,12 * * *` (rehecha el 29-nov: 1 vídeo por ejecución) · sesión NUEVA en cada disparo · aviso push (sin email) · conector: Metricool · **repositorio `zapatoia/zapatero` con escritura** (se añade en claude.ai: sin él no puede subir nada).
 - **Crearla PAUSADA** (o sin activar) hasta hacer la prueba manual y medir el uso.
 - Texto exacto (prompt) de la tarea:
 
 ```
-Tarea diaria automática del canal de documentales animados (la pidió el usuario el 2026-11-28; nadie supervisa en directo, no preguntes nada).
+Tarea automática del canal de documentales animados (pedida por el usuario; se ejecuta a las 07:47 y a las 12:47 de Madrid, 1 vídeo por ejecución; nadie supervisa en directo, no preguntes nada).
 
-Repositorio: zapatoia/zapatero. Si no está en esta sesión, añádelo con add_repo (acceso push) y clónalo. Ponte en la rama main actualizada (git fetch origin main, checkout main, pull).
+Repositorio: zapatoia/zapatero. Si no está en esta sesión, añádelo con add_repo (acceso push) y clónalo. Ponte en la rama main actualizada (git fetch origin main, checkout main, pull). ANTES de gastar nada, comprueba que puedes subir: git push --dry-run origin main. Si falla, no produzcas nada y termina avisando de que la tarea no tiene acceso de escritura al repo.
 
-Lee y sigue AL PIE DE LA LETRA el archivo docs/AUTOMATIZACION.md del repositorio. En resumen: preparar el kit; comprobar los topes de seguridad (créditos de ElevenLabs en publicaciones/creditos_eleven.json y cola del calendario); /ideas 2 con datos frescos de Metricool (competidores de Instagram como fuente principal); producir los 2 vídeos con el pipeline completo, duración variable de 45 s a 1:30, y verificación de la voz con Whisper (regrabar solo la frase que falle, máximo 2 intentos; si sigue mal o el QA no pasa, ese vídeo no se programa); /distribuir en Instagram, YouTube y TikTok en los siguientes huecos libres (textos con el estilo del usuario, sin pedir OK); guardar sesión y log del día; commit y push directamente a main (permiso del usuario, sin pull request).
+Lee y sigue AL PIE DE LA LETRA docs/AUTOMATIZACION.md (lee solo las secciones que indica, no skills enteros). En resumen: el kit ya viene instalado por el entorno (instálalo solo si falta); topes de seguridad (push, Metricool, créditos de ElevenLabs, cola del calendario); idea: a las 07:47 ronda de /ideas con un subagente sonnet que devuelva solo las 2 mejores (produce la 1.ª y deja la 2.ª como "siguiente" en ideas/banco.json), a las 12:47 usa esa "siguiente"; producir 1 vídeo con el pipeline completo reutilizando piezas y módulos de escenas existentes (código nuevo solo para lo propio del concepto), duración 45 s a 1:30, voz verificada con Whisper (regrabar solo la frase que falle, máximo 2 intentos; si sigue mal o el QA no pasa, no se programa); /distribuir en Instagram, YouTube y TikTok en los siguientes huecos libres (textos con el estilo del usuario, sin pedir OK); log breve del día; commit y push directamente a main (permiso del usuario, sin pull request).
 
-Termina con un mensaje de 5 a 8 líneas para el usuario: los títulos, cuándo sale cada uno en cada red, créditos de ElevenLabs restantes estimados y cualquier vídeo no programado y por qué.
+Termina con un mensaje de 3 a 6 líneas para el usuario: el título con el enlace al MP4, cuándo sale en cada red, créditos de ElevenLabs restantes y, si no se programó, por qué.
 ```
 
 ## 3 · Comprobación en la sesión nueva (poco uso)
