@@ -1,6 +1,6 @@
 {
  "_doc": "Biblioteca de POR QUÉ funcionan los Reels en tu nicho (skill /ideas, Fase 1c). fichas = análisis de los Reels de competidores con más «veces su media» (texto e interacciones reales; estructura y formato deducidos). patrones = generalizaciones reutilizables con su respaldo. Acumulativa.",
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "fichas": [
   {
    "cuenta": "ahora_lo_pillo",
@@ -86,6 +86,75 @@
     "estructura",
     "formato"
    ]
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-29",
+   "aportado_por": "usuario",
+   "cuenta": "pingucuriosso (TikTok)",
+   "tema": "cómo escapar si te secuestran",
+   "gancho": "Si alguna vez te secuestran, haz esto para escapar.",
+   "gancho_visual": "calle de noche con farolas en perspectiva; una furgoneta blanca entra en plano y abre la puerta (amenaza) en 1,5 s",
+   "gancho_texto_pantalla": "subtítulo arriba palabra a palabra con la clave resaltada en caja azul",
+   "gancho_voz": "Si alguna vez te secuestran, haz esto para escapar.",
+   "palabras_3s": 9,
+   "t_primer_corte": 10.7,
+   "cortes_por_min": 3.8,
+   "palabras_por_s": 2.63,
+   "duracion_s": 62.5,
+   "estructura": "situación extrema en 2.ª persona → lista de 8–10 trucos concretos y accionables, uno por plano → el truco más espectacular al final (romper bridas)",
+   "cierre": "acción final («corre sin mirar atrás»), sin bucle",
+   "sonido": "ambiente oscuro",
+   "por_que_engancha": "miedo + utilidad: «esto te puede salvar»; promesa de saber algo que otros no saben",
+   "motivo": "supervivencia + lista de trucos + guardable",
+   "patron": "trucos de supervivencia para una situación extrema",
+   "aplicable": "formato lista-de-trucos con situación extrema en 2.ª persona y el truco más visual al final; escenas grandes que ocupan toda la pantalla"
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-29",
+   "aportado_por": "usuario",
+   "cuenta": "datosmotion (TikTok)",
+   "tema": "sacudida hípnica: el espasmo al dormirte",
+   "gancho": "¿Por qué justo cuando te estás durmiendo te da un espasmo, como un relámpago, y encima sientes que te caes?",
+   "gancho_visual": "persona dormida vista desde arriba con un RAYO que le atraviesa el cuerpo en el fotograma 0 (acción inmediata), los brazos saltan",
+   "gancho_texto_pantalla": "subtítulo arriba palabra a palabra; la palabra actual en blanco con caja azul",
+   "gancho_voz": "¿Por qué justo cuando te estás durmiendo te da un espasmo,",
+   "palabras_3s": 11,
+   "t_primer_corte": 6.6,
+   "cortes_por_min": 7.8,
+   "palabras_por_s": 3.22,
+   "duracion_s": 45.9,
+   "estructura": "pregunta de algo que te pasa → nombre + cifra (7 de cada 10) → mecanismo con metáfora visual (cerebro marioneta) → comparación cotidiana (alarma de coche) → factores → cierre tranquilizador → «mándaselo a…»",
+   "cierre": "«Mándaselo a ese amigo que siempre se cree que lo sabe todo» (mismo recurso que el nuestro)",
+   "sonido": "efectos en cada concepto",
+   "por_que_engancha": "te ha pasado a ti; imagen de acción en el fotograma 0; cifra que te incluye",
+   "motivo": "universal + cuerpo/sueño + metáfora visual clara",
+   "patron": "cosas raras que te pasa al dormir, explicadas con metáfora",
+   "aplicable": "voz más rápida (3,2 pal/s) y primer corte a los 6,6 s; metáfora visual del mecanismo (marioneta); 45 s bastan para una idea de 1 paso"
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-29",
+   "aportado_por": "usuario",
+   "cuenta": "thazze_ (TikTok, anuncio de la app Taze)",
+   "tema": "autoexploración testicular",
+   "gancho": "Tócate los huevos una vez al mes, porque te puede salvar la vida.",
+   "gancho_visual": "dos huevos con cara (ternura + doble sentido) y un dedo que los toca en el primer segundo",
+   "gancho_texto_pantalla": "subtítulo palabra a palabra arriba con resaltado en caja; píldora «1 vez al mes»",
+   "gancho_voz": "Tócate los huevos una vez al mes, porque te puedes salvar",
+   "palabras_3s": 11,
+   "t_primer_corte": 23.9,
+   "cortes_por_min": 5.7,
+   "palabras_por_s": 2.97,
+   "duracion_s": 42.1,
+   "estructura": "frase de doble sentido/vulgar que choca → giro serio («te puede salvar la vida») → dato → cómo hacerlo paso a paso → cifra esperanzadora (95 %) → recordatorio → «envíaselo a ese colega que nunca va al médico»",
+   "cierre": "«Envíaselo a ese colega que nunca va al médico» + marca (es un anuncio)",
+   "sonido": "efectos suaves por concepto",
+   "por_que_engancha": "el DOBLE SENTIDO provocador para el dedo (parece vulgar o gracioso) y enseguida se vuelve útil e importante: el choque retiene",
+   "motivo": "provocación con doble sentido + salud útil + compartible con un destinatario claro",
+   "patron": "gancho provocador/doble sentido que gira a algo útil o serio",
+   "aplicable": "RECURSO OCASIONAL (decisión del usuario): solo cuando el tema lo permita de forma natural y quede gracioso, no gratuito; personajes-objeto con cara (huevos) para suavizar"
   }
  ],
  "patrones": [
@@ -113,6 +182,11 @@
    "patron": "experiencia rara que mucha gente ha vivido y nadie explica",
    "fichas": 1,
    "veces_media": 80
+  },
+  {
+   "patron": "gancho provocador/doble sentido que gira a algo útil o serio",
+   "ejemplo": "«Tócate los huevos una vez al mes…» (thazze_)",
+   "uso": "OCASIONAL: como mucho ~1 de cada 6–8 vídeos y solo si el tema lo da de forma natural; nunca de regla"
   }
  ]
 }

@@ -138,6 +138,11 @@ Repuntuar con lo aprendido.
 Las N de más puntuación, con estas condiciones: nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; al menos la
 mitad respaldadas por competidores de Instagram y 1 por lo que mejor funciona en el canal; alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
 Orden del lote = orden de publicación: la más fuerte primero.
+**GANCHO PROVOCADOR / DOBLE SENTIDO (usuario, 29-nov; RECURSO OCASIONAL, NO REGLA):** una frase que parece vulgar, políticamente incorrecta
+o graciosa y enseguida gira a algo útil o serio («Tócate los huevos una vez al mes, porque te puede salvar la vida»). Usarlo solo cuando el
+tema lo dé de forma natural y quede ingenioso (no gratuito ni ofensivo; respetando las normas de las plataformas), como uno de los 5 ganchos
+candidatos, y como mucho en ~1 de cada 6–8 vídeos (mirar los `gancho` de los últimos en `banco.json → hechas`). Ficha de referencia en
+`biblioteca_exito.json` (thazze_).
 **VARIOS GANCHOS POR IDEA (29-nov):** para cada elegida, escribir **5 ganchos de tipos distintos** (pregunta, situación en 2.ª persona, cifra
 que choca, reto «mira/prueba esto», afirmación que contradice lo que crees) y elegir UNO: (1) si `python3 tools/aprendizaje.py experimento`
 asigna un brazo de `gancho_tipo` o `gancho_escrito`, mandar ese tipo; (2) si no, el tipo con MENOR `salto_3s_por_gancho` en
