@@ -32,10 +32,11 @@ y del gasto viene implícito (regla de oro del kit). Formato activo: documentale
    al final de `motor.py`) → `motor.py <proy> escenas` y `prueba` sin voz, revisar y corregir → `voz_eleven.py <proy>` (una toma) → comprobar anclas con
    `palabras.json` → `prueba` con tiempos reales en todos los momentos clave y corregir (huecos vacíos de 2–3 s, pastillas que se pisan, cosas en
    y<150 o tapando la franja de texto, texto ilegible) → `render --procesos 4` → QA (`qa_aceptadas` solo con medida) → hoja completa + recortes a tamaño
-   real (`ffmpeg -ss T … crop`) → corregir y volver a renderizar → `outro.py <proy>` → medir LUFS del `-v2.mp4` → `descripcion.md` → regla nueva en
-   `SKILL.md` §7 → commit + push → `SendUserFile` del `-v2.mp4` con «Vídeo k/N terminado» → solo entonces el siguiente.
+   real (`ffmpeg -ss T … crop`) → corregir y volver a renderizar → `motor.py <proy> bucle` OK (final en bucle + compartir dentro de la voz, SIN
+   outro: `documental-animado/SKILL.md` §7) → medir LUFS de `final/<proy>.mp4` → `descripcion.md` → regla nueva en
+   `SKILL.md` §7 → commit + push → `SendUserFile` de `final/<proy>.mp4` con «Vídeo k/N terminado» → solo entonces el siguiente.
    Cada vídeo del lote incluye su `publicacion.json` (junto a `descripcion.md`; ver `docs/DISTRIBUCION.md` §5).
-3. Al acabar los N: informe final (tabla con número, título, duración con y sin outro, ruta, estado de QA; errores corregidos; pendientes;
+3. Al acabar los N: informe final (tabla con número, título, duración, ruta, estado de QA; errores corregidos; pendientes;
    confirmación de secuencialidad y de pipeline completo; coste de voz; fuentes) y `/save-session`. Si el usuario dijo «y distribúyelos», ejecutar `/distribuir` directamente (sin enseñar los textos ni esperar OK: decisión del usuario del 2026-11-28) y añadir al informe la tabla de publicaciones (`.claude/skills/distribuir/SKILL.md`).
 
 ---

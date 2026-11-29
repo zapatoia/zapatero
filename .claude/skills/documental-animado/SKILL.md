@@ -170,8 +170,20 @@ Corrige y vuelve a revisar hasta que todo pase.
   en el primer fotograma (mucha gente ve sin sonido) y se va con fundido a los ~2,6 s. Comprobar en `prueba 0 1.2 2.4 2.7` que no tapa nada clave.
 - **Arranque en plena acción**: la primera escena ya se mueve en el fotograma 0 (nada de entrar desde negro ni de un plano quieto); la primera
   palabra de la voz empieza en ≤ 0,3 s (si la toma trae silencio inicial, recortarlo al armar).
-- **Final en bucle**: la última imagen ANTES del outro vuelve a la escena/imagen del gancho (misma composición) y la última frase responde al
-  gancho, para que al volver a empezar el vídeo «encaje» y se vea otra vez. El outro («Pásaselo a…») se mantiene, corto.
+- **FINAL EN BUCLE + COMPARTIR, SIN OUTRO (decisión del usuario, 29-nov-2026; sustituye al outro pegado):** ya NO se usa `outro.py`
+  (queda solo para vídeos antiguos). El vídeo es UNA pieza con UNA toma de voz y termina así:
+  1. **Penúltima línea = invitación a compartir, breve y ligada al tema**, dentro de la narración normal (≤ 10 palabras, tono de colega):
+     «Pásaselo al que siempre va pegado.» / «Mándaselo a quien dice que lo resuelve sin mirar.» Nunca «suscríbete», «dale like» ni «sígueme».
+  2. **Última línea = frase INCOMPLETA que se completa con la PRIMERA frase del vídeo** al volver a empezar (el truco del loop de TikTok).
+     Se escribe pensando las dos juntas: última «…y la próxima vez que alguien te pregunte» + primera «¿Por qué nunca consigues resolver un
+     cubo de Rubik?» → se oye como una sola frase. La última termina sin punto final (en el guion, sin «.»; `key` en la palabra fuerte) y con
+     entonación abierta: escribir el `tts` acabando en coma o en «…» (nunca en punto).
+  3. **Imagen**: la última escena es la MISMA escena del gancho (mismo `tipo`, `surface` y `modo` del gancho o un `modo: "cierre"` que acabe en
+     su composición) y su último fotograma coincide con el fotograma 0 (misma cámara, mismos objetos en el mismo sitio). Nada de fundido a negro.
+  4. `guion.json → "bucle": true`: el vídeo corta 0,12 s después de la última palabra (`"cola_bucle"` lo cambia). Comprobar SIEMPRE con
+     `PY motor.py <proy> bucle` → diferencia media primer/último fotograma ≤ 18 (OK) y mirar `revision/bucle.jpg`; si no, corregir el cierre.
+  5. La entrega es `final/<proyecto>.mp4` (ya no hay `-v2`). La primera palabra sigue empezando en ≤ 0,3 s (mejor ≤ 0,1 s) para que el empalme
+     suene continuo; el `gancho_pantalla` sigue apareciendo en el fotograma 0.
 **Del usuario (27 nov 2026)**
 - Voz: SIEMPRE su voz favorita de ElevenLabs, voice_id `851ejYcv2BoNPjrkw93G` (ya en `perfil.json → voz_id`). No cambiarla por cuenta propia.
 - Clave: la de su cuenta, en la variable de entorno `ELEVENLABS_API_KEY` de este servidor. No guardarla en archivos ni mostrarla. Es una clave restringida (sin permiso de leer voces, modelos ni saldo): `voz_ia.py` y `voz.py … saldo` dan 401; se ignora y se genera directamente; el coste se estima ≈1 crédito por carácter.
@@ -192,7 +204,7 @@ Corrige y vuelve a revisar hasta que todo pase.
 - **Explicaciones sencillas, para todos los públicos:** palabras de todos los días, una idea por frase, nada de tecnicismos (o explicados con una comparación cotidiana), datos redondos cuando el exacto no aporta, y que un niño de 12 años lo entienda a la primera.
 
 **Del usuario (27 nov 2026, vídeos de juego)**
-- **Outro en TODOS los vídeos:** al final, outro corta de compartir con `motor/variantes/vertical/outro.py <proyecto>` (guion.json → `outro`: texto tipo «Pásaselo a…» relacionado con el vídeo, `tts`, `key`). Se pega sin volver a renderizar el vídeo; la entrega es `final/<proyecto>-v2.mp4`.
+- ~~Outro en TODOS los vídeos~~ (27-nov) → **SUSTITUIDO el 29-nov por el final en bucle + compartir dentro de la voz** (ver arriba, «FINAL EN BUCLE»). `outro.py` solo para vídeos antiguos.
 - **Juegos verticales:** escenas `bolas` (sigue la pelota: silueta de neón, niveles, `ciclo` de colores, respuesta fija) y `penalti` (pausa cuando el portero se tire: cronómetro, escala de reacción, rondas con `espera`, `amagos`). En los juegos la cámara no se mueve y las esperas son silencios reales: `lineas[].silencio` (s) en guion.json (voz_eleven.py los inserta; el QA de pausas se acepta con esa razón).
 - Ganchos de juego: retadores y cortos, sin datos científicos si el usuario no los pide.
 

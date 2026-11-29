@@ -110,6 +110,8 @@ class Vertical(ES.Estilo):
     # ------------------------------------------------------------------ preparación
     def preparar(self):
         g = self.guion
+        if g.get("bucle") and self.palabras:                      # final en bucle (usuario, 29-nov): corta casi pegado a la última palabra
+            self.fin_s = self.palabras[-1]["e"] + float(g.get("cola_bucle", .12)); self.nf = TI.f_de_t(self.fin_s)
         if not (self.proy / "palabras.json").exists() and any(l.get("silencio") for l in g["lineas"]):   # prueba sin voz: respeta los silencios
             from nucleo.tiempo import LineaTiempo
             extra = 0.0; ult = {}
@@ -1647,7 +1649,20 @@ def escenas(e):
     print(f"fin {e.fin_s:.2f} s · {e.nf} cuadros a {FPS} fps")
 
 
+def comprobar_bucle(e):
+    """Compara el ÚLTIMO fotograma con el PRIMERO (sin subtítulos ni gancho escrito): diferencia media por píxel (0–255) y hoja lado a lado."""
+    e.gancho_pantalla = lambda *a, **k: None; e.tipografia = lambda *a, **k: None
+    a = e.cuadro(0)[..., :3].astype(np.float32); b = e.cuadro(e.nf - 1)[..., :3].astype(np.float32)
+    d = float(np.abs(a - b).mean()); ok = d <= 18
+    import cv2
+    r = e.proy / "revision"; r.mkdir(exist_ok=True)
+    cv2.imwrite(str(r / "bucle.jpg"), cv2.resize(np.hstack([a, b]).astype(np.uint8)[..., ::-1], (1080, 960)), [cv2.IMWRITE_JPEG_QUALITY, 85])
+    print(f"bucle: diferencia media primer/último fotograma = {d:.1f} ({'OK' if ok else 'DEMASIADO DISTINTOS: el final no encaja con el principio'}) · cola {e.fin_s - e.palabras[-1]['e']:.2f} s → {r / 'bucle.jpg'}")
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[2] == "escenas":
         escenas(Vertical(sys.argv[1])); sys.exit()
+    if len(sys.argv) > 2 and sys.argv[2] == "bucle":
+        comprobar_bucle(Vertical(sys.argv[1])); sys.exit()
     ES.principal(Vertical, Path(__file__).resolve())

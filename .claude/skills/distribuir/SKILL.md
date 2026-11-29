@@ -12,7 +12,7 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
 - **SIN PEDIR OK (decisión del usuario, 2026-11-28: «total confianza»):** los títulos, textos y hashtags NO se enseñan antes ni esperan aprobación.
   Se generan con su estilo (`config/redes.json → formato_texto`: «🤯 TÍTULO EN MAYÚSCULAS + emoji del tema», 5 hashtags máx.) y se programan directamente.
   Se informan DESPUÉS, en el informe final.
-- Cada vídeo debe tener `documentales/NN-tema/publicacion.json` y su MP4 final (`final/NN-tema-v2.mp4`) con commit **empujado**. Si falta el
+- Cada vídeo debe tener `documentales/NN-tema/publicacion.json` y su MP4 final (`final/NN-tema.mp4` en los vídeos con final en bucle, desde el 29-nov; en los antiguos con outro, `final/NN-tema-v2.mp4`) con commit **empujado**. Si falta el
   `publicacion.json`, generarlo (formato en `docs/DISTRIBUCION.md` §5) y seguir.
 - No preguntar por huecos manuales: se usa el cursor de `calendario.json`. Si el usuario dice que ha programado algo a mano, apuntarlo en
   `calendario.json → ocupado_manual` y mover el cursor de esa red.
