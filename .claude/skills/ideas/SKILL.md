@@ -81,6 +81,8 @@ Para los **10 Reels de competidores con más «veces su media»** (sin promocion
 (p. ej. situación frustrante → misterio → culpable inesperado → consejo) · formato deducido (duración aprox., explicación / reto / lista / historia)
 · motivo del éxito (universal, sorpresa, utilidad, emoción, compartible con destinatario…) · patrón reutilizable (frase general, p. ej.
 «situación cotidiana frustrante con culpable inesperado») · qué es dato y qué es deducido` (Metricool solo da texto e interacciones: el vídeo no se ve).
+- Las fichas de reels analizados (`/analizar-reel`) traen además la estructura MEDIDA (`palabras_3s`, `t_primer_corte`, `cortes_por_min`,
+  `palabras_por_s`, `gancho_visual`): pasarla en la ficha de la idea elegida para que el guion y las escenas la imiten (ritmo y arranque).
 - Añadirlas a `biblioteca_exito.json → fichas` (acumulativo, sin duplicar el mismo Reel) y recalcular `patrones`: cada patrón reutilizable con
   cuántas fichas lo respaldan y su «veces su media» medio. La biblioteca crece ronda a ronda: es la memoria de **por qué** funciona en tu nicho.
 
@@ -115,7 +117,7 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 |---|---|
 | Gancho en 3 s (¿te para el dedo? ¿hay acción o pregunta que te toca a ti?) | ×3 |
 | **Concepto completo**: la estructura mantiene hasta el final y el giro sorprende (se puntúa el concepto entero, no el título) | **×2** |
-| **Patrón de éxito**: se apoya en un patrón de la biblioteca con buen «veces su media» | **×2** |
+| **Patrón de éxito**: se apoya en un patrón de la biblioteca con buen «veces su media». Las fichas que **aporta el usuario** (`fuente: "reel analizado"`, elegidas a mano) valen **4** aunque no tengan cifras (5 si las tienen) | **×2** |
 | Hueco de curiosidad (necesitas saber la respuesta) | ×2 |
 | Universal (le pasa / le importa a casi todo el mundo) | ×2 |
 | **Señal de competidores de Instagram** (el mayor de «veces su media» y «veces su velocidad»; EN RACHA = 5) | **×3** |
