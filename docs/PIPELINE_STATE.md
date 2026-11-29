@@ -286,7 +286,10 @@
      (2) diagnosticar dónde falla cada vídeo (gancho 0–3 s, medio, final, tema) y guardar el motivo; (3) convertir lo aprendido en reglas
      concretas de ideas, guion, gancho, duración y texto de publicación (tope de cambios por semana, mínimo de muestra);
      (4) experimentos: 1 de cada 2 vídeos prueba UNA variable nueva y se anota el resultado; (5) informe de los lunes
-     («aprendimos X → cambiamos Y → esta semana probamos Z»). Hoy solo existe la parte de elegir ideas (`ideas/aprendizaje.json`, Fase 1b).
+     («aprendimos X → cambiamos Y → esta semana probamos Z»).
+     (6) **(pedido 29-nov) Calibrar el generador de ideas:** guardar la nota prevista de cada idea producida y compararla con su resultado real
+     (≥ 72 h); cada semana reajustar solos los PESOS de la rúbrica de `/ideas` (p. ej. el ×3 de competidores) según lo que acierta;
+     (7) aprender qué GANCHOS retienen con `reelsSkipRate` de Instagram (salto en 3 s) y guardarlo por tipo de gancho. Hoy solo existe la parte de elegir ideas (`ideas/aprendizaje.json`, Fase 1b).
   1. **Limpieza de MP4**: borrar de `main` no reduce el repo (el historial los guarda). Propuesta: los MP4 en una rama aparte (p. ej. `medios`)
      que se vacía y se recrea cada mes, porque Metricool ya guarda su copia al programar. Requiere su permiso explícito (borrar/recrear esa rama).
      A ~1,5 GB/mes con 2 vídeos al día, hacerlo antes de ~febrero 2027.
