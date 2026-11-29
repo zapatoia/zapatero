@@ -56,7 +56,7 @@
    falló). El día 1 de cada mes, además, `getBestTimeToPostByNetwork` (solo INFORMAR; los huecos 14:30 y 19:30 los fijó el usuario y
    **nunca se cambian sin que él lo pida**).
 1a. **¿Terminó bien la ejecución anterior? (cada ejecución, barato; usuario 29-nov):** la de las 07:47 revisa la de ayer a las 12:47; la de las
-   12:47 revisa la de hoy a las 07:47. Mirar en `docs/automatizacion/AAAA-MM-DD.md` su sección `## Ejecución HH:MM` y su línea
+   12:47 revisa la de hoy a las 07:47. (Las ejecuciones automáticas empiezan el 30-nov a las 07:47: esa primera no revisa nada.) Mirar en `docs/automatizacion/AAAA-MM-DD.md` su sección `## Ejecución HH:MM` y su línea
    `estado: OK`. Si falta la sección, falta el `estado: OK` o su vídeo no está en `publicaciones/calendario.json`: **empezar el mensaje final
    con «⚠️ La ejecución de las HH:MM del DD no terminó bien: <motivo o "no dejó log">»** y anotarlo en el log de hoy. No se rehace aquí (sería
    doble gasto en una ejecución y riesgo de cortar por el límite de 5 h); los huecos no quedan vacíos porque se usan los siguientes libres.
