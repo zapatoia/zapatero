@@ -7,7 +7,11 @@
    "objetivo": "salto_3s",
    "desc": "Tipo de gancho de la 1.ª frase",
    "A": "pregunta directa («¿Por qué…?»)",
-   "B": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"
+   "B": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después",
+   "medidos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "id": "ritmo_visual",
