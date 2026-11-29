@@ -22,3 +22,12 @@ ni tocar el kit actual («kit 1»)**. Solo lo VISUAL: la forma de presentar, la 
 ## Plan
 Analizar el MP4 fotograma a fotograma → `motor/variantes/kit2/` al lado del kit 1 → **prueba sin gastar voz**: re-render del documental 21
 (párpado) con el kit 2.0 reutilizando su voz → comparar lado a lado → el usuario decide. No copiar personajes ni logos de nadie.
+
+## OBLIGATORIO: lo que el kit 2.0 HEREDA del kit 1 (petición del usuario, 29-nov)
+El kit 2.0 solo cambia el ASPECTO. Debe construirse ENCIMA del motor vertical actual (subclase de `Vertical` en
+`motor/variantes/vertical/motor.py` o reutilizando sus piezas), nunca desde cero, para conservar sin excepción:
+- **Voz `eleven_v4` sin etiquetas** (`voz_eleven.py`, `outro.py`: la misma voz, el mismo pipeline de voz y Whisper).
+- **Primeros 2 segundos**: `gancho_pantalla` desde el fotograma 0, arranque en plena acción (voz ≤ 0,3 s) y **final en bucle** (kit §7).
+- Todas las reglas de `SKILL.md` §7 salvo las puramente visuales que el kit 2.0 sustituya (p. ej. el estilo del subtítulo), el QA, los efectos
+  de sonido, el outro y la distribución.
+Antes de dar por bueno el kit 2.0, comprobar en la prueba que se cumplen estos puntos.

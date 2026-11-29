@@ -188,6 +188,24 @@ class Vertical(ES.Estilo):
         else:
             self.escena_completa(L, e, t)
         self.tipografia(c, t, e)
+        self.gancho_pantalla(c, t)
+
+    def gancho_pantalla(self, c, t):
+        """guion.json → "gancho_pantalla": "TEXTO" o {"txt", "hasta"=2.6, "y"=205}. El gancho ESCRITO arriba desde el fotograma 0
+        (para quien ve sin sonido) y se va con un fundido rápido. Opcional: los guiones antiguos no lo traen y no cambian."""
+        gp = self.guion.get("gancho_pantalla")
+        if not gp: return
+        gp = {"txt": gp} if isinstance(gp, str) else gp
+        hasta = float(gp.get("hasta", 2.6))
+        if t >= hasta: return
+        a = TI.clamp((hasta - t) / .15)                                   # sale con fundido de 0,15 s; entra ya visible (fotograma 0)
+        S = SUP[self.escenas[0]["spec"].get("surface", "dark")]
+        y = float(gp.get("y", 250)) - 6 * (1 - resorte(t + .25, 9, 12))
+        if "gancho" not in self.F:
+            for px in (68, 62, 56, 50, 44):                              # el más grande que quepa en ~880 px
+                self.F["gancho"] = fuente("Inter", 800, px)
+                if ancho(gp["txt"], self.F["gancho"]) + 44 <= 880: break
+        self.pildora(c, gp["txt"], CX, y, S, a, fnt=self.F["gancho"], fondo="#0B0F1C", col="#FFFFFF")
 
     def escena_completa(self, L, e, t, img=False):
         s = e["spec"]; sup = s.get("surface", "dark")

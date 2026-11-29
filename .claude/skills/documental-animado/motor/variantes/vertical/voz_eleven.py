@@ -4,7 +4,7 @@
   PY voz_eleven.py <proyecto>            genera (solo si no hay toma guardada) y arma voz.wav + palabras.json
   PY voz_eleven.py <proyecto> armar      vuelve a armar desde la toma guardada (no gasta)
 
-Voz: perfil.json → voz_id. Clave: ELEVENLABS_API_KEY (entorno o .env), nunca se imprime. Modelo: guion.json → voz_modelo (por defecto eleven_v4, decisión del usuario 29-nov-2026;
+Voz: perfil.json → voz_id. Clave: ELEVENLABS_API_KEY (entorno o .env), nunca se imprime. Modelo: SIEMPRE eleven_v4 en tomas nuevas (decisión del usuario 29-nov-2026; guion.json → voz_modelo se ignora;
 las etiquetas [..] se quitan antes de enviar: la voz elegida es v4 SIN etiquetas y con puntos suspensivos para las pausas).
 Marcas por palabra: alineación por carácter que devuelve ElevenLabs, mapeada a las palabras de `texto` (las cifras de `texto`
 se reparten el tramo de sus palabras habladas en `tts`). Pausas > 0.8 s se acortan a 0.6 s dentro del silencio.
@@ -29,7 +29,8 @@ def generar(proy, g):
     texto = " ".join(l["tts"] for l in g["lineas"])
     tope = g.get("tope_caracteres", 2500)
     if len(texto) > tope: sys.exit(f"{len(texto)} caracteres > tope {tope}")
-    voz = perfil().get("voz_id"); modelo = g.get("voz_modelo", "eleven_v4")
+    voz = perfil().get("voz_id"); modelo = "eleven_v4"     # SIEMPRE v4 en tomas nuevas (regla del usuario); los guiones viejos traen voz_modelo=eleven_v3 y se ignora
+    if g.get("voz_modelo", "eleven_v4") != modelo: print(f"  (voz_modelo={g['voz_modelo']} en el guion: se ignora, se usa {modelo})")
     if modelo == "eleven_v4": texto = " ".join(re.sub(r"\[[^\]]*\]", " ", texto).split())     # v4 sin etiquetas
     body = dict(text=texto, model_id=modelo, language_code="es", voice_settings=dict(stability=.5, similarity_boost=.85))
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps?output_format=mp3_44100_192",
