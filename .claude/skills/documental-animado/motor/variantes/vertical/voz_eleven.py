@@ -43,6 +43,28 @@ def generar(proy, g):
     return t
 
 
+def final_bucle(proy, g):
+    """FINAL EN BUCLE QUE ENLAZA (usuario, 29-nov): la última frase se regraba sola diciéndole a ElevenLabs que DESPUÉS viene la primera frase
+    del vídeo (`next_text`, solo contexto: no se lee). Así la entona como si siguiera («si algún día...» → «te despiertas...») en vez de como
+    un cierre. El gancho no se toca. Se guarda en audio/final_bucle.mp3 (una vez; ~40 créditos). Devuelve la señal o None."""
+    if not g.get("bucle") or g.get("final_enlazado") is False: return None
+    au = proy / "audio"; mp3 = au / "final_bucle.mp3"; L = [l["tts"] for l in g["lineas"]]
+    if not mp3.exists():
+        texto = re.sub(r"[\s,.;:]+$", "", " ".join(re.sub(r"\[[^\]]*\]", " ", L[-1]).split())) + "..."
+        body = dict(text=texto, model_id="eleven_v4", language_code="es", voice_settings=dict(stability=.5, similarity_boost=.85),
+                    previous_text=" ".join(L[-4:-1]), next_text=L[0])
+        req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{perfil().get('voz_id')}?output_format=mp3_44100_192",
+                                     data=json.dumps(body).encode(), headers={"xi-api-key": clave_eleven(), "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=300) as r: mp3.write_bytes(r.read())
+        (au / "final_bucle.json").write_text(json.dumps(dict(texto=texto, caracteres=len(texto), next_text=L[0]), ensure_ascii=False))
+        gasto = au / "eleven_gasto.json"; d = json.loads(gasto.read_text()) if gasto.exists() else {}
+        d["final_bucle"] = len(texto); gasto.write_text(json.dumps(d, ensure_ascii=False))
+    x = np.frombuffer(subprocess.run([FF, "-v", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                                     capture_output=True, check=True).stdout, np.float32).astype(np.float64)
+    db = 20 * np.log10(np.abs(x) + 1e-9); on = np.where(db > db.max() - 40)[0]
+    return x[max(0, on[0] - int(.01 * SR)): on[-1] + int(.06 * SR)] if len(on) else None
+
+
 def armar(proy, g, t):
     au = proy / "audio"
     x = np.frombuffer(subprocess.run([FF, "-v", "error", "-i", str(au / "toma.mp3"), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
@@ -144,6 +166,18 @@ def armar(proy, g, t):
         y = y.copy(); y[max(0, i0 - f6):i0] *= np.linspace(1, 0, min(f6, i0))
         y = np.concatenate([y[:i0], np.zeros(int(sil_s * SR), y.dtype), y[i0:]])
         for w in pal[ult + 1:]: w["s"] = round(w["s"] + sil_s, 3); w["e"] = round(w["e"] + sil_s, 3)
+    nuevo = final_bucle(proy, g)
+    if nuevo is not None and pal:
+        nl = max(w["linea"] for w in pal); ks = [k for k, w in enumerate(pal) if w["linea"] == nl]
+        a = pal[ks[0]]["s"] - .03; ia = int(a * SR); viejo = y[ia:]
+        dbv = 20 * np.log10(np.abs(viejo) + 1e-9); onv = np.where(dbv > dbv.max() - 40)[0]; viejo = viejo[:onv[-1] + 1] if len(onv) else viejo
+        rms = lambda z: np.sqrt(np.mean(np.asarray(z, np.float64) ** 2) + 1e-12)
+        nuevo = nuevo * rms(viejo) / rms(nuevo); f8 = int(.008 * SR); nuevo[:f8] *= np.linspace(0, 1, f8); nuevo[-f8:] *= np.linspace(1, 0, f8)
+        d_v = pal[ks[-1]]["e"] - pal[ks[0]]["s"]; d_n = len(nuevo) / SR - .04; k_ = d_n / max(d_v, .1); s0 = pal[ks[0]]["s"]
+        for k in ks:                                                          # tiempos de la última frase reescalados a su nueva duración
+            pal[k]["s"] = round(s0 + (pal[k]["s"] - s0) * k_, 3); pal[k]["e"] = round(s0 + (pal[k]["e"] - s0) * k_, 3)
+        y = np.concatenate([y[:ia], nuevo.astype(y.dtype)])
+        print("final en bucle: última frase regrabada con el gancho como contexto (enlaza con el principio)")
     # margen de entrada (usuario, 29-nov): Instagram y TikTok se comen las primeras centésimas de audio («Te» → «e»). En los vídeos con bucle
     # la primera palabra empieza a 0,30 s (guion.json → "margen_inicio"); la imagen ya se mueve desde el fotograma 0.
     margen = float(g.get("margen_inicio", .30 if g.get("bucle") else 0))

@@ -178,6 +178,9 @@ Corrige y vuelve a revisar hasta que todo pase.
      Se escribe pensando las dos juntas: última «…y la próxima vez que alguien te pregunte» + primera «¿Por qué nunca consigues resolver un
      cubo de Rubik?» → se oye como una sola frase. La última termina sin punto final (en el guion, sin «.»; `key` en la palabra fuerte) y con
      entonación abierta: escribir el `tts` acabando en coma o en «…» (nunca en punto).
+     **Voz que ENLAZA (usuario, 29-nov):** `voz_eleven.py` regraba SOLA esa última frase con `next_text` = la primera frase (solo contexto,
+     no se lee) y `previous_text` = las anteriores, y la encaja en la toma: así suena como si siguiera hablando y no como un cierre. El gancho
+     no se toca. ~40 créditos más por vídeo; queda en `audio/final_bucle.mp3`. (Única excepción a «nunca next_text».) `"final_enlazado": false` lo apaga.
   3. **Imagen**: la última escena es la MISMA escena del gancho (mismo `tipo`, `surface` y `modo` del gancho o un `modo: "cierre"` que acabe en
      su composición) y su último fotograma coincide con el fotograma 0 (misma cámara, mismos objetos en el mismo sitio). Nada de fundido a negro.
   4. `guion.json → "bucle": true`: el vídeo corta 0,12 s después de la última palabra (`"cola_bucle"` lo cambia). Comprobar SIEMPRE con
