@@ -14,5 +14,10 @@
  ],
  "restantes_reales": 61498,
  "usados_mes": 60699,
- "fuente": "API (saldo real)"
+ "fuente": "API (saldo real)",
+ "recarga_payg": {
+  "usd": 5,
+  "fecha": "2026-11-29",
+  "nota": "Recarga Pay As You Go del usuario. Se gasta SOLO cuando se acaban los créditos del plan; eleven_saldo.py no la ve. Caduca a los 12 meses."
+ }
 }

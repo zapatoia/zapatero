@@ -46,7 +46,9 @@
    - **Metricool:** si las herramientas de Metricool no están (ToolSearch «metricool»), no producir nada: informe
      «la tarea no tiene el conector de Metricool» y fin (sin él no hay ideas ni distribución).
    - **ElevenLabs:** `python3 tools/eleven_saldo.py` (saldo real; si sale con código 2, usar `publicaciones/creditos_eleven.json`).
-     ~1.000–1.400 créditos por vídeo. Si quedan < 3.000 → no generar voz ni programar; informe «sin créditos» y fin. Si la API responde
+     ~1.000–1.400 créditos por vídeo. Si quedan < 3.000 créditos del plan **y** `publicaciones/creditos_eleven.json → recarga_payg.usd` es 0 o no existe → no generar voz ni
+     programar; informe «sin créditos» y fin. Si HAY recarga (el usuario metió 5 $ el 29-nov), seguir: ElevenLabs la usa sola al acabarse el plan;
+     el único freno entonces es que la API responda «quota_exceeded» (recarga agotada) → avisar en el informe y parar. Si la API responde
      «quota_exceeded», parar igual. Tras la voz, restar los caracteres reales (`audio/eleven_gasto.json`).
    - **Cola: SIN LÍMITE (decisión del usuario, 29-nov):** cada ejecución hace SIEMPRE su vídeo (2 al día), aunque la cola vaya muchos días
      adelantada; se programan en los siguientes huecos libres de cada red. (Antes había un tope de cola de 4–6 días: eliminado.)
