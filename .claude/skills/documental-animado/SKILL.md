@@ -163,6 +163,15 @@ Corrige y vuelve a revisar hasta que todo pase.
 - **Falso positivo:** si mides que una falla no es real (p. ej. un final carrasposo que baja poco a poco), anótalo en `guion.json → "qa_aceptadas": {"palabras_completas": "medido: cola baja a −60 dB antes de la siguiente palabra"}` y dile al usuario cuál aceptaste y por qué. Nunca lo uses para tapar un corte real.
 
 ## 7 · Reglas que salieron de correcciones reales (obligatorias)
+
+**Primeros 2 segundos y bucle (petición del usuario, 29-nov-2026; vertical)**
+- **Gancho ESCRITO desde el fotograma 0**: en todo vídeo nuevo, `guion.json → "gancho_pantalla": "¿TE TIEMBLA EL PÁRPADO?"` (≤ 5–6 palabras,
+  MAYÚSCULAS, la pregunta o la promesa del gancho; opcional `{"txt", "hasta": 2.6, "y": 250}`). Sale arriba en una píldora oscura, ya visible
+  en el primer fotograma (mucha gente ve sin sonido) y se va con fundido a los ~2,6 s. Comprobar en `prueba 0 1.2 2.4 2.7` que no tapa nada clave.
+- **Arranque en plena acción**: la primera escena ya se mueve en el fotograma 0 (nada de entrar desde negro ni de un plano quieto); la primera
+  palabra de la voz empieza en ≤ 0,3 s (si la toma trae silencio inicial, recortarlo al armar).
+- **Final en bucle**: la última imagen ANTES del outro vuelve a la escena/imagen del gancho (misma composición) y la última frase responde al
+  gancho, para que al volver a empezar el vídeo «encaje» y se vea otra vez. El outro («Pásaselo a…») se mantiene, corto.
 **Del usuario (27 nov 2026)**
 - Voz: SIEMPRE su voz favorita de ElevenLabs, voice_id `851ejYcv2BoNPjrkw93G` (ya en `perfil.json → voz_id`). No cambiarla por cuenta propia.
 - Clave: la de su cuenta, en la variable de entorno `ELEVENLABS_API_KEY` de este servidor. No guardarla en archivos ni mostrarla. Es una clave restringida (sin permiso de leer voces, modelos ni saldo): `voz_ia.py` y `voz.py … saldo` dan 401; se ignora y se genera directamente; el coste se estima ≈1 crédito por carácter.

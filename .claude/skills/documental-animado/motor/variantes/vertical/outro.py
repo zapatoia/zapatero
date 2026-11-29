@@ -46,7 +46,7 @@ def voz(proy, o):
     au = proy / "audio"; js = au / "outro_toma.json"
     if not js.exists():
         g = json.loads((proy / "guion.json").read_text())
-        modelo = g.get("voz_modelo", "eleven_v4")
+        modelo = "eleven_v4"     # SIEMPRE v4 (regla del usuario 29-nov); se ignora voz_modelo de guiones viejos
         txt = " ".join(re.sub(r"\[[^\]]*\]", " ", o["tts"]).split()) if modelo == "eleven_v4" else o["tts"]
         body = dict(text=txt, model_id=modelo, language_code="es",
                     voice_settings=dict(stability=.5, similarity_boost=.85))
