@@ -289,7 +289,7 @@
 - **Kit 2.0 DESCARTADO por el usuario** (29-nov): se mantiene la estética del kit 1. `motor/variantes/kit2/` archivado.
 - **Efectos de sonido +4 dB** más (sfx_db 8 por defecto).
 - **2.ª prueba de la tarea: TODO OK** → documental 23 (cubo de Rubik, 63,7 s, Whisper a la primera, QA ok) subido a `main`, programado en Metricool (IG/YT 3-dic 19:30, TikTok 4-dic 14:30) y registrado para aprendizaje. ~33 min y la mitad de gasto que la 1.ª prueba. **Tarea diaria ACTIVADA** (07:47 y 12:47).
-- 22 (atascos): lo sube el usuario a mano; huecos reservados en `calendario.json`: IG/YT 3-dic 14:30, TikTok 3-dic 19:30.
+- 22 (atascos): subido a mano por el usuario el 29-nov a sus redes. Fuera del calendario y del aprendizaje: olvidarlo.
 
 ## 15. Decisiones que debe tomar el usuario
 - **Recordar al usuario (lo pidió el 28-nov; `/resume-session` lo menciona):**
