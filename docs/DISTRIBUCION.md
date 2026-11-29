@@ -75,7 +75,7 @@ El usuario programó vídeos directamente desde las apps de cada red, así que M
     "instagram": {"texto": "gancho + 1–2 frases + pregunta\n\n#… #…"},
     "youtube":   {"titulo": "≤100 car. (ideal ≤60)", "texto": "2–3 frases + #shorts #…", "tags": ["…"], "categoria": "EDUCATION"},
     "tiktok":    {"texto": "una sola línea con #parati #fyp #foryou #foryoupage #…"},
-    "hashtags_tema": ["#…"], "portada_ms": 1500}
+    "hashtags_tema": ["#…"], "portada_ms": 1500}   ← 0 en los vídeos nuevos con portada del canal (29-nov)
    ```
    **ESTILO FIJADO POR EL USUARIO (28-11-04, con capturas de sus TikTok; manda sobre lo de abajo):** texto corto = «🤯 TÍTULO EN MAYÚSCULAS + emoji del tema» y
    **5 hashtags como máximo en todas las redes** (Instagram no deja más): `#SabiasQue #curiosidades #parati #fyp` + 1 del tema (en YouTube `#shorts` en lugar de `#fyp`).

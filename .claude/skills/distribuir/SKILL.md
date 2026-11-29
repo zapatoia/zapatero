@@ -32,7 +32,8 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
    `curl -sI` que responde 200 y que el `Content-Length` coincide con el fichero local. (Vídeos antiguos ya en `main`: su URL por hash de `main`.)
 4. **Un post por vídeo y red** con `createScheduledPost(blogId=8415557, date=<ISO con desfase>, info=<JSON>)`:
    - comunes: `providers:[{"network":…}]`, `publicationDate:{"dateTime":"AAAA-MM-DDTHH:MM:00","timezone":"Europe/Madrid"}`, `text`, `media:[url]`,
-     `autoPublish:true`, `draft:false`, `videoCoverMilliseconds` = `portada_ms`.
+     `autoPublish:true`, `draft:false`, `videoCoverMilliseconds` = `portada_ms`. **Vídeos con portada del canal (`"bucle": true`, desde el
+     29-nov): `portada_ms` = 0** (el fotograma 0 ES la portada; vale para Instagram y TikTok; YouTube elige la suya y no se puede fijar).
    - **Primer comentario OBLIGATORIO** (decisión del usuario, 29-nov; Instagram y YouTube, `firstCommentText`): una pregunta corta y fácil de
      contestar sobre el vídeo («¿Tú lo has resuelto alguna vez: sí o no?»; estilo en `config/redes.json → primer_comentario`, texto en
      `publicacion.json → primer_comentario`; si falta, escribirla y guardarla ahí). Ningún post de IG o YouTube sin ella. En TikTok la API no

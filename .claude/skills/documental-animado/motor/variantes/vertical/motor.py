@@ -189,7 +189,7 @@ class Vertical(ES.Estilo):
             self.transicion(L, prev, e, t, ease_io_expo(u), e["trans"])
         else:
             self.escena_completa(L, e, t)
-        self.tipografia(c, t, e)
+        if not (f == 0 and self.guion.get("bucle")): self.tipografia(c, t, e)      # fotograma 0 = portada limpia (sin subtítulo)
         self.gancho_pantalla(c, t)
 
     def gancho_pantalla(self, c, t):
@@ -201,6 +201,8 @@ class Vertical(ES.Estilo):
         hasta = float(gp.get("hasta", 2.6))
         if t >= hasta: return
         a = TI.clamp((hasta - t) / .15)                                   # sale con fundido de 0,15 s; entra ya visible (fotograma 0)
+        if self.guion.get("bucle") or gp.get("estilo") == "portada":
+            return self.portada(c, gp, a)
         S = SUP[self.escenas[0]["spec"].get("surface", "dark")]
         y = float(gp.get("y", 250)) - 6 * (1 - resorte(t + .25, 9, 12))
         if "gancho" not in self.F:
@@ -208,6 +210,39 @@ class Vertical(ES.Estilo):
                 self.F["gancho"] = fuente("Inter", 800, px)
                 if ancho(gp["txt"], self.F["gancho"]) + 44 <= 880: break
         self.pildora(c, gp["txt"], CX, y, S, a, fnt=self.F["gancho"], fondo="#0B0F1C", col="#FFFFFF")
+
+    def portada(self, c, gp, a):
+        """PORTADA FIJA del canal (usuario, 29-nov): el fotograma 0 es la portada en Instagram y TikTok, igual en todos los vídeos nuevos:
+        etiqueta amarilla «TE LO CUENTO BRO» + título en 1–2 líneas, blanco, muy grueso, sobre placa oscura con borde amarillo, centrado en
+        y≈330–520 (dentro del recorte 3:4 de la cuadrícula del perfil). Solo cambian el título y el dibujo de debajo. Se va a los ~2,6 s."""
+        txt = gp["txt"].upper()
+        if "portada" not in self.F:
+            pal = txt.split(); mejor = None
+            for px in (92, 84, 78, 72):                                   # 1 línea si cabe grande; si no, 2 líneas equilibradas
+                f_ = fuente("Inter", 800, px)
+                if ancho(txt, f_) <= 820: mejor = (f_, [txt]); break
+            if not mejor:
+                cortes = [(" ".join(pal[:i]), " ".join(pal[i:])) for i in range(1, len(pal))] or [(txt, "")]
+                l1, l2 = min(cortes, key=lambda c_: max(len(c_[0]), len(c_[1])))
+                for px in (92, 84, 78, 72, 66, 60):
+                    f_ = fuente("Inter", 800, px)
+                    if max(ancho(l1, f_), ancho(l2, f_)) <= 820: break
+                mejor = (f_, [x for x in (l1, l2) if x])
+            self.F["portada"], self._portada_lineas = mejor
+            self.F["portada_tag"] = fuente("Inter", 800, 30)
+        fp, lin = self.F["portada"], self._portada_lineas
+        dy = fp.px * 1.12; h = dy * len(lin) + fp.px * .55; w = max(ancho(l, fp) for l in lin) + 76
+        x0, yc = CX, float(gp.get("y_portada", 420))
+        r = rrc(x0, yc, w, h, 30)
+        c.drawRRect(r, skia.Paint(AntiAlias=True, Color=color("#000000", .45 * a), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 22)))
+        c.drawRRect(r, relleno("#0A0E1A", .86 * a))
+        c.drawRRect(r, trazo("#FFD23F", 5, a))
+        y = yc - dy * (len(lin) - 1) / 2
+        for l in lin:
+            texto(c, l, x0, y, fp, "#FFFFFF", alfa=a, sombra=(3, 10, .5)); y += dy
+        tag = "TE LO CUENTO BRO"; ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2
+        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno("#FFD23F", a))
+        texto(c, tag, x0, ty, ft, "#0A0E1A", alfa=a, tracking=.04)
 
     def escena_completa(self, L, e, t, img=False):
         s = e["spec"]; sup = s.get("surface", "dark")

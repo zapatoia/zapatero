@@ -79,7 +79,8 @@
    aplicar las reglas aprendidas (son pocas y concretas). Apuntar en `guion.json` → `"experimento"` el brazo asignado.
 3. **Producción (1 vídeo, pipeline completo, misma calidad):** duración 45 s–1:30 según la idea.
    - **Final en bucle + compartir, SIN outro** (usuario, 29-nov): penúltima línea «Pásaselo a…» ligada al tema; última línea incompleta que se
-     completa con la primera; la última escena acaba en la imagen del fotograma 0; `"bucle": true`; `motor.py <proy> bucle` OK. No usar
+     completa con la primera; la última escena acaba en la imagen del fotograma 0; `"bucle": true` (activa también la PORTADA del canal en el fotograma 0: título ≤ 6 palabras en `gancho_pantalla`,
+     objeto principal de la 1.ª escena por debajo de y≈560; `prueba 0` para verla); `motor.py <proy> bucle` OK; al distribuir `portada_ms: 0`. No usar
      `outro.py`. Se distribuye `final/<proyecto>.mp4` (detalle: `documental-animado/SKILL.md` §7, «FINAL EN BUCLE»).
    - **Escenas: piezas sí, escenas enteras no.** Antes de escribir código, mirar qué módulos `escenas_*.py` y piezas del motor ya existen
      (coches, carreteras, mapas, contadores, barras, personajes, globos, transiciones…) y montar con ellos. Programar nuevo SOLO lo propio
