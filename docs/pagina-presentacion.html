@@ -34,7 +34,7 @@ h2{font-size:clamp(1.5rem,3.8vw,2.4rem);text-align:center}
 .antes{font:700 1.3rem var(--f-display);color:#9B94D6;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--pink)}
 .ahora{font:900 clamp(2.4rem,6vw,3.4rem)/1 var(--f-display);color:#fff}
 .dto{background:var(--pink);color:#fff;font:800 .9rem/1 var(--f-display);padding:.55rem .75rem;border-radius:10px;transform:rotate(-4deg)}
-.boton{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.4rem;background:var(--gold);color:var(--gold-ink);font:800 1.05rem var(--f-display);padding:1rem 1.5rem;border-radius:99px;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(255,210,63,.35)}
+.boton{text-decoration:none;display:inline-flex;align-items:center;gap:.6rem;margin-top:1.4rem;background:var(--gold);color:var(--gold-ink);font:800 1.05rem var(--f-display);padding:1rem 1.5rem;border-radius:99px;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(255,210,63,.35)}
 .boton:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .nota-boton{font-size:.85rem;color:#B9B3EE;margin-top:.6rem;min-height:1.3em}
 /* tarjeta-reloj del héroe */
@@ -97,9 +97,9 @@ section{padding-block:3.6rem 0}
       <div class="claim">Tu canal de vídeos virales, en piloto automático.</div>
       <p>2 vídeos animados al día, con tu voz, publicados solos en Instagram, TikTok y YouTube.</p>
       <div class="precio"><span class="antes">99 €</span><span class="ahora">39,99 €</span><span class="dto">−60 % BLACK FRIDAY</span></div>
-      <button class="boton" id="quiero" type="button">Lo quiero
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <div class="nota-boton" id="nota" aria-live="polite">Escríbeme por mensaje a <b>@telocuentobro</b></div>
+      <a class="boton" href="https://ig.me/m/telocuentobro" target="_blank" rel="noopener">Lo quiero
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="nota-boton">Te abre un chat conmigo en Instagram: <b>@telocuentobro</b></div>
     </div>
     <div class="panel-dia" aria-label="Un día con Spyrex">
       <div class="fila-dia"><span class="h">07:47</span><span class="t">Spyrex se pone a trabajar</span><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></div>
@@ -164,20 +164,10 @@ section{padding-block:3.6rem 0}
   <div class="cierre">
     <h2 style="color:#fff">Black Friday</h2>
     <div class="precio"><span class="antes">99 €</span><span class="ahora">39,99 €</span><span class="dto">−60 %</span></div>
-    <button class="boton" id="quiero2" type="button">Quiero Spyrex</button>
-    <div class="nota-boton" id="nota2" aria-live="polite">Escríbeme por mensaje a <b>@telocuentobro</b></div>
+    <a class="boton" href="https://ig.me/m/telocuentobro" target="_blank" rel="noopener">Quiero Spyrex</a>
+    <div class="nota-boton">Te abre un chat conmigo en Instagram: <b>@telocuentobro</b></div>
   </div>
 
   <p class="legal">Spyrex necesita tus propias cuentas de voz (ElevenLabs), publicación (Metricool) y Claude; su coste no está incluido en el precio.</p>
 </main>
 
-<script>
-for (const [b, n] of [["quiero","nota"],["quiero2","nota2"]]) {
-  document.getElementById(b).addEventListener("click", () => {
-    const nota = document.getElementById(n);
-    const fin = () => { nota.innerHTML = "Copiado: <b>@telocuentobro</b> · escríbeme por mensaje directo"; };
-    try { navigator.clipboard.writeText("@telocuentobro").then(fin, () => { nota.innerHTML = "Escríbeme por mensaje a <b>@telocuentobro</b>"; }); }
-    catch (e) { nota.innerHTML = "Escríbeme por mensaje a <b>@telocuentobro</b>"; }
-  });
-}
-</script>
