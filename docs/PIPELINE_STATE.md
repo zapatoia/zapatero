@@ -340,3 +340,4 @@
 - [2026-11-28-03](sessions/2026-11-28-03.md) — **distribución**: investigación Metricool/Buffer/APIs; Metricool Starter contratado y conectado a Claude (IG, YouTube, TikTok); plan en `docs/DISTRIBUCION.md`; sin vídeos ni cambios en la pipeline.
 - [2026-11-28-04](sessions/2026-11-28-04.md) — **distribución operativa**: §5 aplicado (`config/redes.json`, `publicaciones/calendario.json`, skill `/distribuir`); documental 21 (párpado, `escenas_parpado.py`) programado en IG/YouTube/TikTok; estilo de textos del usuario y textos sin OK.
 - [2026-11-29-02](sessions/2026-11-29-02.md) — **cuenta nueva**, prueba de la tarea (22 hecho sin subir), automatización 1 vídeo × 2 ejecuciones, kit 2.0 v1, **ciclo de aprendizaje completo**.
+- 2026-11-29 (tarea automática, prueba): documental 23 «¿Por qué nunca consigues resolver un cubo de Rubik?» (escenas_rubik.py: cubo 3D real reutilizable); programado IG/YT 3-dic 19:30, TikTok 4-dic 14:30. Log: docs/automatizacion/2026-11-29.md

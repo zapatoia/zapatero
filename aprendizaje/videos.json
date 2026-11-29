@@ -43,6 +43,58 @@
    "metricas": {},
    "exito": null,
    "diagnostico": null
+  },
+  {
+   "id": "23-cubo-rubik",
+   "titulo": "¿Por qué nunca consigues resolver un cubo de Rubik?",
+   "registrado": "2026-11-29",
+   "duracion_s": 59.3,
+   "tramo": "55-70s",
+   "gancho_texto": "¿Por qué nunca consigues resolver un cubo de Rubik?",
+   "gancho_tipo": "pregunta",
+   "gancho_pantalla": {
+    "txt": "¿POR QUÉ NUNCA LO RESUELVES?",
+    "hasta": 2.6,
+    "y": 250
+   },
+   "idea": {
+    "nota": null,
+    "categoria": "matemáticas/escala imposible",
+    "formula": "por qué",
+    "desglose": null
+   },
+   "visual": {
+    "kit": "kit1",
+    "protagonista": "objeto sin personaje (cubo 3D real con capas que giran)",
+    "estructura": "escala imposible → giro (número de Dios) → por qué te cuesta",
+    "n_escenas": 10,
+    "escenas": [
+     "rubik",
+     "cifra_cubo",
+     "mar_cubos",
+     "segundo",
+     "universos",
+     "dios",
+     "dios",
+     "camino",
+     "capas",
+     "rubik"
+    ],
+    "seg_por_escena": 5.9
+   },
+   "experimento": {
+    "id": "gancho_tipo",
+    "brazo": "A",
+    "valor": "pregunta directa («¿Por qué…?»)"
+   },
+   "publicaciones": {
+    "instagram": "2026-12-03T19:30",
+    "youtube": "2026-12-03T19:30",
+    "tiktok": "2026-12-04T14:30"
+   },
+   "metricas": {},
+   "exito": null,
+   "diagnostico": null
   }
  ]
 }
