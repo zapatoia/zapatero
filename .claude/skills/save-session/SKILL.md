@@ -11,7 +11,7 @@ Objetivo: que un Claude **sin ningún contexto** pueda continuar el trabajo leye
 
 1. **Reunir datos reales** (no inventar nada):
    - `git log --oneline -30`, `git tag -n`, `git status --short`, `git branch --show-current`.
-   - `ls videos/ scripts/ config/ docs/ docs/sessions/`; duración de cada vídeo con `ffprobe -v error -show_entries format=duration -of csv=p=0 <mp4>` (un fichero por llamada).
+   - `ls documentales/ docs/ docs/sessions/`; duración de los vídeos nuevos con `ffprobe -v error -show_entries format=duration -of csv=p=0 <mp4>` (un fichero por llamada).
    - Informes de `build/<id>/report.json`, `qa.md`, `sfx_report.md` si existen (copiar lo relevante a `docs/<id>-vK/`).
    - Repasar la conversación de esta sesión: peticiones del usuario en orden, qué se hizo, qué falló y por qué, qué quedó pendiente, qué decisiones dejó abiertas el usuario.
 
@@ -19,7 +19,7 @@ Objetivo: que un Claude **sin ningún contexto** pueda continuar el trabajo leye
    1. Cómo usar este documento (leerlo al empezar; mantenerlo al día con /save-session)
    2. Objetivo y filosofía (minimalismo, calidad ante todo, 100 % original)
    3. Estado en una frase + siguiente paso exacto
-   4. Estilo visual actual (resumen de STYLE.md + decisiones clave)
+   4. Estilo visual actual (resumen de `documental-animado/SKILL.md` §7 + decisiones clave)
    5. Narrador fijo (diseño completo, rig, bocas, expresiones, poses, dónde está definido, cómo se bloquea)
    6. Otros personajes y escenarios
    7. Arquitectura del pipeline (archivos, comandos, motor de render y por qué)

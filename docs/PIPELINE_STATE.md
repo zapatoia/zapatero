@@ -280,6 +280,9 @@
 4. Unir la rama `claude/hopeful-einstein-ix8p37` a `main` cuando el usuario lo pida (PR).
 5. Mejoras opcionales: las de §13.
 
+## 14a. LIMPIEZA (29-nov noche): el formato 3D se sacó de `main` (rama `archivo-3d`, doc `docs/archivo/3D.md`); `CLAUDE.md` reducido a lo vigente.
+   Las secciones 4–6 y 8–13 de este documento hablan del formato 3D: son historia.
+
 ## 14b. Hecho el 29-nov (cuenta nueva) — ver `docs/sessions/2026-11-29-02.md`
 - Prueba de la tarea diaria: 1 vídeo (22, atascos) = sesión 3→34 %, semana 0→5 %; no se subió (la tarea no tenía el repo). Automatización
   rehecha: 1 vídeo por ejecución a las 07:47 y 12:47, push comprobado antes de gastar, ideas con subagente, piezas reutilizadas, script del entorno.
