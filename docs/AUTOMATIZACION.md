@@ -62,6 +62,8 @@
    doble gasto en una ejecución y riesgo de cortar por el límite de 5 h); los huecos no quedan vacíos porque se usan los siguientes libres.
    **Cada ejecución, al terminar, escribe en el log del día su sección `## Ejecución 07:47` o `## Ejecución 12:47` con la línea
    `estado: OK` (o `estado: FALLO — motivo`)**: es lo que mira la siguiente.
+1b2. **Mantenimiento (solo a las 07:47, milisegundos):** `python3 tools/mantenimiento.py` (topes: biblioteca 80 fichas, reserva 40,
+   descartadas 60, logs de > 60 días al archivo) para que lo que se lee cada día no crezca sin límite.
 1c. **Medir y aprender (solo a las 07:47; barato, el cálculo lo hace el script):** `python3 tools/aprendizaje.py pendientes` → por cada red
    que liste, UNA llamada `getAnalyticsDataByMetrics` con los parámetros EXACTOS que imprime; guardar la respuesta tal cual en
    `aprendizaje/crudo/AAAA-MM-DD-<red>.json` y `python3 tools/aprendizaje.py cargar <red> <archivo>`. Después
