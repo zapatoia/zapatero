@@ -4,9 +4,14 @@
 > en una sesión nueva. **Nadie supervisa en directo**: sigue esto al pie de la letra y **no preguntes nada**.
 
 ## Estado
-- Tarea programada `trig_01LnEdK2H5uTmnoDDv9AAi9z` («Vídeos diarios: 2 vídeos + distribución»), cron `CRON_TZ=Europe/Madrid 47 7 * * *`,
-  sesión nueva en cada disparo, aviso push. **Creada PAUSADA el 2026-11-28** (el usuario estaba al 89 % de su uso hasta el martes 1-dic 07:00).
-- **Antes de activarla:** (1) fusionar la PR #12 (Whisper, duración variable, este archivo); (2) ✅ conector de Metricool añadido por el usuario el 28-nov (comprobado con `get_trigger`); (3) activarla (o pedírselo a Claude: `update_trigger enabled=true`) para que la primera ejecución sea el martes 1-dic a las 07:47.
+- **Cuenta nueva de Claude (desde el 2026-11-29):** tarea programada `trig_01QV9TBQyBJ5DhRD93dQQnAz` («Vídeos diarios: 2 vídeos + distribución»),
+  cron `CRON_TZ=Europe/Madrid 47 7 * * *`, sesión nueva en cada disparo, aviso push (sin email), texto exacto de `docs/CAMBIO_DE_CUENTA.md` §2.
+  **Creada PAUSADA el 2026-11-29.**
+- **Ojo:** esta organización no deja guardar conectores en la tarea al crearla desde Claude, así que **la tarea no tiene el conector de Metricool**.
+  Antes de activarla, el usuario debe añadírselo en claude.ai (rutinas/tareas programadas → esta tarea → conectores → Metricool); si no, la
+  ejecución se para en el paso 1 («la tarea no tiene el conector de Metricool»).
+- Siguiente: la prueba manual (`fire_trigger`) con capturas de «Uso» antes y después; si va bien, activarla (`update_trigger enabled=true`).
+- Tarea antigua (cuenta anterior): `trig_01LnEdK2H5uTmnoDDv9AAi9z`, PAUSADA; no se usa (dejarla pausada o borrarla en la cuenta antigua).
 
 ## Permiso del usuario (2026-11-28)
 - Al terminar, **fusionar el trabajo en `main` y hacer push a `main`** directamente (sin pull request). Si el push se rechaza: `git fetch origin main`,
