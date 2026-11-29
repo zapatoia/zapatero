@@ -2,7 +2,7 @@
  "_doc": "Cuenta de créditos de ElevenLabs para la automatización diaria (la clave no deja leer el saldo). El usuario puede corregir 'restantes_estimados' cuando quiera.",
  "plan": "creator",
  "mensual": 149697,
- "restantes_estimados": 87361,
+ "restantes_estimados": 87264,
  "fecha_dato": "2026-11-29",
  "renovacion": "2026-12-26",
  "gastos": [
@@ -12,8 +12,8 @@
    "caracteres": 984
   }
  ],
- "restantes_reales": 87361,
- "usados_mes": 62336,
+ "restantes_reales": 87264,
+ "usados_mes": 62433,
  "fuente": "API (saldo real)",
  "recarga_payg": {
   "usd": 5,

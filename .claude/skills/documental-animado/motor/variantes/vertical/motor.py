@@ -706,7 +706,7 @@ class Vertical(ES.Estilo):
                 pon(self.ta(s["parar_word"], e) + .1, "golpe", .5)
                 pon(self.ta(s["numeros_word"], e), "pop", .35)
                 pon(self.ta(s["revelar_word"], e), "golpe", .55)
-        k_sfx = 10 ** (self.guion.get("sfx_db", 8.0) / 20)                # regla del usuario: +4 dB (27-nov) y otros +4 dB (29-nov) = +8 dB
+        k_sfx = 10 ** (self.guion.get("sfx_db", 14.0) / 20)               # usuario: +4 dB (27-nov), +4 (29-nov), +6 con la biblioteca real (29-nov noche) = +14 dB
         for x in self.ev: x["vol"] = x["vol"] * k_sfx
         vistos = set(); ev = []
         for x in sorted(self.ev, key=lambda x: x["f"]):

@@ -274,5 +274,133 @@
  "camara_lenta": {
   "prompt": "Slow motion whoosh, time slowing down effect",
   "segundos": 1.5
+ },
+ "whoosh__2": {
+  "prompt": "Airy light whoosh pass-by, quick and smooth",
+  "segundos": 0.6
+ },
+ "whoosh__3": {
+  "prompt": "Heavy cinematic whoosh with a deep low-end rumble",
+  "segundos": 0.9
+ },
+ "whoosh__4": {
+  "prompt": "Snappy whip swoosh, very fast and sharp",
+  "segundos": 0.5
+ },
+ "whoosh__5": {
+  "prompt": "Reverse whoosh swelling into a soft hit",
+  "segundos": 0.9
+ },
+ "zum__2": {
+  "prompt": "Zoom-in whoosh that ends in a tight punchy click",
+  "segundos": 0.6
+ },
+ "zum__3": {
+  "prompt": "Fast camera zoom swoosh with a bass drop end",
+  "segundos": 0.7
+ },
+ "barrido__2": {
+  "prompt": "Soft airy sweep from left to right, gentle",
+  "segundos": 0.7
+ },
+ "barrido__3": {
+  "prompt": "Shimmering wind sweep transition, bright",
+  "segundos": 0.8
+ },
+ "desliz__2": {
+  "prompt": "Paper card sliding on a table, short",
+  "segundos": 0.5
+ },
+ "desliz__3": {
+  "prompt": "Smooth glossy UI panel slide in",
+  "segundos": 0.5
+ },
+ "pop__2": {
+  "prompt": "Small cute pop, light and bouncy",
+  "segundos": 0.5
+ },
+ "pop__3": {
+  "prompt": "Deeper juicy pop, satisfying and round",
+  "segundos": 0.5
+ },
+ "pop__4": {
+  "prompt": "Tiny bubble wrap pop, crisp",
+  "segundos": 0.5
+ },
+ "destello__2": {
+  "prompt": "Short glittery twinkle, magical",
+  "segundos": 0.7
+ },
+ "destello__3": {
+  "prompt": "Bright shine ping with a soft shimmer tail",
+  "segundos": 0.8
+ },
+ "golpe__2": {
+  "prompt": "Punchy cartoon bonk hit",
+  "segundos": 0.5
+ },
+ "golpe__3": {
+  "prompt": "Deep heavy body thump impact",
+  "segundos": 0.6
+ },
+ "impacto__2": {
+  "prompt": "Short trailer boom hit with metallic ring",
+  "segundos": 1.2
+ },
+ "impacto__3": {
+  "prompt": "Punchy bass drop impact, modern edit",
+  "segundos": 1.0
+ },
+ "subida__2": {
+  "prompt": "Short bright riser swell going up quickly",
+  "segundos": 0.8
+ },
+ "subida__3": {
+  "prompt": "Playful cartoon slide whistle going up",
+  "segundos": 0.7
+ },
+ "bajada__2": {
+  "prompt": "Cartoon slide whistle going down, comedic",
+  "segundos": 0.7
+ },
+ "ding__2": {
+  "prompt": "Soft glassy ding, pleasant notification",
+  "segundos": 0.7
+ },
+ "ding__3": {
+  "prompt": "Double ding chime, bright and positive",
+  "segundos": 0.8
+ },
+ "sello__2": {
+  "prompt": "Heavy stamp thud with a paper rustle",
+  "segundos": 0.5
+ },
+ "revelacion__2": {
+  "prompt": "Shimmering reveal swell ending in a bright sparkle",
+  "segundos": 1.2
+ },
+ "riser__2": {
+  "prompt": "Quick suspense riser with a whoosh into silence",
+  "segundos": 1.2
+ },
+ "clac__2": {
+  "prompt": "Satisfying mechanical switch click",
+  "segundos": 0.5
+ },
+ "noti__2": {
+  "prompt": "Different smartphone notification ping, short and modern",
+  "segundos": 0.6
+ },
+ "correcto__2": {
+  "prompt": "Short bright success chime, rewarding",
+  "segundos": 0.8
+ },
+ "tension__2": {
+  "prompt": "Eerie low drone with a faint breathy whisper, horror",
+  "segundos": 1.8
+ },
+ "latido__2": {
+  "prompt": "Fast nervous heartbeat, three quick beats",
+  "segundos": 1.0
  }
 }
