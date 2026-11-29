@@ -29,6 +29,9 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
    el volumen es grande (~800 Reels/mes; una sola llamada de 30 días pasa de 100.000 tokens y la rechaza):
    - pasada A, ligera, para todo el mes: `IGCR01` cuenta, `IGCR05` fecha, `IGCR09` interacciones (tramos de 7 días);
    - calcular la **mediana de interacciones de cada cuenta** y el **«veces su media»** de cada Reel (interacciones ÷ mediana de su cuenta);
+   - **VELOCIDAD (29-nov):** además, `velocidad` = interacciones ÷ días desde la publicación (mínimo 1) y **«veces su velocidad»** = velocidad ÷
+     mediana de velocidad de su cuenta. Un Reel de ≤ 7 días con «veces su velocidad» ≥ 5 está **EN RACHA**: es la señal más fuerte (tema que el
+     algoritmo empuja AHORA). La señal de competidores de un tema = el mayor de «veces su media» y «veces su velocidad», +1 punto si está en racha;
    - pasada B, con texto, solo en los tramos donde caen los ~30 Reels con más «veces su media» y más interacciones absolutas:
      `IGCR01, IGCR09, IGCR03` (y `IGCR04` url si hace falta), tramos de 2–3 días.
    - Descartar los Reels promocionales («comenta X», «link en mi perfil», venta de cursos o herramientas) y los de temas que chocan con los vetos.
@@ -46,6 +49,13 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
    con los valores de hoy (`_actualizado` = fecha). Guardar la tabla en `ideas/fuentes/canal-AAAA-MM-DD.md`. Medias por categoría y fórmula:
    vistas, (compartidos+guardados)/1.000 vistas, retención, salto en 3 s. Pesa cada vez más a medida que hay vídeos con ≥ 72 h publicados;
    un gancho con salto en 3 s alto = fórmula de gancho a evitar.
+2b. **ARBITRAJE DE IDIOMAS (29-nov): temas que triunfan en INGLÉS y casi nadie ha hecho en español.**
+   - Si en Metricool hay competidores en inglés (en `banco.json → competidores_instagram` con `"idioma": "en"`), entran en la pasada A/B
+     como los demás y sus ganadores se marcan como «arbitraje».
+   - Siempre, además, 3 búsquedas web en paralelo (modo standard) del tipo «most viewed science/explainer shorts this week», «viral
+     curiosity reels <mes año>», «r/todayilearned top this week» → 5–10 temas candidatos.
+   - Para cada candidato, UNA búsqueda en español («<tema en español> reel/tiktok/short»): si no hay una versión en español popular, es
+     **arbitraje** (llegas primero a tu público con una idea ya probada). Si ya está muy hecho en español, no cuenta.
 3. **Web (WebSearch, 3–5 búsquedas en paralelo, modo standard):** efemérides y temporada de la semana de publicación, preguntas «por qué» muy
    buscadas, noticias curiosas recientes de ciencia/espacio/naturaleza (no tragedias).
 
@@ -108,14 +118,15 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | **Patrón de éxito**: se apoya en un patrón de la biblioteca con buen «veces su media» | **×2** |
 | Hueco de curiosidad (necesitas saber la respuesta) | ×2 |
 | Universal (le pasa / le importa a casi todo el mundo) | ×2 |
-| **Señal de competidores de Instagram** (tema o patrón con muchas «veces su media») | **×3** |
+| **Señal de competidores de Instagram** (el mayor de «veces su media» y «veces su velocidad»; EN RACHA = 5) | **×3** |
 | Otra señal externa (web, efeméride, tendencia de la semana) | ×1 |
 | Encaje con lo que funciona en TU canal (categoría/fórmula con buen rendimiento) | ×2 |
 | Animable literal con el kit (objetos y conceptos que se dibujan; protagonista, mano, ojo, mapas…) | ×2 |
 | Giro o remate final (cierre que vuelve al gancho) | ×1 |
 | Datos sólidos y fáciles (2–3 cifras con fuente) | ×1 |
-| Compartible («pásaselo a…» tiene destinatario claro) | ×1 |
-Máximo 110. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 15**.
+| **Compartible**: ¿a QUIÉN se lo mandarías? («pásaselo al que siempre va pegado»): destinatario claro y gracioso = 5 (los compartidos son lo que más alcance da; 29-nov) | **×3** |
+| **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×2** |
+Máximo 130. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 15**.
 
 ## Fase 5 · Investigación del top 15
 Por cada una: 1–2 WebSearch para confirmar que el dato central es cierto y tiene fuente (si no, fuera); 3 ganchos alternativos (pregunta,
@@ -127,6 +138,11 @@ Repuntuar con lo aprendido.
 Las N de más puntuación, con estas condiciones: nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; al menos la
 mitad respaldadas por competidores de Instagram y 1 por lo que mejor funciona en el canal; alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
 Orden del lote = orden de publicación: la más fuerte primero.
+**VARIOS GANCHOS POR IDEA (29-nov):** para cada elegida, escribir **5 ganchos de tipos distintos** (pregunta, situación en 2.ª persona, cifra
+que choca, reto «mira/prueba esto», afirmación que contradice lo que crees) y elegir UNO: (1) si `python3 tools/aprendizaje.py experimento`
+asigna un brazo de `gancho_tipo` o `gancho_escrito`, mandar ese tipo; (2) si no, el tipo con MENOR `salto_3s_por_gancho` en
+`ideas/aprendizaje.json` (con n ≥ 3); (3) si no hay datos, el mejor según la rúbrica. Guardar los 5 en la ficha (`ganchos`) y el elegido en
+`gancho`, con su `gancho_pantalla` (≤ 6 palabras, será la PORTADA).
 Guardar: `ideas/rondas/…md` completo; en `banco.json` → `rondas` (fecha, N, elegidas), `reserva` (las del top 15 no elegidas, con su ficha y
 puntuación: se reaprovechan en la siguiente ronda tras recomprobar), `descartadas` (resumen). Commit + push.
 
