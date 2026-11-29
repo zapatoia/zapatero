@@ -313,6 +313,15 @@ Corrige y vuelve a revisar hasta que todo pase.
 - Calendarios: si rueda en días, la etiqueta dice DÍAS siempre (nunca «SEMANAS 28»); la palabra «semanas» va en una pastilla aparte.
 - Escenas en `escenas_parpado.py`: `parpado` (gancho / cierre), `anillo`, `nervio`, `sospechosos`, `vaso`, `magnesio`, `sevasolo`, `medico`; superficie nueva `piel`.
 
+**Documental 23 (29 nov 2026, «¿Por qué nunca consigues resolver un cubo de Rubik?»): primer vídeo de la tarea automática diaria**
+- Pieza nueva reutilizable: **cubo 3×3 en 3D real** (`self.cubo3d`, en `escenas_rubik.py`): 26 piezas con orientación, giros de capa animados,
+  perspectiva y luz. El estado es función pura del tiempo (lista de giros con instantes + caché), así el render en paralelo es coherente.
+  Al girar una capa, se dibuja primero el grupo más lejano y después el más cercano (ordenar solo por caras falla). Icono barato `self.cubo_iso` para mostrar cientos.
+- Bucle exacto: el cierre mezcla el cubo con la MISMA secuencia que define el fotograma 0, así que el último plano coincide con el primero.
+- Cifras enormes (20 dígitos): odómetro propio en dos filas; recorte de cada dígito a ±0,41·px para que no asomen los vecinos.
+- Si una cifra se nombra al final de su escena, se ancla a la primera palabra de la frase («Tardarías») para que dé tiempo a leerla quieta.
+- Escenas en `escenas_rubik.py`: `rubik` (gancho / cierre), `cifra_cubo`, `mar_cubos`, `segundo`, `universos`, `dios`, `camino`, `capas`; superficie nueva `taller`.
+
 **VARIEDAD VISUAL VIGILADA (pedido del usuario, 28 nov 2026)**
 - Antes de diseñar las escenas, leer el `guion.json` de los **5 últimos documentales** y su campo `visual`. El nuevo vídeo debe cambiar respecto
   al anterior en al menos 3 de estos 5 y no repetir combinación exacta con ninguno de los 5: **protagonista** (cara_b / persona_t / mano / objeto

@@ -1,0 +1,269 @@
+{
+ "titulo": "¿Por qué nunca consigues resolver un cubo de Rubik?",
+ "formato": "vertical 1080x1920 (TikTok / Reels)",
+ "voz_modelo": "eleven_v4",
+ "tope_caracteres": 1400,
+ "pausa": 0.45,
+ "sfx": true,
+ "experimento": {
+  "variable": "gancho_tipo",
+  "brazo": "A",
+  "nota": "pregunta directa («¿Por qué…?»)"
+ },
+ "visual": {
+  "protagonista": "objeto sin personaje (cubo 3D real con capas que giran)",
+  "paleta": "propia (taller gris grafito + colores del cubo)",
+  "gancho": "pregunta con objeto (el cubo girando sin parar)",
+  "estructura": "escala imposible → giro (número de Dios) → por qué te cuesta",
+  "transiciones": "zoom/card/mask/whip alternas"
+ },
+ "gancho_pantalla": {
+  "txt": "¿POR QUÉ NUNCA LO RESUELVES?",
+  "hasta": 2.6,
+  "y": 250
+ },
+ "lineas": [
+  {
+   "texto": "¿Por qué nunca consigues resolver un cubo de Rubik?",
+   "tts": "¿Por qué nunca consigues resolver un cubo de Rubik?",
+   "key": "un cubo de Rubik",
+   "escena": {
+    "tipo": "rubik",
+    "surface": "taller",
+    "modo": "gancho",
+    "nunca_word": "nunca",
+    "colores_word": "colores",
+    "seis_word": "seis",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "Porque no juegas contra seis colores.",
+   "tts": "Porque no juegas contra seis colores.",
+   "key": "seis colores"
+  },
+  {
+   "texto": "Juegas contra esto:",
+   "tts": "Juegas contra esto:",
+   "key": "contra esto",
+   "escena": {
+    "tipo": "cifra_cubo",
+    "surface": "dark",
+    "word": "esto",
+    "valor": "43252003274489856000",
+    "unidad": "POSICIONES",
+    "pill_word": "trillones",
+    "pill": "MÁS DE 43 TRILLONES",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "más de cuarenta y tres trillones de posiciones distintas.",
+   "tts": "más de cuarenta y tres trillones de posiciones distintas.",
+   "key": "posiciones distintas"
+  },
+  {
+   "texto": "Y solo una está resuelta.",
+   "tts": "Y solo una está resuelta.",
+   "key": "está resuelta",
+   "escena": {
+    "tipo": "mar_cubos",
+    "surface": "clay",
+    "una_word": "una",
+    "resuelta_word": "resuelta",
+    "txt": "SOLO 1",
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "Imagina probar una por segundo, sin parar ni para dormir.",
+   "tts": "Imagina probar una por segundo, sin parar ni para dormir.",
+   "key": "una por segundo",
+   "escena": {
+    "tipo": "segundo",
+    "surface": "blue",
+    "seg_word": "segundo",
+    "dormir_word": "dormir",
+    "anos_word": "Tardarías",
+    "seg_txt": "1 POSICIÓN / SEGUNDO",
+    "valor": "1370000000000",
+    "unidad": "AÑOS",
+    "pill": "MÁS DE UN BILLÓN",
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Tardarías más de un billón de años.",
+   "tts": "Tardarías más de un billón de años.",
+   "key": "un billón de años"
+  },
+  {
+   "texto": "Casi cien veces la edad del universo.",
+   "tts": "Casi cien veces la edad del universo.",
+   "key": "la edad del universo",
+   "escena": {
+    "tipo": "universos",
+    "surface": "noche",
+    "universo_word": "universo",
+    "cien_word": "cien",
+    "vidas_word": "vidas",
+    "uni_txt": "1 UNIVERSO = 13.800 MILLONES DE AÑOS",
+    "n": 99,
+    "vidas_txt": "NI EN MIL VIDAS",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "A lo loco, no lo sacas ni en mil vidas.",
+   "tts": "A lo loco, no lo sacas ni en mil vidas.",
+   "key": "ni en mil vidas"
+  },
+  {
+   "texto": "Pero aquí viene lo bueno.",
+   "tts": "Pero aquí viene lo bueno.",
+   "key": "lo bueno",
+   "escena": {
+    "tipo": "dios",
+    "surface": "dark",
+    "bueno_word": "bueno",
+    "ano_word": "diez",
+    "ano_txt": "2010",
+    "pcs_word": "ordenadores",
+    "pcs_txt": "ORDENADORES DE GOOGLE",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "En dos mil diez, unos matemáticos lo comprobaron con ordenadores de Google.",
+   "tts": "En dos mil diez, unos matemáticos lo comprobaron con ordenadores de Google.",
+   "key": "ordenadores de Google"
+  },
+  {
+   "texto": "Da igual lo mezclado que esté: cualquier cubo se resuelve en veinte movimientos o menos.",
+   "tts": "Da igual lo mezclado que esté: cualquier cubo se resuelve en veinte movimientos o menos.",
+   "key": "veinte movimientos o menos",
+   "escena": {
+    "tipo": "dios",
+    "surface": "noche",
+    "mezcla_word": "mezclado",
+    "veinte_word": "veinte",
+    "veinte_txt": "MOVIMIENTOS O MENOS",
+    "dios_word": "Dios",
+    "dios_txt": "EL NÚMERO DE DIOS",
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Lo llaman el número de Dios.",
+   "tts": "Lo llaman el número de Dios.",
+   "key": "el número de Dios"
+  },
+  {
+   "texto": "El problema no es el cubo: es que tú no ves ese camino.",
+   "tts": "El problema no es el cubo: es que tú no ves ese camino.",
+   "key": "ese camino",
+   "escena": {
+    "tipo": "camino",
+    "surface": "clay",
+    "camino_word": "camino",
+    "tantea_word": "Tanteas",
+    "deshace_word": "deshaces",
+    "vuelta_word": "vuelta",
+    "ini_txt": "TU CUBO",
+    "fin_txt": "RESUELTO",
+    "corto_txt": "20 PASOS",
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "Tanteas, deshaces lo que tenías y vuelta a empezar.",
+   "tts": "Tanteas, deshaces lo que tenías... y vuelta a empezar.",
+   "key": "vuelta a empezar"
+  },
+  {
+   "texto": "Por eso existen los métodos: capa a capa, siempre los mismos pasos.",
+   "tts": "Por eso existen los métodos: capa a capa, siempre los mismos pasos.",
+   "key": "capa a capa",
+   "escena": {
+    "tipo": "capas",
+    "surface": "blue",
+    "metodo_word": "métodos",
+    "capa_word": "capa",
+    "cien_word": "cien",
+    "siempre_word": "siempre#2",
+    "capas_txt": [
+     "CAPA 1",
+     "CAPA 2",
+     "CAPA 3"
+    ],
+    "mov_txt": "MOVIMIENTOS",
+    "valor": 100,
+    "pill": "≈ 100 MOVIMIENTOS",
+    "ok_txt": "FUNCIONA",
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Son unos cien movimientos, pero funcionan siempre.",
+   "tts": "Son unos cien movimientos, pero funcionan siempre.",
+   "key": "funcionan siempre"
+  },
+  {
+   "texto": "Así que la próxima vez que lo mezcles, recuerda:",
+   "tts": "Así que la próxima vez que lo mezcles... recuerda:",
+   "key": "recuerda",
+   "escena": {
+    "tipo": "rubik",
+    "surface": "taller",
+    "modo": "cierre",
+    "mezcla_word": "mezcles",
+    "veinte_word": "veinte",
+    "cuales_word": "cuáles",
+    "veinte_txt": "A 20 MOVIMIENTOS",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "estás a veinte movimientos de resolverlo.",
+   "tts": "estás a veinte movimientos de resolverlo.",
+   "key": "veinte movimientos"
+  },
+  {
+   "texto": "Solo te falta saber cuáles.",
+   "tts": "Solo te falta saber cuáles.",
+   "key": "saber cuáles"
+  }
+ ],
+ "outro": {
+  "texto": "Pásaselo a quien dice que lo resuelve sin mirar.",
+  "tts": "Pásaselo a quien dice que lo resuelve sin mirar.",
+  "key": "sin mirar",
+  "amigo_word": "quien",
+  "boton": "Compartir",
+  "contacto": "El del cubo",
+  "salida": "23-cubo-rubik-v2.mp4"
+ },
+ "fuentes": [
+  {
+   "dato": "43.252.003.274.489.856.000 posiciones; ninguna necesita más de 20 movimientos (número de Dios); demostrado en julio de 2010 por Rokicki, Kociemba, Davidson y Dethridge con tiempo de cálculo donado por Google (~35 años de CPU)",
+   "url": "https://cube20.org/"
+  },
+  {
+   "dato": "Número de Dios = 20, cálculo en ordenadores de Google",
+   "url": "https://mathworld.wolfram.com/GodsNumber.html"
+  },
+  {
+   "dato": "Prensa: 20 movimientos o menos resuelven cualquier cubo",
+   "url": "https://www.npr.org/2010/08/13/129171107/20-moves-or-less-will-solve-rubiks-cube"
+  },
+  {
+   "dato": "Edad del universo ≈ 13.800 millones de años",
+   "url": "https://svs.gsfc.nasa.gov/30133"
+  },
+  {
+   "dato": "Método por capas (principiantes): capa a capa, ~100–135 movimientos de media",
+   "url": "https://en.wikipedia.org/wiki/Layer-by-layer_method"
+  }
+ ],
+ "calculo": "4,3252·10^19 posiciones a 1/s = 4,3252·10^19 s ÷ 31.557.600 s/año = 1,37·10^12 años (más de un billón); ÷ 13,8·10^9 = 99,3 veces la edad del universo («casi cien»)"
+}

@@ -55,7 +55,13 @@
   }
  ],
  "activo": 0,
- "contador": 0,
- "asignaciones": {},
+ "contador": 1,
+ "asignaciones": {
+  "23-cubo-rubik": {
+   "id": "gancho_tipo",
+   "brazo": "A",
+   "valor": "pregunta directa («¿Por qué…?»)"
+  }
+ },
  "cerrados": []
 }

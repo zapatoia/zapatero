@@ -161,18 +161,25 @@
     "youtube": "2026-12-02T20:30",
     "tiktok": "2026-12-03T15:30"
    }
+  },
+  {
+   "n": "22",
+   "titulo": "¿Por qué hay atascos sin ningún accidente?",
+   "categoria": "física cotidiana",
+   "formula": "por qué",
+   "ruta": null,
+   "nota": "lo sube el usuario a mano (IG/YT 3-dic 14:30, TikTok 3-dic 19:30)"
+  },
+  {
+   "n": "23",
+   "titulo": "¿Por qué nunca consigues resolver un cubo de Rubik?",
+   "categoria": "matemáticas/escala imposible",
+   "formula": "por qué",
+   "ruta": "documentales/23-cubo-rubik",
+   "ronda": "2026-11-29-auto"
   }
  ],
  "reserva": [
-  {
-   "titulo": "¿Por qué hay atascos sin ningún accidente?",
-   "puntos": 84,
-   "categoria": "física cotidiana",
-   "formula": "por qué",
-   "senal": "ahora_lo_pillo 868.993 (~870×)",
-   "estado": "elegida",
-   "ronda": "2026-11-28-3ideas"
-  },
   {
    "titulo": "¿Cuántas veces más vas a ver a tus padres?",
    "puntos": 82,
@@ -370,6 +377,24 @@
    "senal": "favorita del usuario",
    "estado": "reserva",
    "ronda": "2026-11-28-prueba"
+  },
+  {
+   "titulo": "¿Deberías posponer la alarma?",
+   "puntos": 86,
+   "estado": "reserva",
+   "ronda": "2026-11-29-auto"
+  },
+  {
+   "titulo": "Gemínidas: la lluvia de estrellas del 13-14 de diciembre",
+   "puntos": 80,
+   "estado": "reserva",
+   "ronda": "2026-11-29-auto"
+  },
+  {
+   "titulo": "Sudokus / baraja de 52 cartas: combinaciones imposibles",
+   "puntos": 79,
+   "estado": "reserva",
+   "ronda": "2026-11-29-auto"
   }
  ],
  "descartadas": [
@@ -453,5 +478,20 @@
   "proyecto_atom",
   "resultaaquee"
  ],
- "series": []
+ "series": [],
+ "siguiente": {
+  "titulo": "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
+  "gancho_pantalla": "PRUEBA ESTO CON TU UÑA",
+  "puntos": 90,
+  "categoria": "cuerpo humano",
+  "duracion_s": "45-55",
+  "ronda": "2026-11-29-auto",
+  "concepto": "Gancho: el pulgar aprieta la uña, blanquea, cronómetro de 2 s. Corte del lecho de la uña como tubo con sangre (apretar = sale, soltar = el corazón la empuja). Se llama tiempo de relleno capilar, lo miran en urgencias, lo normal < ~2 s. Giro: con frío tarda más sin que pase nada (y con la edad). Prueba de circulación, no diagnóstico. Cierre: vuelve a apretar + 'si tienes dudas, al médico'. Outro: pásaselo al de las manos heladas.",
+  "fuentes": [
+   "https://medlineplus.gov/ency/article/003394.htm",
+   "https://ufhealth.org/conditions-and-treatments/capillary-nail-refill-test",
+   "https://en.wikipedia.org/wiki/Capillary_refill"
+  ],
+  "aviso": "roza el veto de consejos médicos: como curiosidad, sin diagnosticar"
+ }
 }

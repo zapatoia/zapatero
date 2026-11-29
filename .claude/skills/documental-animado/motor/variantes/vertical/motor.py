@@ -1637,6 +1637,8 @@ from escenas_zurdo import instalar as _inst_zurdo          # noqa: E402
 _inst_zurdo(Vertical, globals())
 from escenas_parpado import instalar as _inst_parpado          # noqa: E402
 _inst_parpado(Vertical, globals())
+from escenas_rubik import instalar as _inst_rubik          # noqa: E402
+_inst_rubik(Vertical, globals())
 
 
 def escenas(e):
