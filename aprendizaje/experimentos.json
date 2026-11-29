@@ -55,12 +55,17 @@
   }
  ],
  "activo": 0,
- "contador": 1,
+ "contador": 2,
  "asignaciones": {
   "23-cubo-rubik": {
    "id": "gancho_tipo",
    "brazo": "A",
    "valor": "pregunta directa («¿Por qué…?»)"
+  },
+  "24-paralisis-sueno": {
+   "id": "gancho_tipo",
+   "brazo": "B",
+   "valor": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"
   }
  },
  "cerrados": []
