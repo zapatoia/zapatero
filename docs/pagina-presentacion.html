@@ -1,163 +1,183 @@
-<title>Te Lo Cuento Bro · Piloto automático</title>
+<title>Spyrex</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: landing de una sola columna ancha; héroe nocturno con un móvil que enseña la portada del canal, y secciones claras que bajan como un día. */
+/* Layout: landing de producto muy visual. Héroe con el nombre gigante y el precio de Black Friday; una «cadena» de 4 iconos; 3 móviles; precio otra vez al final. */
 :root{
-  --night:#12102E; --night2:#1E1A4A; --gold:#FFD23F; --gold-ink:#1A1300;
-  --bg:#FAF8F2; --panel:#FFFFFF; --ink:#16132F; --muted:#5D5A7A; --line:#E6E2D6; --soft:#F1EEE4;
-  --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --ink:#0E0B26; --ink2:#1C1650; --violet:#5B3DF5; --gold:#FFD23F; --gold-ink:#1A1300; --pink:#FF4F8B;
+  --bg:#F7F5FF; --panel:#FFFFFF; --text:#16123A; --muted:#625C8F; --line:#E4E0F7;
+  --f-display:"Unbounded", "Arial Black", system-ui, sans-serif;
   --f-body:"Inter", system-ui, -apple-system, sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0E0C24; --panel:#18153A; --ink:#F3F1FF; --muted:#B4B0D6; --line:#2C2860; --soft:#1C1944; color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0E0C24; --panel:#18153A; --ink:#F3F1FF; --muted:#B4B0D6; --line:#2C2860; --soft:#1C1944; color-scheme:dark}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B0920;--panel:#16123D;--text:#F4F2FF;--muted:#B7B1E3;--line:#2B2468;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B0920;--panel:#16123D;--text:#F4F2FF;--muted:#B7B1E3;--line:#2B2468;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
-.in{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.08}
-h2{font-size:clamp(1.6rem,3.6vw,2.4rem);margin-bottom:.5rem}
-h3{font-size:1.15rem}
-p{margin:.35rem 0}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.55}
+.in{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(1.5rem,3.8vw,2.4rem);text-align:center}
+.centro{text-align:center}
+.sub{color:var(--muted);text-align:center;margin:.5rem auto 0;max-width:46ch;font-size:1.05rem}
+/* franja black friday */
+.bf{background:#000;color:#fff;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + .55rem);padding-bottom:.55rem;text-align:center;font:800 .8rem/1.2 var(--f-display);letter-spacing:.12em}
+.bf b{color:var(--gold)}
 /* héroe */
-.hero{background:radial-gradient(120% 90% at 80% 10%, var(--night2), var(--night));color:#fff;
-  margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem);padding-bottom:3.2rem}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:2.2rem;align-items:center}
-.marca{display:inline-block;background:var(--gold);color:var(--gold-ink);font:800 .78rem/1 var(--f-display);letter-spacing:.08em;padding:.5rem .8rem;border-radius:99px}
-.hero h1{font-size:clamp(2.3rem,6vw,4rem);margin:1rem 0 .8rem}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{color:#D9D6F5;font-size:1.1rem;max-width:52ch}
-.pildoras{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
-.pildoras span{border:1px solid #4A4590;border-radius:99px;padding:.4rem .8rem;font-size:.88rem;color:#ECEAFF}
-/* móvil con la portada */
-.movil{justify-self:center;width:min(250px,100%);aspect-ratio:9/18;border-radius:34px;background:#0A0920;border:8px solid #2E2A66;
-  box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative;overflow:hidden}
-.pantalla{position:absolute;inset:0;background:linear-gradient(#26206A,#0E0C2A)}
-.luna{position:absolute;left:14%;top:12%;width:30px;height:30px;border-radius:50%;box-shadow:8px -4px 0 0 #FFF3C4}
-.portada{position:absolute;left:8%;right:8%;top:24%;background:#0A0E1A;border:3px solid var(--gold);border-radius:14px;padding:22px 10px 12px;text-align:center;color:#fff;font:800 1.02rem/1.15 var(--f-display)}
-.portada .et{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--gold-ink);font:800 .55rem/1 var(--f-display);letter-spacing:.06em;padding:.35rem .55rem;border-radius:99px;white-space:nowrap}
-.cama{position:absolute;left:8%;right:8%;bottom:22%;height:16%;border-radius:12px;background:#5B4BC4}
-.cama::before{content:"";position:absolute;left:6%;top:-24%;width:22%;aspect-ratio:1;border-radius:50%;background:#F2C9A5;box-shadow:inset -10px 0 0 #3A2418}
-.subt{position:absolute;left:10%;right:10%;bottom:9%;text-align:center;color:#fff;font:600 .72rem var(--f-body)}
-.subt b{color:var(--gold)}
-@media (max-width:760px){.hero .in{grid-template-columns:1fr}.movil{width:200px}}
-/* secciones */
-section{padding-block:3rem 0}
-.lead{color:var(--muted);max-width:62ch;font-size:1.05rem}
-.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.4rem}
-.paso{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:1.2rem;min-width:0}
-.paso .n{font:800 2.2rem/1 var(--f-display);color:var(--gold);-webkit-text-stroke:1px var(--ink)}
-.paso h3{margin:.6rem 0 .3rem}
-.paso p{color:var(--muted);font-size:.95rem}
-/* un día */
-.dia{display:grid;gap:.8rem;margin-top:1.4rem;max-width:720px}
-.hora{display:grid;grid-template-columns:86px minmax(0,1fr);gap:1rem;align-items:baseline}
-.hora b{font:800 1.4rem var(--f-display);font-variant-numeric:tabular-nums}
-.hora div{border-left:3px solid var(--gold);padding-left:1rem;color:var(--ink)}
-.hora div span{color:var(--muted);display:block;font-size:.92rem}
-/* ventajas */
-.vent{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1.4rem}
-.v{background:var(--soft);border-radius:18px;padding:1.2rem;min-width:0}
-.v h3{margin-bottom:.35rem}
-.v p{color:var(--muted);font-size:.95rem}
-/* tú */
-.tu{background:var(--night);color:#fff;border-radius:24px;padding:2rem;margin-top:3rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.hero{background:radial-gradient(90% 80% at 85% 0%, #3A23C9 0%, var(--ink2) 45%, var(--ink) 100%);color:#fff;padding-block:3rem 3.4rem;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem;align-items:center}
+.logo{font:900 clamp(3.2rem,11vw,6.6rem)/.9 var(--f-display);letter-spacing:-.03em}
+.logo span{color:var(--gold)}
+.claim{font:700 clamp(1.25rem,3vw,1.75rem)/1.2 var(--f-display);margin:.9rem 0 .6rem}
+.hero p{color:#D8D3FF;font-size:1.08rem;max-width:44ch;margin:0}
+.precio{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1rem;margin-top:1.4rem}
+.antes{font:700 1.3rem var(--f-display);color:#9B94D6;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--pink)}
+.ahora{font:900 clamp(2.4rem,6vw,3.4rem)/1 var(--f-display);color:#fff}
+.dto{background:var(--pink);color:#fff;font:800 .9rem/1 var(--f-display);padding:.55rem .75rem;border-radius:10px;transform:rotate(-4deg)}
+.boton{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.4rem;background:var(--gold);color:var(--gold-ink);font:800 1.05rem var(--f-display);padding:1rem 1.5rem;border-radius:99px;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(255,210,63,.35)}
+.boton:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.nota-boton{font-size:.85rem;color:#B9B3EE;margin-top:.6rem;min-height:1.3em}
+/* tarjeta-reloj del héroe */
+.panel-dia{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:1.3rem;display:grid;gap:.75rem}
+.fila-dia{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.8rem;align-items:center;background:rgba(255,255,255,.06);border-radius:14px;padding:.7rem .85rem}
+.fila-dia .h{font:800 1.05rem var(--f-display);color:var(--gold);font-variant-numeric:tabular-nums}
+.fila-dia .t{font-weight:600}
+.ok{width:26px;height:26px;border-radius:50%;background:#2BD37E;display:grid;place-items:center}
+.redes{display:flex;gap:.35rem}
+.redes i{width:22px;height:22px;border-radius:7px;display:block}
+.ig{background:linear-gradient(45deg,#FEDA75,#FA7E1E,#D62976,#962FBF)}
+.tt{background:#111;box-shadow:inset 3px 0 0 #25F4EE,inset -3px 0 0 #FE2C55}
+.yt{background:#FF0000}
+@media (max-width:780px){.hero .in{grid-template-columns:1fr}}
+section{padding-block:3.6rem 0}
+/* cadena de 4 iconos */
+.cadena{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2rem;position:relative}
+.cadena::before{content:"";position:absolute;left:12%;right:12%;top:46px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--violet),var(--pink),var(--gold))}
+.eslabon{text-align:center;position:relative}
+.ico{width:92px;height:92px;margin:0 auto;border-radius:28px;background:var(--panel);border:2px solid var(--line);display:grid;place-items:center;box-shadow:0 10px 24px rgba(40,20,120,.12)}
+.ico svg{width:46px;height:46px}
+.eslabon h3{font-size:1rem;margin-top:.9rem}
+.eslabon p{color:var(--muted);font-size:.92rem;margin:.3rem 0 0}
+@media (max-width:720px){.cadena{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:1.8rem}.cadena::before{display:none}}
+/* números grandes */
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:2rem}
+.num{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:1.4rem;text-align:center}
+.num b{display:block;font:900 clamp(2.4rem,6vw,3.2rem)/1 var(--f-display);background:linear-gradient(135deg,var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.num span{color:var(--muted);font-weight:600}
+/* móviles */
+.moviles{display:flex;justify-content:center;gap:1.2rem;margin-top:2rem;flex-wrap:wrap}
+.tel{width:170px;aspect-ratio:9/17;border-radius:28px;border:7px solid #241D5E;background:linear-gradient(#2A2280,#0F0C30);position:relative;overflow:hidden;box-shadow:0 20px 40px rgba(20,10,80,.3)}
+.tel .cart{position:absolute;left:9%;right:9%;top:20%;background:#0A0E1A;border:2px solid var(--gold);border-radius:10px;padding:14px 6px 8px;color:#fff;text-align:center;font:800 .68rem/1.15 var(--f-display)}
+.tel .cart i{position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--gold-ink);font:800 .42rem/1 var(--f-display);font-style:normal;padding:.25rem .4rem;border-radius:99px;white-space:nowrap}
+.tel .dib{position:absolute;left:50%;bottom:22%;transform:translateX(-50%);width:60px;height:60px}
+.tel .red{position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:8px}
+/* qué haces tú */
+.tu{margin-top:3.6rem;background:linear-gradient(135deg,var(--ink2),var(--ink));color:#fff;border-radius:28px;padding:2.2rem 1.6rem;text-align:center}
 .tu h2{color:#fff}
-.tu ul{list-style:none;padding:0;margin:.4rem 0 0;display:grid;gap:.55rem}
-.tu li{padding-left:1.7rem;position:relative;color:#E4E1FF}
-.tu li::before{content:"";position:absolute;left:0;top:.45rem;width:.9rem;height:.5rem;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
-/* preguntas */
-.faq{display:grid;gap:.6rem;margin-top:1.2rem;max-width:760px}
-details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
-summary{cursor:pointer;font:700 1rem var(--f-display)}
-summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
-details p{color:var(--muted);margin-top:.5rem}
-.cta{text-align:center;padding-block:3.2rem 1rem}
-.cta h2{font-size:clamp(1.8rem,4.6vw,3rem)}
-.cta p{color:var(--muted)}
-.boton{display:inline-block;margin-top:1rem;background:var(--gold);color:var(--gold-ink);font:800 1.05rem var(--f-display);padding:.9rem 1.4rem;border-radius:99px;user-select:all}
-footer{color:var(--muted);font-size:.82rem;text-align:center;padding-block:1.5rem 0}
+.tu .grande{font:900 clamp(2.6rem,8vw,4.6rem)/1 var(--f-display);color:var(--gold);margin:.6rem 0}
+.tu p{color:#D8D3FF;max-width:48ch;margin:0 auto}
+/* incluye */
+.incluye{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.7rem;margin-top:1.6rem}
+.inc{display:flex;gap:.7rem;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:.85rem 1rem;font-weight:600}
+.inc svg{flex:0 0 26px;width:26px;height:26px}
+/* cierre */
+.cierre{margin-top:3.6rem;text-align:center;background:#000;color:#fff;border-radius:28px;padding:2.4rem 1.4rem}
+.cierre .precio{justify-content:center}
+.cierre .boton{margin-top:1.2rem}
+.legal{font-size:.78rem;color:var(--muted);text-align:center;margin-top:1.4rem;max-width:70ch;margin-inline:auto}
+@media (prefers-reduced-motion: no-preference){.boton{transition:transform .15s}.boton:hover{transform:translateY(-2px)}}
 </style>
+
+<div class="bf">BLACK FRIDAY · <b>−60 %</b> SOLO AHORA</div>
 
 <header class="hero">
   <div class="in">
     <div>
-      <span class="marca">TE LO CUENTO BRO</span>
-      <h1>Tu canal de vídeos, en <em>piloto automático</em>.</h1>
-      <p>Cada día salen dos vídeos animados nuevos, con tu propia voz, y se publican solos en Instagram, TikTok y YouTube. Tú no editas nada.</p>
-      <div class="pildoras"><span>2 vídeos al día</span><span>Tu voz</span><span>3 redes a la vez</span><span>Aprende cada semana</span></div>
+      <div class="logo">SPY<span>REX</span></div>
+      <div class="claim">Tu canal de vídeos virales, en piloto automático.</div>
+      <p>2 vídeos animados al día, con tu voz, publicados solos en Instagram, TikTok y YouTube.</p>
+      <div class="precio"><span class="antes">99 €</span><span class="ahora">39,99 €</span><span class="dto">−60 % BLACK FRIDAY</span></div>
+      <button class="boton" id="quiero" type="button">Lo quiero
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="nota-boton" id="nota" aria-live="polite">Escríbeme por mensaje a <b>@telocuentobro</b></div>
     </div>
-    <div class="movil" aria-label="Ejemplo de un vídeo del canal en el móvil">
-      <div class="pantalla"><div class="luna"></div>
-        <div class="portada"><span class="et">TE LO CUENTO BRO</span>NO PUEDES MOVER NI UN DEDO</div>
-        <div class="cama"></div>
-        <div class="subt">Te despiertas de madrugada… <b>ni un dedo</b></div>
-      </div>
+    <div class="panel-dia" aria-label="Un día con Spyrex">
+      <div class="fila-dia"><span class="h">07:47</span><span class="t">Spyrex se pone a trabajar</span><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></div>
+      <div class="fila-dia"><span class="h">14:30</span><span class="t">Vídeo 1 publicado</span><span class="redes"><i class="ig"></i><i class="tt"></i><i class="yt"></i></span></div>
+      <div class="fila-dia"><span class="h">19:30</span><span class="t">Vídeo 2 publicado</span><span class="redes"><i class="ig"></i><i class="tt"></i><i class="yt"></i></span></div>
+      <div class="fila-dia"><span class="h">🔔</span><span class="t">Aviso en tu móvil</span><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></div>
     </div>
   </div>
 </header>
 
 <main class="in">
   <section>
-    <h2>Así de fácil funciona</h2>
-    <p class="lead">Detrás hay un pequeño equipo de producción que trabaja solo. Hace en una hora lo que a una persona le llevaría una tarde entera.</p>
-    <div class="pasos">
-      <div class="paso"><div class="n">1</div><h3>Busca qué está funcionando</h3><p>Mira qué temas están arrasando ahora mismo en cuentas parecidas, incluso en inglés, y elige los que más pueden gustar.</p></div>
-      <div class="paso"><div class="n">2</div><h3>Escribe y pone tu voz</h3><p>Escribe un guion corto y entretenido, con datos comprobados, y lo graba con tu voz. Luego revisa que se entienda todo.</p></div>
-      <div class="paso"><div class="n">3</div><h3>Lo anima</h3><p>Dibuja y anima cada escena, añade subtítulos y efectos de sonido, y lo deja listo para el móvil.</p></div>
-      <div class="paso"><div class="n">4</div><h3>Lo publica y aprende</h3><p>Lo sube a tus tres redes a su hora y, días después, mira cómo ha ido para hacer el siguiente aún mejor.</p></div>
+    <h2>Así trabaja Spyrex</h2>
+    <p class="sub">Cuatro pasos. Todos los hace él.</p>
+    <div class="cadena">
+      <div class="eslabon"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div><h3>Encuentra la idea</h3><p>Lo que está arrasando ahora.</p></div>
+      <div class="eslabon"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#C0347E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>Pone tu voz</h3><p>Guion corto y tu voz real.</p></div>
+      <div class="eslabon"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#E07A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="#E07A00"/></svg></div><h3>Lo anima</h3><p>Dibujos, subtítulos y sonidos.</p></div>
+      <div class="eslabon"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E9E5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l16-8L4 4l3 8z"/><path d="M7 12h6"/></svg></div><h3>Lo publica</h3><p>En tus 3 redes, a su hora.</p></div>
     </div>
   </section>
 
   <section>
-    <h2>Un día cualquiera</h2>
-    <p class="lead">Mientras desayunas, tu canal ya está trabajando.</p>
-    <div class="dia">
-      <div class="hora"><b>07:47</b><div>Empieza el primer vídeo del día.<span>Busca la idea, escribe, graba la voz y anima.</span></div></div>
-      <div class="hora"><b>12:47</b><div>Empieza el segundo.<span>Usa una idea que ya dejó preparada por la mañana.</span></div></div>
-      <div class="hora"><b>14:30</b><div>Sale el primer vídeo en Instagram, TikTok y YouTube.<span>Con su portada, su texto y una pregunta para que la gente comente.</span></div></div>
-      <div class="hora"><b>19:30</b><div>Sale el segundo.<span>Y te llega un aviso al móvil con todo lo que se ha publicado.</span></div></div>
+    <div class="numeros">
+      <div class="num"><b>2</b><span>vídeos nuevos al día</span></div>
+      <div class="num"><b>3</b><span>redes a la vez</span></div>
+      <div class="num"><b>0</b><span>minutos editando</span></div>
     </div>
   </section>
 
   <section>
-    <h2>Por qué funciona</h2>
-    <div class="vent">
-      <div class="v"><h3>Ideas que ya han demostrado gustar</h3><p>No adivina: parte de lo que está funcionando hoy y le da tu toque.</p></div>
-      <div class="v"><h3>Engancha desde el primer segundo</h3><p>Cada vídeo empieza con una frase y una imagen que paran el dedo, y acaba enganchando con el principio para que se vea otra vez.</p></div>
-      <div class="v"><h3>Se reconoce de lejos</h3><p>Todas las portadas llevan el mismo estilo, así tu perfil se ve ordenado y con personalidad.</p></div>
-      <div class="v"><h3>Suena bien</h3><p>Tu voz de siempre y más de cien efectos de sonido reales, de los que se usan en los vídeos virales.</p></div>
-      <div class="v"><h3>Cada semana, un poco mejor</h3><p>Mira qué vídeos gustan más y por qué, prueba cosas nuevas poco a poco y se queda con lo que funciona. Los lunes te cuenta qué ha aprendido.</p></div>
-      <div class="v"><h3>Nunca publica algo roto</h3><p>Si la voz no se entiende o algo falla, ese vídeo no sale. Y si hay un problema, te avisa.</p></div>
+    <h2>Vídeos que enganchan</h2>
+    <p class="sub">Todas las portadas con el mismo estilo: tu perfil se reconoce de lejos.</p>
+    <div class="moviles" aria-hidden="true">
+      <div class="tel"><div class="cart"><i>TE LO CUENTO BRO</i>NO PUEDES MOVER NI UN DEDO</div>
+        <svg class="dib" viewBox="0 0 60 60"><rect x="4" y="34" width="52" height="16" rx="5" fill="#5B4BC4"/><circle cx="16" cy="30" r="9" fill="#F2C9A5"/></svg><i class="red ig"></i></div>
+      <div class="tel"><div class="cart"><i>TE LO CUENTO BRO</i>¿POR QUÉ NUNCA LO RESUELVES?</div>
+        <svg class="dib" viewBox="0 0 60 60"><rect x="12" y="12" width="36" height="36" rx="5" fill="#222"/><rect x="15" y="15" width="9" height="9" fill="#E33"/><rect x="26" y="15" width="9" height="9" fill="#FFD23F"/><rect x="37" y="15" width="9" height="9" fill="#2B6"/><rect x="15" y="26" width="9" height="9" fill="#26F"/><rect x="26" y="26" width="9" height="9" fill="#FFF"/><rect x="37" y="26" width="9" height="9" fill="#F80"/><rect x="15" y="37" width="9" height="9" fill="#2B6"/><rect x="26" y="37" width="9" height="9" fill="#E33"/><rect x="37" y="37" width="9" height="9" fill="#26F"/></svg><i class="red tt"></i></div>
+      <div class="tel"><div class="cart"><i>TE LO CUENTO BRO</i>¿TE TIEMBLA EL OJO?</div>
+        <svg class="dib" viewBox="0 0 60 60"><ellipse cx="30" cy="30" rx="26" ry="15" fill="#fff"/><circle cx="30" cy="30" r="10" fill="#3BAA5C"/><circle cx="30" cy="30" r="4.5" fill="#111"/></svg><i class="red yt"></i></div>
     </div>
   </section>
 
   <div class="tu">
-    <div><h2>Lo que haces tú</h2><p style="color:#D9D6F5">Casi nada. Y lo poco que haces es lo divertido.</p></div>
-    <ul>
-      <li>Mirar el aviso del móvil y ver tus vídeos publicados.</li>
-      <li>Si te apetece, mandar algún vídeo que te haya gustado para inspirarlo.</li>
-      <li>Decidir los cambios grandes (estilo, horarios, voz). Lo demás lo decide solo.</li>
-    </ul>
+    <h2>¿Y qué haces tú?</h2>
+    <div class="grande">Nada.</div>
+    <p>Mira el aviso del móvil y disfruta viendo tus vídeos publicados. Spyrex además aprende cada semana qué funciona mejor y lo repite.</p>
   </div>
 
   <section>
-    <h2>Preguntas rápidas</h2>
-    <div class="faq">
-      <details><summary>¿Tengo que saber editar vídeos?</summary><p>No. Todo se hace solo, desde la idea hasta la publicación.</p></details>
-      <details><summary>¿Sale de verdad mi voz?</summary><p>Sí. Se usa tu voz clonada, siempre la misma, y cada vídeo se revisa para comprobar que se entiende todo bien.</p></details>
-      <details><summary>¿Y si un día algo sale mal?</summary><p>Ese vídeo no se publica y te llega un aviso. Al día siguiente sigue con normalidad.</p></details>
-      <details><summary>¿Se repiten los temas?</summary><p>No. Guarda todo lo que ya ha hecho y busca ideas nuevas cada día.</p></details>
-      <details><summary>¿Qué necesita para funcionar?</summary><p>Tres suscripciones: la de la voz, la de la herramienta que publica en tus redes y la de Claude, que es quien lo hace todo.</p></details>
+    <h2>Todo incluido</h2>
+    <div class="incluye">
+      <div class="inc"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Ideas virales cada día</div>
+      <div class="inc"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Tu voz en todos los vídeos</div>
+      <div class="inc"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Animación, subtítulos y +100 sonidos</div>
+      <div class="inc"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Publicación automática en 3 redes</div>
+      <div class="inc"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Portadas con tu estilo</div>
+      <div class="inc"><svg viewBox="0 0 24 24" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Mejora sola cada semana</div>
     </div>
   </section>
 
-  <div class="cta">
-    <h2>¿Quieres uno así para tu marca?</h2>
-    <p>Escríbeme y te cuento cómo montarlo.</p>
-    <span class="boton">@telocuentobro</span>
+  <div class="cierre">
+    <h2 style="color:#fff">Black Friday</h2>
+    <div class="precio"><span class="antes">99 €</span><span class="ahora">39,99 €</span><span class="dto">−60 %</span></div>
+    <button class="boton" id="quiero2" type="button">Quiero Spyrex</button>
+    <div class="nota-boton" id="nota2" aria-live="polite">Escríbeme por mensaje a <b>@telocuentobro</b></div>
   </div>
-  <footer>Te Lo Cuento Bro · documentales animados que se hacen solos</footer>
+
+  <p class="legal">Spyrex necesita tus propias cuentas de voz (ElevenLabs), publicación (Metricool) y Claude; su coste no está incluido en el precio.</p>
 </main>
+
+<script>
+for (const [b, n] of [["quiero","nota"],["quiero2","nota2"]]) {
+  document.getElementById(b).addEventListener("click", () => {
+    const nota = document.getElementById(n);
+    const fin = () => { nota.innerHTML = "Copiado: <b>@telocuentobro</b> · escríbeme por mensaje directo"; };
+    try { navigator.clipboard.writeText("@telocuentobro").then(fin, () => { nota.innerHTML = "Escríbeme por mensaje a <b>@telocuentobro</b>"; }); }
+    catch (e) { nota.innerHTML = "Escríbeme por mensaje a <b>@telocuentobro</b>"; }
+  });
+}
+</script>
