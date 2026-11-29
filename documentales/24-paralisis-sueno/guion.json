@@ -6,38 +6,193 @@
  "sfx": true,
  "bucle": true,
  "gancho_pantalla": "NO PUEDES MOVER NI UN DEDO",
- "experimento": {"variable": "gancho_tipo", "brazo": "B", "nota": "situación en 2.ª persona con la pregunta después"},
- "visual": {"protagonista": "personaje (persona en la cama, de lado)", "paleta": "dormitorio de noche (violeta y luna)", "gancho": "situación: ojos abiertos, no se mueve", "estructura": "situación angustiosa → mecanismo (interruptor) → alucinaciones → cifras → consejos → salida (dedo) → bucle", "transiciones": "card / zoom / mask / whip"},
+ "experimento": {
+  "variable": "gancho_tipo",
+  "brazo": "B",
+  "nota": "situación en 2.ª persona con la pregunta después"
+ },
+ "visual": {
+  "protagonista": "personaje (persona en la cama, de lado)",
+  "paleta": "dormitorio de noche (violeta y luna)",
+  "gancho": "situación: ojos abiertos, no se mueve",
+  "estructura": "situación angustiosa → mecanismo (interruptor) → alucinaciones → cifras → consejos → salida (dedo) → bucle",
+  "transiciones": "card / zoom / mask / whip"
+ },
  "lineas": [
-  {"texto": "Te despiertas de madrugada, abres los ojos... y no puedes mover ni un dedo.", "tts": "Te despiertas de madrugada, abres los ojos... y no puedes mover ni un dedo.", "key": "ni un dedo",
-   "escena": {"tipo": "paralisis", "surface": "dormitorio", "modo": "gancho", "quieto_word": "mover", "grito_word": "gritar", "sombra_word": "puerta", "nombre_word": "parálisis", "nombre_txt": "PARÁLISIS DEL SUEÑO", "transicion": "card"}},
-  {"texto": "Quieres gritar, y no sale nada.", "tts": "Quieres gritar, y no sale nada.", "key": "no sale nada"},
-  {"texto": "Y encima notas a alguien en la puerta.", "tts": "Y encima... notas a alguien en la puerta.", "key": "en la puerta"},
-  {"texto": "Tranquilo: se llama parálisis del sueño, y no es nada paranormal.", "tts": "Tranquilo: se llama parálisis del sueño, y no es nada paranormal.", "key": "nada paranormal"},
-  {"texto": "Cuando sueñas, tu cerebro apaga los músculos,", "tts": "Cuando sueñas, tu cerebro apaga los músculos,", "key": "apaga los músculos",
-   "escena": {"tipo": "interruptor", "surface": "dark", "apaga_word": "apaga", "sueno_word": "correr", "despierta_word": "despiertas", "transicion": "zoom"}},
-  {"texto": "para que no te pongas a correr de verdad mientras sueñas.", "tts": "para que no te pongas a correr de verdad mientras sueñas.", "key": "de verdad"},
-  {"texto": "Pero a veces te despiertas antes de que los vuelva a encender.", "tts": "Pero a veces te despiertas antes de que los vuelva a encender.", "key": "vuelva a encender"},
-  {"texto": "Tu mente está despierta, y tu cuerpo, todavía apagado.", "tts": "Tu mente está despierta... y tu cuerpo, todavía apagado.", "key": "todavía apagado"},
-  {"texto": "Y como el cerebro sigue medio soñando, ves cosas que no están: sombras, ojos...", "tts": "Y como el cerebro sigue medio soñando, ves cosas que no están: sombras, ojos...", "key": "que no están",
-   "escena": {"tipo": "alucina", "surface": "noche", "sombra_word": "sombras", "ojos_word": "ojos", "pill": "MEDIO SOÑANDO", "transicion": "mask"}},
-  {"texto": "o alguien sentado encima de tu pecho.", "tts": "o alguien sentado encima de tu pecho.", "key": "encima de tu pecho"},
-  {"texto": "Le pasa a unas ocho de cada cien personas alguna vez en la vida.", "tts": "Le pasa a unas ocho de cada cien personas alguna vez en la vida.", "key": "ocho de cada cien",
-   "escena": {"tipo": "personas", "surface": "dormitorio", "ocho_word": "ocho", "estudiantes_word": "estudiantes", "transicion": "whip"}},
-  {"texto": "Y a casi treinta de cada cien estudiantes.", "tts": "Y a casi treinta de cada cien estudiantes.", "key": "estudiantes"},
-  {"texto": "Pasa más si duermes poco, boca arriba o con horarios locos.", "tts": "Pasa más si duermes poco, boca arriba... o con horarios locos.", "key": "boca arriba",
-   "escena": {"tipo": "consejos", "surface": "dormitorio", "items": [{"word": "poco", "tipo": "poco", "txt": "DUERMES POCO"}, {"word": "arriba", "tipo": "arriba", "txt": "BOCA ARRIBA"}, {"word": "horarios", "tipo": "horario", "txt": "HORARIOS LOCOS"}], "segundos_word": "segundos", "inofensivo_word": "inofensivo", "transicion": "card"}},
-  {"texto": "Dura de unos segundos a un par de minutos, y es inofensivo.", "tts": "Dura de unos segundos a un par de minutos... y es inofensivo.", "key": "es inofensivo"},
-  {"texto": "Para salir antes, intenta mover solo un dedo.", "tts": "Para salir antes, intenta mover solo un dedo.", "key": "solo un dedo",
-   "escena": {"tipo": "paralisis", "surface": "dormitorio", "modo": "cierre", "dedo_word": "dedo", "transicion": "zoom"}},
-  {"texto": "Pásaselo a ese amigo que jura que vio un fantasma.", "tts": "Pásaselo a ese amigo que jura que vio un fantasma.", "key": "vio un fantasma"},
-  {"texto": "Así que tranquilo, si algún día", "tts": "Así que tranquilo, si algún día,", "key": "si algún día"}
+  {
+   "texto": "Te despiertas de madrugada, abres los ojos... y no puedes mover ni un dedo.",
+   "tts": "Te despiertas de madrugada, abres los ojos... y no puedes mover ni un dedo.",
+   "key": "ni un dedo",
+   "escena": {
+    "tipo": "paralisis",
+    "surface": "dormitorio",
+    "modo": "gancho",
+    "quieto_word": "mover",
+    "grito_word": "gritar",
+    "sombra_word": "puerta",
+    "nombre_word": "parálisis",
+    "nombre_txt": "PARÁLISIS DEL SUEÑO",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "Quieres gritar, y no sale nada.",
+   "tts": "Quieres gritar, y no sale nada.",
+   "key": "no sale nada"
+  },
+  {
+   "texto": "Y encima notas a alguien en la puerta.",
+   "tts": "Y encima... notas a alguien en la puerta.",
+   "key": "en la puerta"
+  },
+  {
+   "texto": "Tranquilo: se llama parálisis del sueño, y no es nada paranormal.",
+   "tts": "Tranquilo: se llama parálisis del sueño, y no es nada paranormal.",
+   "key": "nada paranormal"
+  },
+  {
+   "texto": "Cuando sueñas, tu cerebro apaga los músculos,",
+   "tts": "Cuando sueñas, tu cerebro apaga los músculos,",
+   "key": "apaga los músculos",
+   "escena": {
+    "tipo": "interruptor",
+    "surface": "dark",
+    "apaga_word": "apaga",
+    "sueno_word": "correr",
+    "despierta_word": "despiertas",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "para que no te pongas a correr de verdad mientras sueñas.",
+   "tts": "para que no te pongas a correr de verdad mientras sueñas.",
+   "key": "de verdad"
+  },
+  {
+   "texto": "Pero a veces te despiertas antes de que los vuelva a encender.",
+   "tts": "Pero a veces te despiertas antes de que los vuelva a encender.",
+   "key": "vuelva a encender"
+  },
+  {
+   "texto": "Tu mente está despierta, y tu cuerpo, todavía apagado.",
+   "tts": "Tu mente está despierta... y tu cuerpo, todavía apagado.",
+   "key": "todavía apagado"
+  },
+  {
+   "texto": "Y como el cerebro sigue medio soñando, ves cosas que no están: sombras, ojos...",
+   "tts": "Y como el cerebro sigue medio soñando, ves cosas que no están: sombras, ojos...",
+   "key": "que no están",
+   "escena": {
+    "tipo": "alucina",
+    "surface": "noche",
+    "sombra_word": "sombras",
+    "ojos_word": "ojos",
+    "pill": "MEDIO SOÑANDO",
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "o alguien sentado encima de tu pecho.",
+   "tts": "o alguien sentado encima de tu pecho.",
+   "key": "encima de tu pecho"
+  },
+  {
+   "texto": "Le pasa a unas ocho de cada cien personas alguna vez en la vida.",
+   "tts": "Le pasa a unas ocho de cada cien personas alguna vez en la vida.",
+   "key": "ocho de cada cien",
+   "escena": {
+    "tipo": "personas",
+    "surface": "dormitorio",
+    "ocho_word": "ocho",
+    "estudiantes_word": "estudiantes",
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Y a casi treinta de cada cien estudiantes.",
+   "tts": "Y a casi treinta de cada cien estudiantes.",
+   "key": "estudiantes"
+  },
+  {
+   "texto": "Pasa más si duermes poco, boca arriba o con horarios locos.",
+   "tts": "Pasa más si duermes poco, boca arriba... o con horarios locos.",
+   "key": "boca arriba",
+   "escena": {
+    "tipo": "consejos",
+    "surface": "dormitorio",
+    "items": [
+     {
+      "word": "poco",
+      "tipo": "poco",
+      "txt": "DUERMES POCO"
+     },
+     {
+      "word": "arriba",
+      "tipo": "arriba",
+      "txt": "BOCA ARRIBA"
+     },
+     {
+      "word": "horarios",
+      "tipo": "horario",
+      "txt": "HORARIOS LOCOS"
+     }
+    ],
+    "segundos_word": "segundos",
+    "inofensivo_word": "inofensivo",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "Dura de unos segundos a un par de minutos, y es inofensivo.",
+   "tts": "Dura de unos segundos a un par de minutos... y es inofensivo.",
+   "key": "es inofensivo"
+  },
+  {
+   "texto": "Para salir antes, intenta mover solo un dedo.",
+   "tts": "Para salir antes, intenta mover solo un dedo.",
+   "key": "solo un dedo",
+   "escena": {
+    "tipo": "paralisis",
+    "surface": "dormitorio",
+    "modo": "cierre",
+    "dedo_word": "dedo",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "Pásaselo a ese amigo que jura que vio un fantasma.",
+   "tts": "Pásaselo a ese amigo que jura que vio un fantasma.",
+   "key": "vio un fantasma"
+  },
+  {
+   "texto": "Así que tranquilo, si algún día",
+   "tts": "Así que tranquilo, si algún día,",
+   "key": "si algún día"
+  }
  ],
  "fuentes": [
-  {"dato": "7,6 % de la población general y 28,3 % de los estudiantes han tenido al menos un episodio (metaanálisis de Sharpless y Barber, 36.533 personas)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/"},
-  {"dato": "Atonía muscular del sueño REM que sigue activa al despertar; más probable boca arriba", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/"},
-  {"dato": "Dura de segundos a unos minutos; no es peligrosa", "url": "https://www.upmc.com/healthbeat-es/salud-y-bienestar/paralisis-del-sueno"},
-  {"dato": "Alucinaciones: presencia en la habitación, presión en el pecho", "url": "https://www.cnnchile.com/mundo/que-es-el-demonio-de-la-paralisis-del-sueno-la-ciencia-detras-de-este-inquietante-fenomeno/"},
-  {"dato": "Factores: falta de sueño, estrés, horarios irregulares, dormir boca arriba; para salir, intentar mover los dedos", "url": "https://www.tuasaude.com/es/paralisis-del-sueno/"}
- ]
+  {
+   "dato": "7,6 % de la población general y 28,3 % de los estudiantes han tenido al menos un episodio (metaanálisis de Sharpless y Barber, 36.533 personas)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/"
+  },
+  {
+   "dato": "Atonía muscular del sueño REM que sigue activa al despertar; más probable boca arriba",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/"
+  },
+  {
+   "dato": "Dura de segundos a unos minutos; no es peligrosa",
+   "url": "https://www.upmc.com/healthbeat-es/salud-y-bienestar/paralisis-del-sueno"
+  },
+  {
+   "dato": "Alucinaciones: presencia en la habitación, presión en el pecho",
+   "url": "https://www.cnnchile.com/mundo/que-es-el-demonio-de-la-paralisis-del-sueno-la-ciencia-detras-de-este-inquietante-fenomeno/"
+  },
+  {
+   "dato": "Factores: falta de sueño, estrés, horarios irregulares, dormir boca arriba; para salir, intentar mover los dedos",
+   "url": "https://www.tuasaude.com/es/paralisis-del-sueno/"
+  }
+ ],
+ "qa_aceptadas": {
+  "zona_segura": "medido con fotogramas a 3, 13, 20, 30, 38, 45 y 54 s: arriba = ventana, pared ondulada y fondos a sangre (dormitorio, alucina); derecha = pie de la cama y pared de fondo. Ningún texto, pastilla, cifra, candado ni sombra pasa de x=950 ni de y<150 (el tercer candado se movió hacia dentro tras el primer render)."
+ }
 }

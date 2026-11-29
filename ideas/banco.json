@@ -177,6 +177,15 @@
    "formula": "por qué",
    "ruta": "documentales/23-cubo-rubik",
    "ronda": "2026-11-29-auto"
+  },
+  {
+   "n": 24,
+   "titulo": "Parálisis del sueño: te despiertas y no puedes moverte",
+   "categoria": "sueño",
+   "formula": "por qué",
+   "ruta": "documentales/24-paralisis-sueno",
+   "nota": 80,
+   "publicado": "2026-11-29 (a mano por el usuario)"
   }
  ],
  "reserva": [
@@ -186,15 +195,6 @@
    "categoria": "tiempo/emocional",
    "formula": "cuenta con tu tiempo",
    "senal": "elporquepasaesto 539.215 (~1.300×)",
-   "estado": "elegida",
-   "ronda": "2026-11-28-3ideas"
-  },
-  {
-   "titulo": "Parálisis del sueño: te despiertas y no puedes moverte",
-   "puntos": 80,
-   "categoria": "sueño",
-   "formula": "por qué",
-   "senal": "dorzzen.sleep 124.379 (~80×) + encaje canal",
    "estado": "elegida",
    "ronda": "2026-11-28-3ideas"
   },

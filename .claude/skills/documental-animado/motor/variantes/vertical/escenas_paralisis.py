@@ -118,7 +118,7 @@ def instalar(V, G):
         c.save(); c.translate(500, 860); c.scale(1.32, 1.32); c.translate(-500, -860)   # persona y cama grandes
         persona(c, t, px, py, dedo=dedo)
         # candados: gancho → aparecen; cierre → ya puestos y saltan con el dedo
-        pos = [(px + 345, py - 40), (px + 270, py - 70), (px + 520, py - 30)]
+        pos = [(px + 345, py - 40), (px + 255, py - 70), (px + 450, py - 45)]
         for j, (x, y) in enumerate(pos):
             if cierre:
                 ub = TI.clamp((t - td - .5 - .12 * j) / .45)

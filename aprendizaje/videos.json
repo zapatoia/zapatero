@@ -123,6 +123,64 @@
    "metricas": {},
    "exito": null,
    "diagnostico": null
+  },
+  {
+   "id": "24-paralisis-sueno",
+   "titulo": "Parálisis del sueño: te despiertas y no puedes moverte",
+   "registrado": "2026-11-29",
+   "duracion_s": 58.1,
+   "estructura": {
+    "t_primera_palabra": 0.0,
+    "palabras_3s": 8,
+    "palabras_gancho": 14,
+    "t_primer_cambio": 14.9,
+    "n_cambios": 5,
+    "cambios_por_min": 5.2,
+    "palabras_por_s": 2.89,
+    "frase_media": 9.9,
+    "cifra_en_gancho": false,
+    "gancho_escrito_palabras": 6,
+    "bucle": true,
+    "final_abierto": true
+   },
+   "tramo": "55-70s",
+   "gancho_texto": "Te despiertas de madrugada, abres los ojos... y no puedes mover ni un dedo.",
+   "gancho_tipo": "situacion",
+   "gancho_pantalla": "NO PUEDES MOVER NI UN DEDO",
+   "idea": {
+    "nota": 80,
+    "categoria": "sueño",
+    "formula": "por qué",
+    "desglose": null
+   },
+   "visual": {
+    "kit": "kit1",
+    "protagonista": "personaje (persona en la cama, de lado)",
+    "estructura": "situación angustiosa → mecanismo (interruptor) → alucinaciones → cifras → consejos → salida (dedo) → bucle",
+    "n_escenas": 6,
+    "escenas": [
+     "paralisis",
+     "interruptor",
+     "alucina",
+     "personas",
+     "consejos",
+     "paralisis"
+    ],
+    "seg_por_escena": 9.7
+   },
+   "experimento": {
+    "id": "gancho_tipo",
+    "brazo": "B",
+    "valor": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"
+   },
+   "publicaciones": {
+    "instagram": "2026-11-29T21:00",
+    "youtube": "2026-11-29T21:00",
+    "tiktok": "2026-11-29T21:00"
+   },
+   "metricas": {},
+   "exito": null,
+   "diagnostico": null
   }
  ]
 }
