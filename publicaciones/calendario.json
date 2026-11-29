@@ -20,32 +20,35 @@
   {
    "video": "21-parpado-tiembla",
    "red": "instagram",
-   "fecha": "2026-12-02T20:30",
-   "id": 445209284,
+   "fecha": "2026-12-02T19:30",
+   "id": 446686488,
    "uuid": "-5428310908065264696",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-5428310908065264696",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/17257e583ec1feebb9eb1cbb75fa26e8e9faf590/documentales/21-parpado-tiembla/final/21-parpado-tiembla-v2.mp4",
-   "estado": "programado"
+   "estado": "programado",
+   "nota": "movido el 29-nov a los huecos nuevos (antes 20:30 / 15:30)"
   },
   {
    "video": "21-parpado-tiembla",
    "red": "youtube",
-   "fecha": "2026-12-02T20:30",
-   "id": 445209325,
+   "fecha": "2026-12-02T19:30",
+   "id": 446686581,
    "uuid": "6248026755745072755",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=6248026755745072755",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/17257e583ec1feebb9eb1cbb75fa26e8e9faf590/documentales/21-parpado-tiembla/final/21-parpado-tiembla-v2.mp4",
-   "estado": "programado"
+   "estado": "programado",
+   "nota": "movido el 29-nov a los huecos nuevos (antes 20:30 / 15:30)"
   },
   {
    "video": "21-parpado-tiembla",
    "red": "tiktok",
-   "fecha": "2026-12-03T15:30",
-   "id": 445209345,
+   "fecha": "2026-12-03T14:30",
+   "id": 446686635,
    "uuid": "-1218774046331616918",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-1218774046331616918",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/17257e583ec1feebb9eb1cbb75fa26e8e9faf590/documentales/21-parpado-tiembla/final/21-parpado-tiembla-v2.mp4",
-   "estado": "programado"
+   "estado": "programado",
+   "nota": "movido el 29-nov a los huecos nuevos (antes 20:30 / 15:30)"
   },
   {
    "video": "23-cubo-rubik",
