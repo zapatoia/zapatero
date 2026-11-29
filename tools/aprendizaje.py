@@ -20,6 +20,10 @@ Claude solo trae los datos de Metricool (3 llamadas) y este script hace TODO el 
           (máx. 2 cambios por semana, mínimo 3 vídeos por grupo) en aprendizaje/reglas.json.
   python3 tools/aprendizaje.py resumen
         → estado en pocas líneas (para el log del día).
+  python3 tools/aprendizaje.py proponer id=… area=… desc=… A=… B=… objetivo=…
+        → experimento NUEVO propuesto por el sistema (solo áreas permitidas); se anuncia el lunes y empieza a los 5 días salvo veto.
+  python3 tools/aprendizaje.py vetar <id>
+        → el usuario no quiere ese experimento: no se hará.
 """
 import json, math, re, statistics as st, sys
 from datetime import datetime, timedelta
@@ -93,6 +97,30 @@ def tipo_gancho(frase):
 def tramo(d):
     return "<55s" if d < 55 else "55-70s" if d < 70 else "70-85s" if d < 85 else ">85s"
 
+def estructura(g, pal):
+    """Desmonta la ESTRUCTURA del vídeo a partir de su guion y de los tiempos reales de cada palabra (gratis: no mira imágenes)."""
+    if not pal: return {}
+    lineas = g.get("lineas", []); por_linea = {}
+    for p in pal: por_linea.setdefault(p.get("linea", 1), []).append(p)
+    cambios = [por_linea[n][0]["s"] for n, l in enumerate(lineas, 1) if l.get("escena") and n in por_linea][1:]
+    dur = pal[-1]["e"]; t0 = pal[0]["s"]
+    gancho = lineas[0]["texto"] if lineas else ""
+    gp = g.get("gancho_pantalla"); gp = gp.get("txt") if isinstance(gp, dict) else gp
+    ult = lineas[-1]["texto"].strip() if lineas else ""
+    return dict(
+        t_primera_palabra=round(t0, 2),
+        palabras_3s=sum(1 for p in pal if p["s"] < 3.0),
+        palabras_gancho=len(gancho.split()),
+        t_primer_cambio=round(cambios[0], 1) if cambios else None,
+        n_cambios=len(cambios),
+        cambios_por_min=round(60 * len(cambios) / dur, 1) if dur else None,
+        palabras_por_s=round(len(pal) / max(.1, dur - t0), 2),
+        frase_media=round(len(pal) / max(1, len(lineas)), 1),
+        cifra_en_gancho=bool(re.search(r"\d", (gancho or "") + " " + (gp or ""))),
+        gancho_escrito_palabras=len(gp.split()) if gp else 0,
+        bucle=bool(g.get("bucle")), final_abierto=bool(ult) and ult[-1] not in ".!?",
+    )
+
 def registrar(proy, pubs_extra):
     p = RAIZ / "documentales" / proy
     g = leer(p / "guion.json", None)
@@ -112,7 +140,8 @@ def registrar(proy, pubs_extra):
     vids = leer(VIDEOS, {"_doc": "Un registro por vídeo publicado (lo escribe tools/aprendizaje.py).", "videos": []})
     exps = leer(EXPS, estado_exp_inicial())
     asign = exps.get("asignaciones", {}).get(proy)
-    v = dict(id=proy, titulo=g.get("titulo"), registrado=ahora().strftime("%Y-%m-%d"), duracion_s=dur,
+    estr = estructura(g, pal)
+    v = dict(id=proy, titulo=g.get("titulo"), registrado=ahora().strftime("%Y-%m-%d"), duracion_s=dur, estructura=estr,
              tramo=tramo(dur) if dur else None,
              gancho_texto=lineas[0]["texto"] if lineas else "", gancho_tipo=tipo_gancho(lineas[0]["texto"]) if lineas else None,
              gancho_pantalla=g.get("gancho_pantalla"),
@@ -121,6 +150,10 @@ def registrar(proy, pubs_extra):
              visual=dict(kit=vis.get("kit", "kit1"), protagonista=vis.get("protagonista"), estructura=vis.get("estructura"),
                          n_escenas=len(esc), escenas=esc, seg_por_escena=round(dur / max(1, len(esc)), 1) if dur else None),
              experimento=asign, publicaciones=pubs, metricas={}, exito=None, diagnostico=None)
+    prev = next((x for x in vids["videos"] if x["id"] == proy), None)
+    if prev:                                                       # volver a registrar no borra lo ya medido
+        for k in ("metricas", "exito", "diagnostico", "indicadores"):
+            if prev.get(k): v[k] = prev[k]
     vids["videos"] = [x for x in vids["videos"] if x["id"] != proy] + [v]
     escribir(VIDEOS, vids)
     print(f"registrado {proy}: {dur} s, gancho {v['gancho_tipo']}, {len(esc)} escenas, publicaciones {pubs or '—'}, experimento {asign or '—'}")
@@ -219,6 +252,12 @@ def diagnosticar(silencio=False):
         for v in V: print(f"{v['id']}: éxito {v['exito']} · " + " | ".join(v["diagnostico"]))
         if not V: print("Aún no hay vídeos medidos.")
 
+def _cubo(x, cortes, resto):
+    if x is None: return None
+    for lim, nom in cortes:
+        if x < lim: return nom
+    return resto
+
 def multiplicadores(V):
     a = leer(APR_IDEAS, {})
     grupos = dict(por_categoria=lambda v: (v.get("idea") or {}).get("categoria"), por_formula=lambda v: (v.get("idea") or {}).get("formula"),
@@ -226,7 +265,12 @@ def multiplicadores(V):
                   por_protagonista=lambda v: (v.get("visual") or {}).get("protagonista"),
                   por_ritmo=lambda v: None if not (v.get("visual") or {}).get("seg_por_escena") else
                   ("rapido<6s" if v["visual"]["seg_por_escena"] < 6 else "medio6-10s" if v["visual"]["seg_por_escena"] < 10 else "lento>10s"),
-                  por_kit=lambda v: (v.get("visual") or {}).get("kit"))
+                  por_kit=lambda v: (v.get("visual") or {}).get("kit"),
+                  por_primer_corte=lambda v: _cubo((v.get("estructura") or {}).get("t_primer_cambio"), [(2.5, "corte<2,5s"), (5, "corte2,5-5s")], "corte>5s"),
+                  por_ritmo_cortes=lambda v: _cubo((v.get("estructura") or {}).get("cambios_por_min"), [(6, "<6cortes/min"), (10, "6-10cortes/min")], ">10cortes/min"),
+                  por_velocidad_voz=lambda v: _cubo((v.get("estructura") or {}).get("palabras_por_s"), [(2.6, "voz<2,6pal/s"), (3.2, "voz2,6-3,2pal/s")], "voz>3,2pal/s"),
+                  por_palabras_3s=lambda v: _cubo((v.get("estructura") or {}).get("palabras_3s"), [(6, "<6pal_en_3s"), (9, "6-8pal_en_3s")], "≥9pal_en_3s"),
+                  por_cifra_gancho=lambda v: None if not v.get("estructura") else ("gancho_con_cifra" if v["estructura"].get("cifra_en_gancho") else "gancho_sin_cifra"))
     for campo, clave in grupos.items():
         res = {}
         for v in V:
@@ -279,10 +323,47 @@ def estado_exp_inicial():
     return {"_doc": "1 de cada 2 vídeos prueba UNA variable (B); el otro es el control (A = lo de siempre). Lo gestiona tools/aprendizaje.py.",
             "catalogo": CATALOGO, "activo": 0, "contador": 0, "asignaciones": {}, "cerrados": []}
 
-def experimento(proy=None):
+# Lo ÚNICO que un experimento puede tocar (decisión del usuario, 29-nov). Nunca: voz, estética/kit, estilo de la portada, bucle, frase de
+# compartir, texto de publicación y hashtags, horarios, primer comentario.
+AREAS_PERMITIDAS = {"gancho", "ritmo_visual", "duracion", "escena", "gancho_escrito", "cierre", "guion"}
+OBJETIVOS = {"salto_3s", "retencion", "completo", "valor", "vistas"}
+DIAS_AVISO = 5     # un experimento propuesto espera ≥ 5 días (se anuncia en el informe del lunes) antes de empezar; el usuario puede vetarlo
+
+def proponer(campos):
+    """El sistema propone un experimento NUEVO (lo escribe Claude el lunes, inspirado en las fichas de competidores y en lo aprendido)."""
     e = leer(EXPS, estado_exp_inicial())
+    x = dict(campos); faltan = [k for k in ("id", "area", "desc", "A", "B", "objetivo") if not x.get(k)]
+    if faltan: sys.exit(f"faltan campos: {faltan}")
+    if x["area"] not in AREAS_PERMITIDAS: sys.exit(f"área NO permitida «{x['area']}» (permitidas: {sorted(AREAS_PERMITIDAS)})")
+    if x["objetivo"] not in OBJETIVOS: sys.exit(f"objetivo no válido (válidos: {sorted(OBJETIVOS)})")
+    if any(c["id"] == x["id"] for c in e["catalogo"] + e.setdefault("propuestos", [])): sys.exit("ya existe un experimento con ese id")
+    x.update(propuesto=ahora().strftime("%Y-%m-%d"), estado="anunciado")
+    e["propuestos"].append(x); escribir(EXPS, e)
+    print(f"propuesto «{x['id']}»: empezará a partir del {(ahora() + timedelta(days=DIAS_AVISO)):%d-%m} si el usuario no lo veta. "
+          f"Anunciarlo en el informe/mensaje del lunes: «la semana que viene probaré: {x['desc']} ({x['B']} frente a {x['A']})».")
+
+def vetar(id_):
+    e = leer(EXPS, estado_exp_inicial()); n = 0
+    for x in e.get("propuestos", []) + e["catalogo"][e["activo"]:]:
+        if x["id"] == id_: x["estado"] = "vetado"; n += 1
+    escribir(EXPS, e); print(f"vetado «{id_}»" if n else f"no hay ningún experimento pendiente «{id_}»")
+
+def _promover(e):
+    """Pasa al catálogo los propuestos que ya cumplieron el plazo de aviso sin veto; quita del catálogo pendiente los vetados."""
+    hoy = ahora()
+    for x in list(e.get("propuestos", [])):
+        if x.get("estado") == "vetado": continue
+        if hoy - datetime.strptime(x["propuesto"], "%Y-%m-%d") >= timedelta(days=DIAS_AVISO):
+            x["estado"] = "en_catalogo"; e["catalogo"].append({k: x[k] for k in ("id", "area", "objetivo", "desc", "A", "B")})
+            e["propuestos"].remove(x)
+    while e["activo"] < len(e["catalogo"]) and e["catalogo"][e["activo"]].get("estado") == "vetado":
+        e["activo"] += 1
+
+def experimento(proy=None):
+    e = leer(EXPS, estado_exp_inicial()); _promover(e); escribir(EXPS, e)
     if e["activo"] >= len(e["catalogo"]):
-        print("Catálogo de experimentos agotado: vídeo normal (añadir más al catálogo)."); return
+        print("Sin experimento activo: vídeo normal (control). " + ("Hay uno anunciado esperando su plazo." if e.get("propuestos") else
+              "PROPONER UNO NUEVO el lunes: python3 tools/aprendizaje.py proponer id=… area=… desc=… A=… B=… objetivo=…")); return
     x = e["catalogo"][e["activo"]]; brazo = "B" if e["contador"] % 2 == 1 else "A"
     print(f"PRÓXIMO VÍDEO → experimento «{x['id']}» ({x['desc']}), brazo {brazo}: {x[brazo]}")
     print(f"  (A = control: {x['A']} · B = variante: {x['B']} · se mide por: {x['objetivo']})")
@@ -321,7 +402,10 @@ def informe(forzar=False):
     semana = [v for v in vids if v.get("exito") is not None]
     aprend, cambios = [], []
     for campo, nombre in (("por_gancho", "tipo de gancho"), ("duracion", "duración"), ("por_categoria", "categoría"),
-                          ("por_protagonista", "protagonista (visual)"), ("por_ritmo", "ritmo de escenas (visual)"), ("por_formula", "fórmula")):
+                          ("por_protagonista", "protagonista (visual)"), ("por_ritmo", "ritmo de escenas (visual)"), ("por_formula", "fórmula"),
+                          ("por_primer_corte", "primer cambio de escena"), ("por_ritmo_cortes", "cortes por minuto"),
+                          ("por_velocidad_voz", "velocidad de la voz"), ("por_palabras_3s", "palabras en los 3 primeros segundos"),
+                          ("por_cifra_gancho", "cifra en el gancho")):
         g = {k: x for k, x in (a.get(campo) or {}).items() if x["n"] >= UMBRAL_MIN}
         if len(g) >= 2:
             mej, peo = max(g, key=lambda k: g[k]["exito_medio"]), min(g, key=lambda k: g[k]["exito_medio"])
@@ -341,6 +425,11 @@ def informe(forzar=False):
     if cal.get("rho_nota_exito") is not None:
         aprend.append(f"el generador de ideas acierta con ρ={cal['rho_nota_exito']} (n={cal['n']}); pesos de la rúbrica: {a.get('pesos_rubrica', {}) or 'sin cambios'}")
     act = e["catalogo"][e["activo"]] if e["activo"] < len(e["catalogo"]) else None
+    pendientes = len(e["catalogo"]) - e["activo"] + len(e.get("propuestos", []))
+    if pendientes <= 1:
+        aprend.append("QUEDA ≤ 1 EXPERIMENTO: proponer uno nuevo hoy con `tools/aprendizaje.py proponer` (inspirado en las fichas de competidores y en lo aprendido; solo áreas permitidas) y anunciarlo en el mensaje")
+    for x in e.get("propuestos", []):
+        if x.get("estado") == "anunciado": aprend.append(f"ANUNCIO: la semana que viene probaré «{x['desc']}»: {x['B']} frente a {x['A']} (si no te gusta, di «veta {x['id']}»)")
     probamos = f"«{act['id']}»: {act['B']} frente a {act['A']} (medido por {act['objetivo']}; llevamos {act.get('medidos', {})})" if act else "nada (catálogo agotado)"
     peores = sorted(semana, key=lambda v: v["exito"])[:2]
     md = [f"# Informe semanal de aprendizaje — {hoy:%Y-%m-%d}", "",
@@ -374,4 +463,6 @@ if __name__ == "__main__":
     elif c == "experimento": experimento(a[1] if len(a) > 1 else None)
     elif c == "informe": informe("--forzar" in a)
     elif c == "resumen": resumen()
+    elif c == "proponer": proponer(dict(x.split("=", 1) for x in a[1:] if "=" in x))
+    elif c == "vetar": vetar(a[1])
     else: print(__doc__); sys.exit(1)

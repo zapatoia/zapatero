@@ -286,6 +286,7 @@
 - **Ciclo de aprendizaje COMPLETO** hecho: `tools/aprendizaje.py` (medir → diagnosticar → multiplicadores de texto Y visuales → calibrar
   ideas → experimentos 1 de cada 2 → informe de los lunes → `aprendizaje/reglas.json`). Integrado en `docs/AUTOMATIZACION.md` (1c, 2b, 4b),
   `ideas/SKILL.md` y `lote/SKILL.md`. Esto cubre también el **aprendizaje en lo visual** (protagonista, ritmo de escenas, kit; experimentos visuales).
+- **Aprendizaje ampliado (29-nov):** estructura automática de cada vídeo (gancho, cortes, ritmo de voz…) y experimentos NUEVOS propuestos por el sistema cuando se agoten (solo áreas permitidas, anuncio el lunes, 5 días de plazo, veto del usuario con «veta <id>»).
 - **Kit 2.0 DESCARTADO por el usuario** (29-nov): se mantiene la estética del kit 1. `motor/variantes/kit2/` archivado.
 - **Efectos de sonido +4 dB** más (sfx_db 8 por defecto).
 - **2.ª prueba de la tarea: TODO OK** → documental 23 (cubo de Rubik, 63,7 s, Whisper a la primera, QA ok) subido a `main`, programado en Metricool (IG/YT 3-dic 19:30, TikTok 4-dic 14:30) y registrado para aprendizaje. ~33 min y la mitad de gasto que la 1.ª prueba. **Tarea diaria ACTIVADA** (07:47 y 12:47).

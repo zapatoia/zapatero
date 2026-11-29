@@ -67,6 +67,14 @@
    `aprendizaje/crudo/AAAA-MM-DD-<red>.json` y `python3 tools/aprendizaje.py cargar <red> <archivo>`. Después
    `python3 tools/aprendizaje.py diagnosticar` (éxito, motivo del fallo, multiplicadores, calibración de ideas, experimento).
    **Los lunes:** `python3 tools/aprendizaje.py informe` → `docs/aprendizaje/semana-*.md` y su resumen de 2 líneas en el mensaje final.
+   **Experimentos nuevos (usuario, 29-nov):** si el informe dice «QUEDA ≤ 1 EXPERIMENTO», proponer UNO con
+   `python3 tools/aprendizaje.py proponer id=… area=… desc=… A=… B=… objetivo=…`, inspirado en las fichas de competidores
+   (`ideas/biblioteca_exito.json`) y en lo aprendido (`ideas/aprendizaje.json`). Solo áreas permitidas (gancho, ritmo_visual, duracion,
+   escena, gancho_escrito, cierre, guion; el script rechaza el resto): NUNCA voz, estética/kit, estilo de portada, bucle, frase de compartir,
+   textos de publicación, hashtags, horarios ni primer comentario. Copiar al mensaje final las líneas «ANUNCIO: …» del informe tal cual
+   (empieza a los 5 días salvo que el usuario diga «veta <id>» → `python3 tools/aprendizaje.py vetar <id>`).
+   La **estructura** de cada vídeo (palabras en los 3 primeros s, primer corte, cortes/min, velocidad de la voz, cifra en el gancho…) la
+   saca `registrar` sola del guion y los tiempos, y entra en los grupos del aprendizaje.
 2. **Idea (barata):**
    - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` con datos
      frescos de Metricool (competidores de Instagram como fuente principal) y devuelve SOLO las 2 mejores (título, gancho, concepto, fuentes
