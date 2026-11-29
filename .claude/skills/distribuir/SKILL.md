@@ -38,6 +38,11 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
      29-nov): `portada_ms` = 0** (el fotograma 0 ES la portada). Mandarlo en Instagram, TikTok **y también YouTube** (solo surte efecto si el
      canal está verificado / TikTok de empresa). Si Metricool responde `VIDEO_THUMBNAIL_NOT_APPLICABLE` (rechaza el post ENTERO), repetir ese
      post SIN `videoCoverMilliseconds` y apuntarlo en `config/redes.json → portada_no_admitida` para no volver a intentarlo en esa red.
+     **YouTube (29-nov, el usuario tuvo que poner la portada a mano):** además, sacar la portada como imagen
+     (`ffmpeg -i final/NN-tema.mp4 -frames:v 1 -q:v 2 final/NN-tema-portada.jpg`), subirla con `python3 tools/medios.py subir
+     documentales/NN-tema/final/NN-tema-portada.jpg` y mandarla en el post de YouTube como `videoThumbnailUrl` (en lugar de
+     `videoCoverMilliseconds`). YouTube solo la aplica si el canal está VERIFICADO (youtube.com/verify, lo hace el usuario). Si Metricool
+     responde `VIDEO_THUMBNAIL_NOT_APPLICABLE`, repetir el post sin ella.
    - **Primer comentario OBLIGATORIO** (decisión del usuario, 29-nov; Instagram y YouTube, `firstCommentText`): una pregunta corta y fácil de
      contestar sobre el vídeo («¿Tú lo has resuelto alguna vez: sí o no?»; estilo en `config/redes.json → primer_comentario`, texto en
      `publicacion.json → primer_comentario`; si falta, escribirla y guardarla ahí). Ningún post de IG o YouTube sin ella. En TikTok la API no
