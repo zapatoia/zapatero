@@ -23,11 +23,12 @@ description: Retoma el proyecto en un chat nuevo. Lee CLAUDE.md, docs/PIPELINE_S
    diaria («lanza una ahora» → `fire_trigger`, medir el % de uso, y si va bien activarla); DESPUÉS implementar el **ciclo de aprendizaje
    completo** (medir → diagnosticar → decidir → experimentar → informe de los lunes; detalle en `docs/PIPELINE_STATE.md` §15, punto 0).
    Después, también pedido el 28-nov («lo querré implementado»): **aprendizaje continuo en lo VISUAL** (animaciones/vídeo, no solo ideas)
-   y una **variante estética nueva** desde `referencias/estetica/tiktok-referencia-01.mov` (solo estética; ver `LEEME.md`).
+   y, **PRIORITARIO**, el **«kit 2.0»** (provisional, solo visual, sin tocar el kit 1) desde `referencias/kit2/` (vídeo de los huevos
+   fritos + TikTok + 5 capturas; leer `referencias/kit2/LEEME.md`).
    **Antes de lanzar la prueba, PEDIR al usuario una captura de su pantalla «Uso» (y otra al terminar)**: Claude no puede leer el %;
    con la diferencia se calcula el gasto semanal de un día de tarea. Si el límite de sesión (5 h) corta la ejecución → 1 vídeo por
    ejecución, 2 ejecuciones al día.
-   **Dar al usuario la lista COMPLETA de todo lo pendiente** (él lo pidió), en este orden: prueba → ciclo de aprendizaje → visual → variante.
+   **Dar al usuario la lista COMPLETA de todo lo pendiente** (él lo pidió), en este orden: prueba → ciclo de aprendizaje → visual → kit 2.0 (además: limpieza de MP4 y comprobar que se publicó el 21 el 2/3-dic).
    Ya hecho el 28-nov: clave nueva de ElevenLabs operativa (saldo y voz probados).
 3c. **Mejoras pendientes que el usuario pidió recordar** (`docs/PIPELINE_STATE.md` §15, «Recordar al usuario»): mencionarlas en una línea al
    final del resumen mientras sigan pendientes: (1) limpieza de MP4 con una rama aparte que se vacía cada mes (necesita su permiso; urgente
