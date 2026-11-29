@@ -8,7 +8,8 @@
 ## Estado
 - **Cuenta nueva de Claude (desde el 2026-11-29):** tarea `trig_01QV9TBQyBJ5DhRD93dQQnAz` («Vídeos diarios: 2 vídeos + distribución»),
   cron `CRON_TZ=Europe/Madrid 47 7,12 * * *`, sesión nueva en cada disparo, aviso push (sin email). Conector de Metricool y repositorio
-  `zapatoia/zapatero` añadidos por el usuario en claude.ai. **PAUSADA** hasta que el usuario diga «actívala».
+  `zapatoia/zapatero` añadidos por el usuario en claude.ai. **ACTIVA desde el 29-nov (12:50)**: 2.ª prueba manual correcta (documental 23 subido,
+  programado y registrado; ~33 min). Primera ejecución automática: 30-nov 07:47.
 - Entorno «Default»: script de configuración = `pip install moviepy elevenlabs pillow` + el instalador del kit (deja el kit listo antes de
   que Claude arranque).
 - Tarea antigua (cuenta anterior): `trig_01LnEdK2H5uTmnoDDv9AAi9z`, PAUSADA; no se usa.

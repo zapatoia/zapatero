@@ -1,4 +1,4 @@
-"""KIT 2.0 (PROVISIONAL, 29-nov-2026) — el aspecto de la «plantilla» de los competidores, ENCIMA del motor vertical (kit 1).
+"""KIT 2.0 — DESCARTADO por el usuario el 29-nov-2026 (se mantiene la estética del kit 1). Archivado: no usar ni mantener.
 
 No toca el kit 1: importa `variantes/vertical/motor.py`, hereda la clase `Vertical` (todas sus escenas, voz eleven_v4, gancho escrito desde el
 fotograma 0, final en bucle, QA, efectos de sonido, outro) y solo cambia lo VISUAL (referencias en `referencias/kit2/`):
