@@ -64,6 +64,7 @@ def instalar(V, G):
     def _sombra(c, x, y, rx, ry, a):
         if a > 0: c.drawOval(skia.Rect(x - rx, y - ry, x + rx, y + ry), skia.Paint(AntiAlias=True, Color=color("#000000", a), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, ry * .6 + 4)))
     def _franja(c):
+        if G.get("SIN_FRANJA"): return                     # interruptor (por defecto: franja como siempre)
         c.drawRect(skia.Rect(-80, 1040, W + 80, H + 80), skia.Paint(Shader=skia.GradientShader.MakeLinear([(0, 1060), (0, 1300)], [color("#05060C", 0), color("#05060C", .74)])))
     def _glow(c, x, y, r, col, a):
         if a > 0:

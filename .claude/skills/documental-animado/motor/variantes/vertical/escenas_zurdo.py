@@ -65,6 +65,7 @@ def instalar(V, G):
     def _sombra(c, x, y, rx, ry, a):
         c.drawOval(skia.Rect(x - rx, y - ry, x + rx, y + ry), skia.Paint(AntiAlias=True, Color=color("#000000", a), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, ry * .7 + 4)))
     def _franja(c):
+        if G.get("SIN_FRANJA"): return                     # interruptor (por defecto: franja como siempre)
         c.drawRect(skia.Rect(-80, 1040, W + 80, H + 80), skia.Paint(Shader=skia.GradientShader.MakeLinear([(0, 1060), (0, 1300)], [color("#05060C", 0), color("#05060C", .72)])))
     def _pill(self, c, txt, x, y, S, a, fondo="#0B1430", grande=True):
         if a > 0 and txt: self.pildora(c, txt, x, y, S, a, fnt=self.F["pillb"] if grande else self.F["pill"], fondo=fondo)

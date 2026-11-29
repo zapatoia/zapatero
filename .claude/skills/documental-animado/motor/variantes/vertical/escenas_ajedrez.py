@@ -50,6 +50,7 @@ def instalar(V, G):
     def _rad(x, y, r, cols, pos=None, a=1.0): return skia.GradientShader.MakeRadial((x, y), max(r, .1), [color(k, a) for k in cols], pos)
     def _p(sh): return skia.Paint(AntiAlias=True, Shader=sh)
     def _franja(c):
+        if G.get("SIN_FRANJA"): return                     # interruptor (por defecto: franja como siempre)
         c.drawRect(skia.Rect(-80, 1040, W + 80, H + 80), skia.Paint(Shader=skia.GradientShader.MakeLinear([(0, 1060), (0, 1300)], [color("#05060C", 0), color("#05060C", .72)])))
     def _fondo(c, t, a="#141A30", b="#070A16"):
         c.drawRect(skia.Rect(-80, -80, W + 80, H + 80), _p(_lin(0, 1300, [a, b])))
