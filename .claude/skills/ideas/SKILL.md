@@ -133,7 +133,8 @@ puntuación: se reaprovechan en la siguiente ronda tras recomprobar), `descartad
 ## Fase 7 · Pasar al lote
 La ficha de cada elegida incluye el patrón de éxito y la ficha de competidor en la que se apoya, para que el guion use esa estructura.
 Para cada elegida, el título/gancho que recibe `/lote` incluye la ficha: `TÍTULO — gancho: «…»; escena de gancho: …; esqueleto: …; datos y
-fuentes: …; cierre: …; outro: «Pásaselo a…»`. El lote decide el resto con su pipeline completo. Al terminar cada vídeo, mover la idea de
+fuentes: …; cierre: …; compartir: «Pásaselo a…» (penúltima línea, dentro de la voz) + frase final abierta que enlaza con la primera
+(bucle); gancho_pantalla ≤ 6 palabras (será la PORTADA)`. Sin outro (29-nov). El lote decide el resto con su pipeline completo. Al terminar cada vídeo, mover la idea de
 «elegida» a `hechas` (con nº, ruta y, tras distribuir, fechas de publicación).
 
 ## Informe (al final del lote, no antes)

@@ -9,7 +9,7 @@ Claude solo trae los datos de Metricool (3 llamadas) y este script hace TODO el 
   python3 tools/aprendizaje.py pendientes
         → qué hay que medir hoy (vídeos con ≥ 72 h o ≥ 7 días sin medir) y las 3 consultas EXACTAS de getAnalyticsDataByMetrics.
   python3 tools/aprendizaje.py cargar <red> <respuesta.json>
-        → guarda la respuesta cruda de Metricool y casa cada fila con su vídeo por la fecha/hora de publicación (±20 min).
+        → guarda la respuesta cruda de Metricool y casa cada fila con su vídeo por la fecha/hora de publicación (±2,5 h).
   python3 tools/aprendizaje.py diagnosticar
         → éxito de cada vídeo frente a la mediana del canal, motivo del fallo (gancho / medio / final / alcance / valor),
           multiplicadores por grupo (ideas/aprendizaje.json), calibración del generador de ideas y estado del experimento.
@@ -188,7 +188,7 @@ def cargar(red, ruta):
         except Exception: continue
         for v in vids["videos"]:
             f = v.get("publicaciones", {}).get(red)
-            if not f or abs((fecha_pub(f) - t).total_seconds()) > 20 * 60: continue
+            if not f or abs((fecha_pub(f) - t).total_seconds()) > 150 * 60: continue    # ±2,5 h: cubre redes que dan la hora en UTC; los huecos distan 5 h
             edad = hoy - fecha_pub(f)
             etapa = "7d" if edad >= timedelta(days=7) else "72h" if edad >= timedelta(hours=72) else "fresco"
             met = {k: (num(x) if k not in ("fecha", "url", "titulo") else x) for k, x in r.items()}

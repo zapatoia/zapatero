@@ -16,20 +16,11 @@ description: Retoma el proyecto en un chat nuevo. Lee CLAUDE.md, docs/PIPELINE_S
 2. Ejecutar (solo lectura): `git branch --show-current`, `git status --short`, `git log --oneline -15`, `git tag -n`.
 3. Formato activo = documentales 9:16 (ver `CLAUDE.md`): comprobar en silencio `[ -x ~/.venvs/documental-animado/bin/python ] && echo kit-listo`; si no está, decir en el resumen que antes del próximo vídeo hay que correr `bash .claude/skills/documental-animado/instalar/instalar_linux.sh` (2–3 min) y leer `.claude/skills/documental-animado/SKILL.md`. Solo si el usuario pide el formato 3D archivado:
    comprobar en silencio que el entorno está listo (sin instalar nada todavía): `python3 -c "import moderngl, numpy, PIL, scipy, soundfile, pyloudnorm"` y `[ -n "$ELEVENLABS_API_KEY" ] && echo clave-presente` (no imprimir la clave). Si falta algo, mencionarlo en el resumen con el comando de instalación de CLAUDE.md, pero no ejecutarlo.
-3b. **Automatización diaria:** leer `docs/AUTOMATIZACION.md` → «Estado». Si la tarea `trig_01LnEdK2H5uTmnoDDv9AAi9z` sigue pausada o
-   pendiente de activar, comprobarlo con `get_trigger` (solo lectura) y **recordárselo al usuario en el resumen, lo primero**: «la tarea diaria
-   está pausada; ¿la activo? (antes: el conector de Metricool añadido en claude.ai y la PR fusionada)». No activarla sin que el usuario lo diga.
-3a. **Plan del martes 1-dic (pedido por el usuario el 28-nov, recordárselo SIEMPRE mientras siga pendiente):** primero la PRUEBA de la tarea
-   diaria («lanza una ahora» → `fire_trigger`, medir el % de uso, y si va bien activarla); DESPUÉS implementar el **ciclo de aprendizaje
-   completo** (medir → diagnosticar → decidir → experimentar → informe de los lunes; detalle en `docs/PIPELINE_STATE.md` §15, punto 0).
-   Después, también pedido el 28-nov («lo querré implementado»): **aprendizaje continuo en lo VISUAL** (animaciones/vídeo, no solo ideas)
-   y, **PRIORITARIO**, el **«kit 2.0»** (provisional, solo visual, sin tocar el kit 1) desde `referencias/kit2/` (vídeo de los huevos
-   fritos + TikTok + 5 capturas; leer `referencias/kit2/LEEME.md`).
-   **Antes de lanzar la prueba, PEDIR al usuario una captura de su pantalla «Uso» (y otra al terminar)**: Claude no puede leer el %;
-   con la diferencia se calcula el gasto semanal de un día de tarea. Si el límite de sesión (5 h) corta la ejecución → 1 vídeo por
-   ejecución, 2 ejecuciones al día.
-   **Dar al usuario la lista COMPLETA de todo lo pendiente** (él lo pidió), en este orden: prueba → ciclo de aprendizaje → visual → kit 2.0 (además: limpieza de MP4 y comprobar que se publicó el 21 el 2/3-dic).
-   Ya hecho el 28-nov: clave nueva de ElevenLabs operativa (saldo y voz probados).
+3b. **Automatización diaria (estado al 29-nov):** tarea `trig_01QV9TBQyBJ5DhRD93dQQnAz`, ACTIVA, 07:47 y 12:47 (1 vídeo cada una). Comprobar
+   con `get_trigger` (solo lectura) que sigue activa y mirar el último log `docs/automatizacion/AAAA-MM-DD.md` (secciones «## Ejecución HH:MM»
+   con `estado: OK`). Si alguna falló o está pausada, decirlo lo primero en el resumen. No cambiarla sin que el usuario lo pida.
+3a. Ya hecho el 29-nov (no recordarlo más): prueba de la tarea, ciclo de aprendizaje completo (+ estructura automática y experimentos nuevos
+   con veto), aprendizaje visual; kit 2.0 DESCARTADO por el usuario (no proponerlo).
 3c. **Mejoras pendientes que el usuario pidió recordar** (`docs/PIPELINE_STATE.md` §15, «Recordar al usuario»): mencionarlas en una línea al
    final del resumen mientras sigan pendientes: (1) ~~limpieza de MP4~~: HECHA el 29-nov (rama `medios`, `tools/medios.py`); (2) ~~clave de ElevenLabs con saldo~~: resuelto el 28-nov, ya no recordarlo.
 4. Responder en español, breve (máx. ~15 líneas):

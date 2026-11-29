@@ -196,6 +196,7 @@ class Vertical(ES.Estilo):
         """guion.json → "gancho_pantalla": "TEXTO" o {"txt", "hasta"=2.6, "y"=205}. El gancho ESCRITO arriba desde el fotograma 0
         (para quien ve sin sonido) y se va con un fundido rápido. Opcional: los guiones antiguos no lo traen y no cambian."""
         gp = self.guion.get("gancho_pantalla")
+        if not gp and self.guion.get("bucle") and self.guion.get("titulo"): gp = self.guion["titulo"]     # sin título escrito: la portada usa el título
         if not gp: return
         gp = {"txt": gp} if isinstance(gp, str) else gp
         hasta = float(gp.get("hasta", 2.6))

@@ -80,7 +80,7 @@
      frescos de Metricool (competidores de Instagram como fuente principal) y devuelve SOLO las 2 mejores (título, gancho, concepto, fuentes
      verificadas, nota) y guarda la ronda en `ideas/rondas/`. La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como
      `"siguiente"` para las 12:47. Así las webs y las ~80 ideas no entran en el contexto principal.
-   - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda). Si no hay, tomar la mejor de la reserva con nota ≥ 90; solo si
+   - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
 2b. **Experimento y reglas (cada ejecución):** `python3 tools/aprendizaje.py experimento <proyecto>` asigna al vídeo su brazo: si es **B**,
    aplicar la variante que imprime (UNA sola variable; todo lo demás igual); si es **A**, vídeo normal. Leer `aprendizaje/reglas.json` y
