@@ -287,7 +287,7 @@ def instalar(V, G):
                     tj = ts - .1 + .07 * j
                     if t < tj: continue
                     u = resorte(t - tj, 9, 12); an = -math.pi / 2 + j * math.pi / 3 + .15 * math.sin(t * .6)
-                    r_ = 400 * u; xx, yy = CX + r_ * math.cos(an), 640 + r_ * .92 * math.sin(an)
+                    r_ = 400 * u; xx, yy = CX + r_ * .84 * math.cos(an), 660 + r_ * .8 * math.sin(an)
                     c.drawRRect(rrc(xx + 4, yy + 8, 92, 92, 20), relleno("#000000", .35))
                     c.drawRRect(rrc(xx, yy, 92, 92, 20), _p(_lin(yy - 46, yy + 46, [_osc(col, 1.1), _osc(col, .8)])))
                     c.drawRRect(rrc(xx, yy - 18, 66, 26, 12), relleno("#FFFFFF", .22))
@@ -370,7 +370,7 @@ def instalar(V, G):
         self.cubo3d(c, cx_, cy_, 108 * sc, est, giro, -.62 + .2 * math.sin(t * .7), .5, brillo_=.0)
         # reloj al lado
         rx, ry = cx_ + 300 * sc, cy_ - 250 * sc; rr_ = 78 * sc
-        al = aparece(t - tsg + .3, .2) if tsg < 1e8 else 0
+        al = (aparece(t - tsg + .3, .2) if tsg < 1e8 else 0) * (1 - ua)
         if al > 0:
             c.drawCircle(rx + 4, ry + 8, rr_, relleno("#000000", .3 * al)); c.drawCircle(rx, ry, rr_, relleno("#F4F6FA", al)); c.drawCircle(rx, ry, rr_, trazo("#0B1430", 7 * sc, al))
             c.drawRRect(rrc(rx, ry - rr_ - 14 * sc, 30 * sc, 22 * sc, 6), relleno("#0B1430", al))
@@ -402,7 +402,7 @@ def instalar(V, G):
         s = e["spec"]; dt0 = t - e["t0"]; tc = _tw(self, e, "cien_word"); tu = _tw(self, e, "universo_word"); tv = _tw(self, e, "vidas_word")
         fondo(c, t, "#1A1440", "#0C0826", "#05030E", vin=.55)
         _polvo(c, t, .8, seed=21, n=60, col="#E8DCFF")
-        n = int(s.get("n", 99)); cols = 10; cel = 76; gx0 = CX - cel * (cols - 1) / 2; gy0 = 300
+        n = int(s.get("n", 99)); cols = 10; cel = 76; gx0 = CX - cel * (cols - 1) / 2; gy0 = 360
         ug = _io((t - tc + .1) / .5) if tc < 1e8 else 0
         # la primera tesela: grande en el centro → su sitio en la rejilla
         big = 360; x1 = CX + (gx0 - CX) * ug; y1 = 620 + (gy0 - 620) * ug; s1 = big + (cel - 10 - big) * ug
@@ -416,8 +416,8 @@ def instalar(V, G):
                 i, j = k % cols, k // cols
                 _tesela(c, gx0 + i * cel, gy0 + j * cel, (cel - 10) * resorte(t - tk, 12, 14), t, aparece(t - tk, .08), k + 1)
         if tc < 1e8 and t > tc:
-            texto(c, f"× {cuenta}", CX, 1100, F(900, 96), "#FFD23F", alfa=aparece(t - tc, .15), tnum=True)
-        _pill(self, c, s.get("uni_txt"), CX, 205, S, aparece(t - tu, .15) if tu < 1e8 else 0, fondo="#2A1E6A", grande=False)
+            texto(c, f"× {cuenta}", CX, 1150, F(900, 96), "#FFD23F", alfa=aparece(t - tc, .15), tnum=True)
+        _pill(self, c, s.get("uni_txt"), CX, 285, S, aparece(t - tu, .15) if tu < 1e8 else 0, fondo="#2A1E6A", grande=False)
         if tv < 1e8 and t > tv - .2:
             _comic(c, s.get("vidas_txt"), CX, 700, 76, -.06, .7 + .3 * resorte(t - tv + .2, 10, 13), aparece(t - tv + .2, .1), "#FFFFFF")
         _franja(c)
@@ -448,12 +448,12 @@ def instalar(V, G):
                     c.drawPath(p, _p(_rad(CX, 690, 900, ["#FFD86A", "#000000"], None, .22 * a)))
         # ordenadores
         if tp < 1e8 and t > tp - .2:
-            for j, xx in enumerate((150, 890)):
+            for j, xx in enumerate((165, 860)):
                 u = resorte(t - tp + .2 - .1 * j, 8, 10)
                 _rack(c, xx + (1 - u) * (-260 if j == 0 else 260), 700, .9, t, aparece(t - tp + .2, .15) * (1 - .55 * aparece(t - tv, .3) if tv < 1e8 else 1), 40 + j)
             _pill(self, c, s.get("pcs_txt"), CX, 1040, S, _fade(t, tp, tv, .15, .25), fondo="#1A2A66", grande=False)
         if ta_ < 1e8:
-            _pill(self, c, s.get("ano_txt"), CX, 230 - 20 * (1 - resorte(t - ta_, 9, 12)), S, aparece(t - ta_, .15), fondo="#3A2A00")
+            _pill(self, c, s.get("ano_txt"), CX, 310 - 20 * (1 - resorte(t - ta_, 9, 12)), S, aparece(t - ta_, .15), fondo="#3A2A00")
         # cubo: llega con brillo en «bueno», se mezcla en «mezclado» y sube cuando entra el 20
         mvs = mezcla(41, 12); tiempos = [tm - .1 + .13 * i for i in range(len(mvs))] if tm < 1e8 else [1e9] * len(mvs)
         k, par = plan(t, tiempos, .11)
@@ -556,7 +556,7 @@ def instalar(V, G):
             texto(c, s.get("mov_txt", ""), 380, 1020, F(800, 36), "#FFE15A", alfa=a)
         if tci < 1e8: _pill(self, c, s.get("pill"), 800, 860, S, aparece(t - tci, .15), fondo="#0B1430")
         if listo:
-            _comic(c, s.get("ok_txt"), 800, 990, 64, -.06, .7 + .3 * resorte(t - tsi + .1, 10, 13), aparece(t - tsi + .1, .1), "#5CFF8A")
+            _comic(c, s.get("ok_txt"), 760, 990, 64, -.06, .7 + .3 * resorte(t - tsi + .1, 10, 13), aparece(t - tsi + .1, .1), "#5CFF8A")
         _franja(c)
 
     # ---------------------------------------------------------------- efectos
