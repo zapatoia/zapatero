@@ -30,7 +30,7 @@ CX = 520; CAP_CTX_Y, CAP_KEY_Y = 1268, 1400
 ACC = "#6EA0FF"
 
 
-SFX_DB = 4.0                                                      # regla del usuario: efectos un poco más altos (+4 dB)
+SFX_DB = 8.0                                                      # regla del usuario: efectos un poco más altos (+4 dB)
 def run(*a, **k): return subprocess.run(list(a), check=True, **k)
 
 

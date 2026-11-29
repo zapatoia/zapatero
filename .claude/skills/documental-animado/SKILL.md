@@ -202,6 +202,7 @@ Corrige y vuelve a revisar hasta que todo pase.
 
 **Del usuario (27 nov 2026, tras el documental 09): efectos un poco más altos**
 - Volumen de los SFX **+4 dB sobre el nivel anterior** (ya es el valor por defecto en `motor.py` y `outro.py`; `guion.json → "sfx_db"` lo cambia por vídeo). La voz no se toca.
+- **29-nov (usuario): otros +4 dB → +8 dB por defecto** en `motor.py` y `outro.py` (vídeos nuevos). Comprobado con el 21: el pico de los efectos queda en −12 dBFS antes del máster; la voz no cambia. Para volver al nivel anterior en un vídeo: `"sfx_db": 4`.
 - Para retocar solo el audio de un vídeo ya hecho, sin renderizar la imagen: `motor.py <proy> audio` y luego `outro.py <proy> --solo-audio` (reutiliza la animación de la outro).
 
 **Del usuario (27 nov 2026, documental 09): «con cada generación, mejoremos»**
