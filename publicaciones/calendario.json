@@ -79,6 +79,36 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-9128354845153278880",
    "estado": "programado",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4"
+  },
+  {
+   "video": "24-paralisis-sueno",
+   "red": "instagram",
+   "fecha": "2026-11-29T20:35",
+   "id": 446732742,
+   "uuid": "-6060321574792245665",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-6060321574792245665",
+   "estado": "programado",
+   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor"
+  },
+  {
+   "video": "24-paralisis-sueno",
+   "red": "youtube",
+   "fecha": "2026-11-29T20:35",
+   "id": 446732825,
+   "uuid": "3611519471637908742",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=3611519471637908742",
+   "estado": "programado",
+   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor"
+  },
+  {
+   "video": "24-paralisis-sueno",
+   "red": "tiktok",
+   "fecha": "2026-11-29T20:35",
+   "id": 446732877,
+   "uuid": "6013765972442366998",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=6013765972442366998",
+   "estado": "programado",
+   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor"
   }
  ]
 }
