@@ -1,0 +1,22 @@
+{
+ "whoosh_suave": [
+  "Soft short airy whoosh transition, smooth swish, clean, no music, for a mobile video transition",
+  1.0
+ ],
+ "pop": [
+  "Short soft cartoon pop sound, bubbly UI pop when an element appears, clean, no reverb",
+  0.5
+ ],
+ "presencia_puerta": [
+  "Creepy subtle presence in a dark bedroom at night, faint door creak and a low tense drone swell, horror, quiet",
+  2.0
+ ],
+ "latido": [
+  "Two slow deep heartbeats, close and muffled, tense, clean",
+  1.5
+ ],
+ "destello": [
+  "Short magical sparkle chime, bright twinkle, positive reveal, clean",
+  1.0
+ ]
+}
