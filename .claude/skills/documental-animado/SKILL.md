@@ -132,6 +132,7 @@ UNA toma corrida: el texto de todas las líneas, en orden, es exactamente lo que
 
 ## 5 · Voz (ElevenLabs)
 - Modelo `eleven_v4`, `language_code: "es"`, stability 0.5, similarity 0.85 (lo fija `motor/nucleo/voz.py`). La voz es la del usuario (`perfil.json → voz_id`).
+- **VERTICAL (reels), REGLA DEL USUARIO 29-nov-2026: SIEMPRE `eleven_v4`, SIN etiquetas de emoción y con puntos suspensivos para las pausas** («Tranquilo... nadie lo está viendo»). Nunca volver a `eleven_v3` (aleja la voz de su timbre real; probados también v2: timbre bien pero entona mal). `voz_eleven.py` y `outro.py` usan v4 por defecto y quitan las etiquetas solas; no pongas `voz_modelo` en el guion. Para regrabar una frase (método del 16), usar también `eleven_v4`, igual que la toma.
 - **Una sola voz = TOMA CORRIDA:** todo el guion en una sola petición (`voz.py` lo hace por defecto). Nunca pegues líneas sueltas ni uses `next_text`.
 - `tts` por línea: base natural y etiquetas solo en momentos clave: `[curious]`, `[warm]`, `[playful]`, `[firm]`, `[short pause]`. **Una emoción por frase.**
   Pausas: o `[short pause]` o puntos suspensivos en todo el guion, **nunca las dos** (`voz.py` corta antes de gastar si las mezclas).

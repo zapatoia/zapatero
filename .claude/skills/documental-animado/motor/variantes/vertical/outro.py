@@ -8,7 +8,7 @@ Fondo: el último cuadro del vídeo, que se oscurece y desenfoca. Encima: botón
 que vuela con estela hasta el avatar del amigo (con gafas de sol), y la tipografía cinética de la voz.
 El vídeo original se copia tal cual (sin recodificar); solo se rehace el audio entero para unirlo sin clics.
 """
-import base64, json, math, os, subprocess, sys, urllib.request
+import re, base64, json, math, os, subprocess, sys, urllib.request
 from pathlib import Path
 
 MOTOR = Path(__file__).resolve().parents[2]
@@ -46,7 +46,9 @@ def voz(proy, o):
     au = proy / "audio"; js = au / "outro_toma.json"
     if not js.exists():
         g = json.loads((proy / "guion.json").read_text())
-        body = dict(text=o["tts"], model_id=g.get("voz_modelo", "eleven_v3"), language_code="es",
+        modelo = g.get("voz_modelo", "eleven_v4")
+        txt = " ".join(re.sub(r"\[[^\]]*\]", " ", o["tts"]).split()) if modelo == "eleven_v4" else o["tts"]
+        body = dict(text=txt, model_id=modelo, language_code="es",
                     voice_settings=dict(stability=.5, similarity_boost=.85))
         req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{perfil()['voz_id']}/with-timestamps?output_format=mp3_44100_192",
                                      data=json.dumps(body).encode(), headers={"xi-api-key": clave_eleven(), "Content-Type": "application/json"})
