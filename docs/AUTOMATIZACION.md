@@ -43,9 +43,8 @@
    - **ElevenLabs:** `python3 tools/eleven_saldo.py` (saldo real; si sale con código 2, usar `publicaciones/creditos_eleven.json`).
      ~1.000–1.400 créditos por vídeo. Si quedan < 3.000 → no generar voz ni programar; informe «sin créditos» y fin. Si la API responde
      «quota_exceeded», parar igual. Tras la voz, restar los caracteres reales (`audio/eleven_gasto.json`).
-   - **Cola (regla del usuario, sin cambios):** mirar el `siguiente_libre` de las tres redes en `publicaciones/calendario.json`.
-     A más de 6 días → 0 vídeos (informe «cola llena»). A 4–6 días → 1 vídeo al día: lo hace la ejecución de las 07:47 y la de las 12:47 no
-     produce. A menos de 4 días → cada ejecución hace su vídeo (2 al día).
+   - **Cola: SIN LÍMITE (decisión del usuario, 29-nov):** cada ejecución hace SIEMPRE su vídeo (2 al día), aunque la cola vaya muchos días
+     adelantada; se programan en los siguientes huecos libres de cada red. (Antes había un tope de cola de 4–6 días: eliminado.)
 1b. **Lo de ayer (solo en la ejecución de las 07:47):** paso 0 de `/distribuir` (comprobar que lo programado se publicó y reprogramar lo que
    falló). El día 1 de cada mes, además, `getBestTimeToPostByNetwork` (solo INFORMAR; los huecos 14:30 y 19:30 los fijó el usuario y
    **nunca se cambian sin que él lo pida**).
