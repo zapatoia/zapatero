@@ -69,7 +69,19 @@ SFX = dict(pop=(s_pop, -23), ding=(s_ding, -27), palomita=(s_palomita, -25), tec
            golpe=(s_golpe, -20), tic=(s_tic, -30), destello=(s_destello, -31))
 
 
+DIR_SFX = Path(__file__).resolve().parents[1] / "sfx"      # biblioteca de efectos REALES (ElevenLabs, 29-nov-2026): tools/sfx_eleven.py
+_CACHE_SFX = {}
 def efecto(nombre):
+    """Si hay `motor/sfx/<nombre>.mp3` se usa ese sonido real (mismo nivel que tenía el sintético; −24 dB si es nuevo); si no, el sintético."""
+    arch = DIR_SFX / f"{nombre}.mp3"
+    if arch.exists() and os.environ.get("SFX_SINTETICOS") != "1":
+        if nombre not in _CACHE_SFX:
+            raw = subprocess.run([FF, "-v", "error", "-i", str(arch), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+            x = np.frombuffer(raw, np.float32).astype(np.float64); n = min(len(x), int(.012 * SR))
+            if n: x[-n:] *= np.linspace(1, 0, n)                     # fundido final corto: sin clics
+            _CACHE_SFX[nombre] = x / (np.abs(x).max() + 1e-9)
+        db = SFX[nombre][1] if nombre in SFX else -24
+        return _CACHE_SFX[nombre] * 10 ** (db / 20)
     f, db = SFX[nombre]; x = f(); x = x / (np.abs(x).max() + 1e-9); return x * 10 ** (db / 20)
 
 
@@ -121,7 +133,7 @@ def mezclar(salida, fin_s, voz=None, palabras=None, eventos=(), musica=None, bas
     fx = np.zeros(n); usados = []; ult = -9
     for e in sorted(eventos, key=lambda e: e["f"]):
         t = e["f"] / FPS
-        if e["sfx"] not in SFX or t < 0 or t >= fin_s or t - ult < sep_min: continue
+        if (e["sfx"] not in SFX and not (DIR_SFX / f"{e['sfx']}.mp3").exists()) or t < 0 or t >= fin_s or t - ult < sep_min: continue
         x = efecto(e["sfx"]) * e.get("vol", 1.0); a = int(round(e["f"] * SR / FPS)); b = min(n, a + len(x))
         if pal_on[a:b].mean() > .2: x = x * 10 ** (-baja_sobre_voz / 20)
         fx[a:b] += x[:b - a]; usados.append(f"{t:.2f} {e['sfx']}"); ult = t

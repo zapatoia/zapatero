@@ -219,6 +219,14 @@ Corrige y vuelve a revisar hasta que todo pase.
 
 **Del usuario (27 nov 2026, tras el documental 09): efectos un poco más altos**
 - Volumen de los SFX **+4 dB sobre el nivel anterior** (ya es el valor por defecto en `motor.py` y `outro.py`; `guion.json → "sfx_db"` lo cambia por vídeo). La voz no se toca.
+- **BIBLIOTECA DE EFECTOS REALES (usuario, 29-nov-2026):** los efectos ya no son sintéticos: `motor/sfx/<nombre>.mp3` (69 sonidos de ElevenLabs
+  Sound Effects, estilo viral: secos, con pegada, «satisfactorios»). `nucleo/audio.py → efecto()` usa el archivo si existe (mismo nivel que el
+  sintético) y si no, el sintético. Mismos nombres de siempre (pop, whoosh, destello, subida, golpe, sello, ding, latido…) + NUEVOS para usar en
+  las escenas: `impacto` (boom en el dato fuerte), `riser` (tensión antes de revelar), `revelacion`, `disco_rayado`, `caja_registradora`,
+  `moneda`, `nivel`, `correcto`, `error`, `tension` (suspense/miedo), `puerta`, `redoble`, `aplauso`, `tecleo`, `reloj`, `ups`, `trueno`,
+  `camara_lenta`. Usarlos con generosidad pero puntuales (eventos cortos, nunca en bucle). **Ojo:** `zumbido` ahora es un mosquito REAL: no
+  usarlo para «miedo» (para eso `tension`). ¿Hace falta uno que no existe? `python3 tools/sfx_eleven.py nuevo <nombre> "<prompt en inglés>" <s>`
+  (≈ 9 créditos; queda en la biblioteca para siempre). Lista: `python3 tools/sfx_eleven.py lista`.
 - **29-nov (usuario): otros +4 dB → +8 dB por defecto** en `motor.py` y `outro.py` (vídeos nuevos). Comprobado con el 21: el pico de los efectos queda en −12 dBFS antes del máster; la voz no cambia. Para volver al nivel anterior en un vídeo: `"sfx_db": 4`.
 - Para retocar solo el audio de un vídeo ya hecho, sin renderizar la imagen: `motor.py <proy> audio` y luego `outro.py <proy> --solo-audio` (reutiliza la animación de la outro).
 

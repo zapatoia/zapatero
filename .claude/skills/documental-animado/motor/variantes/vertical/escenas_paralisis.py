@@ -245,7 +245,7 @@ def instalar(V, G):
                 if g("quieto_word") is not None:
                     for j in range(3): sf(g("quieto_word") + .15 * j, "candado", .9)
                 if g("grito_word") is not None: sf(g("grito_word") + .1, "susurro", .5)
-                if g("sombra_word") is not None: sf(g("sombra_word") - .1, "zumbido", .5); sf(g("sombra_word") + .4, "latido", .6)
+                if g("sombra_word") is not None: sf(g("sombra_word") - .3, "tension", .8); sf(g("sombra_word") + .4, "latido", .6)
                 if g("nombre_word") is not None: sf(g("nombre_word") - .15, "desliz", .5); sf(g("nombre_word") + .1, "pop", .5)
         if tp == "interruptor":
             if g("apaga_word") is not None: sf(g("apaga_word"), "palanca", 1.0)

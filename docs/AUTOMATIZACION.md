@@ -94,6 +94,9 @@
      (coches, carreteras, mapas, contadores, barras, personajes, globos, transiciones…) y montar con ellos. Programar nuevo SOLO lo propio
      del concepto (como la «ola de frenazos»), sin simulaciones de prueba sueltas ni versiones descartadas. Cada pieza nueva que sirva para
      otros vídeos se deja reutilizable.
+   - **Efectos de sonido:** biblioteca real `motor/sfx/` (ElevenLabs). Usar también los nuevos de estilo viral (`impacto`, `riser`,
+     `revelacion`, `correcto`, `error`, `tension`, `caja_registradora`…; lista en `documental-animado/SKILL.md`). Si falta uno:
+     `python3 tools/sfx_eleven.py nuevo …` (casi gratis).
    - **Render en segundo plano sin límite corto** (`run_in_background`, timeout ≥ 30 min); esperar a que termine, no relanzar.
    - **Revisión visual con pocas imágenes:** 1 hoja de contactos + como mucho 1 imagen de recortes a tamaño real. Más solo si algo falla.
    - **Control de voz obligatorio:** tras `voz_eleven.py`, `PY motor/nucleo/voz.py <proy> verificar`

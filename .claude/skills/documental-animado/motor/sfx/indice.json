@@ -1,0 +1,278 @@
+{
+ "pop": {
+  "prompt": "Very satisfying crisp bubble pop when something appears on screen",
+  "segundos": 0.5
+ },
+ "whoosh": {
+  "prompt": "Fast punchy swoosh transition with a short deep bass tail",
+  "segundos": 0.7
+ },
+ "destello": {
+  "prompt": "Bright magical sparkle shimmer, short positive reveal",
+  "segundos": 0.8
+ },
+ "subida": {
+  "prompt": "Quick rising whoosh swell going up in pitch, building energy",
+  "segundos": 0.8
+ },
+ "bajada": {
+  "prompt": "Quick descending swoosh going down in pitch, deflating",
+  "segundos": 0.8
+ },
+ "desliz": {
+  "prompt": "Smooth short slide swipe, card sliding into place",
+  "segundos": 0.5
+ },
+ "golpe": {
+  "prompt": "Solid punchy thud impact, satisfying hit",
+  "segundos": 0.5
+ },
+ "sello": {
+  "prompt": "Rubber stamp slam on paper, heavy and satisfying",
+  "segundos": 0.5
+ },
+ "ding": {
+  "prompt": "Bright crisp notification ding chime",
+  "segundos": 0.7
+ },
+ "campana": {
+  "prompt": "Single bright bell ding, clear and pleasant",
+  "segundos": 1.0
+ },
+ "burbuja": {
+  "prompt": "Underwater bubbles rising, short and playful",
+  "segundos": 0.8
+ },
+ "zzz": {
+  "prompt": "Cartoon snoring sleeping sound, soft and funny",
+  "segundos": 1.2
+ },
+ "bip": {
+  "prompt": "Short clean electronic beep, digital UI",
+  "segundos": 0.5
+ },
+ "clac": {
+  "prompt": "Crisp mechanical click clack, satisfying switch",
+  "segundos": 0.5
+ },
+ "barrido": {
+  "prompt": "Airy sweeping swoosh across the screen, smooth",
+  "segundos": 0.8
+ },
+ "rotulador": {
+  "prompt": "Marker pen drawing a quick line on paper",
+  "segundos": 0.7
+ },
+ "paso": {
+  "prompt": "Single soft footstep on a wooden floor",
+  "segundos": 0.5
+ },
+ "zum": {
+  "prompt": "Fast zoom-in whoosh with a punchy end",
+  "segundos": 0.6
+ },
+ "toc": {
+  "prompt": "Short wooden knock tap",
+  "segundos": 0.5
+ },
+ "parpadeo": {
+  "prompt": "Quick cartoon eye blink sound, tiny and cute",
+  "segundos": 0.5
+ },
+ "latido": {
+  "prompt": "Two deep heartbeats, close and muffled, tense",
+  "segundos": 1.2
+ },
+ "vibra": {
+  "prompt": "Phone vibrating briefly on a table",
+  "segundos": 0.8
+ },
+ "susurro": {
+  "prompt": "Short breathy whisper swoosh, eerie and soft",
+  "segundos": 0.8
+ },
+ "puf": {
+  "prompt": "Cartoon puff of smoke disappearing, poof",
+  "segundos": 0.6
+ },
+ "grillos": {
+  "prompt": "Crickets chirping at night, short awkward silence moment",
+  "segundos": 1.5
+ },
+ "cuchilla": {
+  "prompt": "Quick razor blade swipe, clean slice",
+  "segundos": 0.5
+ },
+ "caida": {
+  "prompt": "Cartoon falling whistle ending in a soft thud",
+  "segundos": 1.0
+ },
+ "boing": {
+  "prompt": "Cartoon spring boing, bouncy and funny",
+  "segundos": 0.6
+ },
+ "salto": {
+  "prompt": "Quick cartoon jump swoosh upwards",
+  "segundos": 0.5
+ },
+ "palomita": {
+  "prompt": "Satisfying checkmark tick confirmation chime",
+  "segundos": 0.6
+ },
+ "nota": {
+  "prompt": "Single pleasant musical pluck note, positive",
+  "segundos": 0.6
+ },
+ "pajaros": {
+  "prompt": "Morning birds chirping briefly, bright",
+  "segundos": 1.5
+ },
+ "motor": {
+  "prompt": "Car engine revving briefly",
+  "segundos": 1.2
+ },
+ "hoja": {
+  "prompt": "Paper sheet flip, crisp page turn",
+  "segundos": 0.5
+ },
+ "pagina": {
+  "prompt": "Book page turning, crisp paper",
+  "segundos": 0.6
+ },
+ "giro": {
+  "prompt": "Fast spinning whoosh rotation",
+  "segundos": 0.7
+ },
+ "noti": {
+  "prompt": "Modern smartphone notification sound, bright and short",
+  "segundos": 0.6
+ },
+ "mensaje": {
+  "prompt": "Message sent swoosh, short and satisfying",
+  "segundos": 0.6
+ },
+ "alarma": {
+  "prompt": "Alarm clock beeping quickly, urgent",
+  "segundos": 1.2
+ },
+ "cristal": {
+  "prompt": "Glass clink, bright and clean",
+  "segundos": 0.6
+ },
+ "vapor": {
+  "prompt": "Short steam hiss puff",
+  "segundos": 0.8
+ },
+ "gota": {
+  "prompt": "Single water drop plop, crisp",
+  "segundos": 0.5
+ },
+ "electrico": {
+  "prompt": "Short electric zap crackle",
+  "segundos": 0.6
+ },
+ "glitch": {
+  "prompt": "Short digital glitch stutter, modern edit transition",
+  "segundos": 0.6
+ },
+ "flash": {
+  "prompt": "Camera shutter click with a flash pop",
+  "segundos": 0.5
+ },
+ "zumbido": {
+  "prompt": "Mosquito buzzing flying past close to the ear",
+  "segundos": 1.2
+ },
+ "chispa": {
+  "prompt": "Small electric spark crackle",
+  "segundos": 0.5
+ },
+ "ola": {
+  "prompt": "Short ocean wave whoosh crashing softly",
+  "segundos": 1.2
+ },
+ "viento": {
+  "prompt": "Short gust of wind whoosh",
+  "segundos": 1.0
+ },
+ "plaf": {
+  "prompt": "Cartoon splat, comedic slap landing",
+  "segundos": 0.5
+ },
+ "salida": {
+  "prompt": "Quick exit swoosh, object flying away",
+  "segundos": 0.6
+ },
+ "impacto": {
+  "prompt": "Deep cinematic boom hit with sub bass, dramatic reveal impact",
+  "segundos": 1.5
+ },
+ "riser": {
+  "prompt": "Short tension riser building quickly into a cut, cinematic suspense",
+  "segundos": 1.5
+ },
+ "disco_rayado": {
+  "prompt": "Record scratch freeze moment, comedic stop",
+  "segundos": 0.7
+ },
+ "caja_registradora": {
+  "prompt": "Cash register ka-ching, bright",
+  "segundos": 0.9
+ },
+ "correcto": {
+  "prompt": "Game show correct answer chime, bright and rewarding",
+  "segundos": 1.0
+ },
+ "error": {
+  "prompt": "Game show wrong answer buzzer, short and funny",
+  "segundos": 0.8
+ },
+ "tension": {
+  "prompt": "Low tense horror drone swell with a faint creak, suspense stinger",
+  "segundos": 2.0
+ },
+ "puerta": {
+  "prompt": "Old wooden door creaking open slowly",
+  "segundos": 1.5
+ },
+ "redoble": {
+  "prompt": "Short drum roll building up, ending with a cymbal hit",
+  "segundos": 2.0
+ },
+ "aplauso": {
+  "prompt": "Short burst of crowd applause and cheering",
+  "segundos": 1.5
+ },
+ "tecleo": {
+  "prompt": "Fast keyboard typing clicks",
+  "segundos": 1.0
+ },
+ "reloj": {
+  "prompt": "Clock ticking, tick tock",
+  "segundos": 1.5
+ },
+ "revelacion": {
+  "prompt": "Magical reveal whoosh into a bright shimmer",
+  "segundos": 1.2
+ },
+ "ups": {
+  "prompt": "Comedic cartoon oops slide whistle down",
+  "segundos": 0.8
+ },
+ "moneda": {
+  "prompt": "Video game coin collect sound, bright",
+  "segundos": 0.5
+ },
+ "nivel": {
+  "prompt": "Video game level up jingle, short",
+  "segundos": 1.2
+ },
+ "trueno": {
+  "prompt": "Distant thunder rumble, short",
+  "segundos": 2.0
+ },
+ "camara_lenta": {
+  "prompt": "Slow motion whoosh, time slowing down effect",
+  "segundos": 1.5
+ }
+}
