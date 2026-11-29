@@ -49,3 +49,7 @@ Prueba: el documental 21 re-renderizado con el kit 2.0 y su voz guardada (sin ga
 y personajes que llenen el encuadre (ahora se reutilizan las del kit 1, solo ampliadas), texturas realistas (madera, azulejos, tela), luz
 de borde y sombras de contacto, partículas/vapor/brillos, rótulos de neón dentro de la escena («BAR»), planos más largos (5–12 s) con
 cámara lenta continua.
+- Prueba hecha (29-nov): solo los primeros 24,5 s del 21 (el usuario no quiso el vídeo entero) → `documentales/21-parpado-tiembla/final/21-parpado-tiembla-kit2-muestra.mp4`
+  y comparativa lado a lado `21-parpado-tiembla-kit1-vs-kit2.mp4` (izquierda kit 1, derecha kit 2.0).
+- **Aviso de peso:** el grano animado dispara el tamaño (24,5 s = 64 MB a crf 20; 26 MB a crf 26). Antes de usarlo en producción: grano más
+  suave o que cambie cada 4–6 cuadros, o crf 24–26 solo en el kit 2.0.
