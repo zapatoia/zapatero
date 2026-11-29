@@ -33,8 +33,10 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
 4. **Un post por vídeo y red** con `createScheduledPost(blogId=8415557, date=<ISO con desfase>, info=<JSON>)`:
    - comunes: `providers:[{"network":…}]`, `publicationDate:{"dateTime":"AAAA-MM-DDTHH:MM:00","timezone":"Europe/Madrid"}`, `text`, `media:[url]`,
      `autoPublish:true`, `draft:false`, `videoCoverMilliseconds` = `portada_ms`.
-   - **Primer comentario** (Instagram y YouTube, `firstCommentText`): una pregunta corta del vídeo (estilo en `config/redes.json → primer_comentario`,
-     texto en `publicacion.json → primer_comentario`). En TikTok no.
+   - **Primer comentario OBLIGATORIO** (decisión del usuario, 29-nov; Instagram y YouTube, `firstCommentText`): una pregunta corta y fácil de
+     contestar sobre el vídeo («¿Tú lo has resuelto alguna vez: sí o no?»; estilo en `config/redes.json → primer_comentario`, texto en
+     `publicacion.json → primer_comentario`; si falta, escribirla y guardarla ahí). Ningún post de IG o YouTube sin ella. En TikTok la API no
+     lo permite (el texto de TikTok no se toca: estilo fijo del usuario). No se mide ni se analiza (el usuario no lo quiere: ahorro de uso).
    - **Hashtag del tema:** si `ideas/aprendizaje.json → por_hashtag` tiene datos, usar el hashtag temático que mejor ha funcionado entre los que encajen.
    - instagram: `instagramData:{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`.
    - youtube: `youtubeData:{"title","type":"short","privacy":"public","madeForKids":false,"category":"EDUCATION","tags":[…],"isAiGeneratedContent":true}`.
@@ -42,7 +44,7 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
    - Declaración de IA en las tres redes (decisión del usuario, 2026-11-28).
 5. Tras cada post creado: añadir a `calendario.json → publicaciones` {video, red, fecha, id, uuid, plannerUrl, estado:"programado"} y avanzar el
    `siguiente_libre` de esa red. Si un post falla, apuntarlo con `estado:"error"` y el mensaje, y no mover el cursor.
-6. **Verificar** con `getScheduledPosts` que cada post está (red, hora, texto, medio). Commit + push de `calendario.json`.
+6. **Verificar** con `getScheduledPosts` que cada post está (red, hora, texto, medio, y en IG/YouTube `firstCommentText` no vacío). Commit + push de `calendario.json`.
 7. **Informe**: tabla vídeo × red con fecha/hora y enlace del planner, errores y siguiente hueco libre de cada red.
 
 ## Reglas
