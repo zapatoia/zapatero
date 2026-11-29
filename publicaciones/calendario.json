@@ -87,8 +87,9 @@
    "id": 446732742,
    "uuid": "-6060321574792245665",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-6060321574792245665",
-   "estado": "programado",
-   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor"
+   "estado": "publicado",
+   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor",
+   "url_publica": "https://www.instagram.com/reel/DgVmABYg_uh/"
   },
   {
    "video": "24-paralisis-sueno",
@@ -97,8 +98,9 @@
    "id": 446732825,
    "uuid": "3611519471637908742",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=3611519471637908742",
-   "estado": "programado",
-   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor"
+   "estado": "publicado",
+   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor",
+   "url_publica": "https://www.youtube.com/shorts/p8jP87ucXHc"
   },
   {
    "video": "24-paralisis-sueno",
@@ -107,8 +109,9 @@
    "id": 446732877,
    "uuid": "6013765972442366998",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=6013765972442366998",
-   "estado": "programado",
-   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor"
+   "estado": "publicado",
+   "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor",
+   "url_publica": "https://www.tiktok.com/@telocuentobroo/video/7713679364411493654"
   }
  ]
 }
