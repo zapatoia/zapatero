@@ -1,0 +1,223 @@
+<title>Fábrica Te Lo Cuento Bro</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: plano de fábrica — una cinta vertical (la cadena diaria) y, debajo, tres «salas» (ideas, aprendizaje, módulos). */
+:root{
+  --bg:#F5F6FA; --panel:#FFFFFF; --ink:#141A2E; --muted:#5B6385; --line:#D9DDEA;
+  --accent:#E8A800; --accent-ink:#1A1300; --night:#1B1840; --chip:#EEF0F7;
+  --ok:#1E9E5A; --warn:#C2410C; --blue:#3D6BFF;
+  --f-display:"Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Inter", system-ui, -apple-system, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D0F1E; --panel:#151a33; --ink:#EEF0FA; --muted:#A3AACB; --line:#2A3157;
+  --accent:#FFD23F; --accent-ink:#1A1300; --night:#0A0C1C; --chip:#1D2345;
+  --ok:#3DDC84; --warn:#FF8A4C; --blue:#7C9BFF; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D0F1E; --panel:#151a33; --ink:#EEF0FA; --muted:#A3AACB; --line:#2A3157;
+  --accent:#FFD23F; --accent-ink:#1A1300; --night:#0A0C1C; --chip:#1D2345;
+  --ok:#3DDC84; --warn:#FF8A4C; --blue:#7C9BFF; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0}
+h2{font-size:1.55rem;margin-bottom:.35rem}
+h3{font-size:1.02rem}
+p{margin:.3rem 0}
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem);padding-bottom:1.6rem}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-ink);font:700 .72rem/1 var(--f-display);letter-spacing:.08em;padding:.45rem .7rem;border-radius:99px}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);margin:.7rem 0 .4rem;line-height:1.08}
+.lead{color:var(--muted);max-width:68ch}
+.kpis{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.55rem .8rem;font-size:.86rem}
+.kpi b{font-family:var(--f-display);font-size:1.05rem;display:block}
+section{margin-top:2.4rem}
+.sub{color:var(--muted);margin-bottom:1rem;max-width:72ch}
+/* cinta */
+.cinta{display:grid;gap:0;position:relative}
+.paso{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.8rem;align-items:start;position:relative;padding-bottom:1rem}
+.paso::before{content:"";position:absolute;left:21px;top:40px;bottom:0;width:2px;background:var(--line)}
+.paso:last-child::before{display:none}
+.num{width:44px;height:44px;border-radius:50%;background:var(--night);color:#FFD23F;display:grid;place-items:center;font:700 .95rem var(--f-display);z-index:1}
+.caja{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.75rem .95rem;min-width:0}
+.caja h3{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.chip{font:600 .7rem/1 var(--f-body);background:var(--chip);color:var(--muted);padding:.3rem .5rem;border-radius:99px}
+.chip.y{background:var(--accent);color:var(--accent-ink)}
+.chip.r{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+.caja ul{margin:.35rem 0 0;padding-left:1.1rem}
+.caja li{margin:.12rem 0}
+code{font-family:var(--f-mono);font-size:.82em;background:var(--chip);padding:.05rem .3rem;border-radius:5px;word-break:break-word}
+.reloj{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
+.reloj div{background:var(--night);color:#fff;border-radius:12px;padding:.6rem .9rem;font-size:.86rem}
+.reloj b{color:#FFD23F;font:700 1.25rem var(--f-display);display:block}
+/* rúbrica */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;min-width:0}
+.flujo{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.4rem 0 .2rem}
+.flujo span{background:var(--chip);border-radius:8px;padding:.35rem .55rem;font-size:.84rem}
+.flujo i{color:var(--muted);font-style:normal}
+.rub{display:grid;gap:.42rem;margin-top:.6rem}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) 120px 34px;gap:.6rem;align-items:center;font-size:.86rem}
+.barra{height:10px;border-radius:99px;background:var(--chip);overflow:hidden}
+.barra b{display:block;height:100%;background:var(--accent);border-radius:99px}
+.fila .x{font:700 .85rem var(--f-display);text-align:right;font-variant-numeric:tabular-nums}
+.nota{font-size:.82rem;color:var(--muted);margin-top:.6rem}
+/* bucle aprendizaje */
+.ciclo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem}
+.et{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:.65rem .75rem;font-size:.85rem;min-width:0}
+.et h3{font-size:.92rem;margin-bottom:.2rem}
+/* módulos */
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.7rem}
+.mod{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;font-size:.85rem;min-width:0}
+.mod code{display:inline-block;margin-bottom:.25rem}
+.frenos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.6rem}
+.freno{border:1px dashed var(--warn);border-radius:12px;padding:.6rem .75rem;font-size:.85rem;background:var(--panel)}
+.freno b{color:var(--warn)}
+footer{margin-top:2.4rem;color:var(--muted);font-size:.8rem}
+@media (max-width:520px){.fila{grid-template-columns:minmax(0,1fr) 70px 30px}}
+</style>
+
+<div class="wrap">
+<header class="hero">
+  <span class="tag">TE LO CUENTO BRO</span>
+  <h1>Así funciona tu fábrica de documentales</h1>
+  <p class="lead">Dos veces al día, una sesión de Claude en la nube hace un vídeo de principio a fin: busca la idea, escribe el guion, graba tu voz, anima, revisa, publica en las tres redes y aprende de los resultados. Este es el mapa completo, módulo a módulo.</p>
+  <div class="kpis">
+    <div class="kpi"><b>2 vídeos / día</b>07:47 y 12:47</div>
+    <div class="kpi"><b>45 s – 1:30</b>vertical 1080×1920, 60 fps</div>
+    <div class="kpi"><b>3 redes</b>Instagram · YouTube · TikTok</div>
+    <div class="kpi"><b>~1.100 créditos</b>de voz por vídeo</div>
+    <div class="kpi"><b>101 efectos</b>reales en la biblioteca</div>
+  </div>
+</header>
+
+<section>
+  <h2>La cadena diaria</h2>
+  <p class="sub">Cada ejecución sigue estos pasos en orden. Si algo falla en las comprobaciones del principio, para sin gastar nada.</p>
+  <div class="reloj">
+    <div><b>07:47</b>Vídeo 1 → sale a las 14:30. Hace la ronda de ideas, mide, aprende y el mantenimiento.</div>
+    <div><b>12:47</b>Vídeo 2 → sale a las 19:30. Usa la idea «siguiente» que dejó la mañana.</div>
+  </div>
+  <div class="cinta">
+    <div class="paso"><div class="num">1</div><div class="caja"><h3>Comprobaciones <span class="chip r">para si falla</span></h3>
+      <ul><li>¿Puedo subir a GitHub? (<code>git push --dry-run</code>) · ¿Está Metricool conectado? · ¿Quedan créditos de ElevenLabs (plan + recarga)?</li>
+      <li>¿Terminó bien la ejecución anterior? Si no, el aviso del móvil empieza con ⚠️.</li></ul></div></div>
+    <div class="paso"><div class="num">2</div><div class="caja"><h3>Mantenimiento y aprendizaje <span class="chip">solo 07:47</span></h3>
+      <ul><li><code>mantenimiento.py</code>: pone topes a lo que se lee cada día (fichas, reserva, logs); nada se borra.</li>
+      <li><code>aprendizaje.py</code>: mide en Metricool los vídeos con 72 h y 7 días, diagnostica y ajusta. Los lunes, informe semanal.</li>
+      <li>Día 1 de cada mes: vacía la rama <code>medios</code> (los MP4 ya están en Metricool).</li></ul></div></div>
+    <div class="paso"><div class="num">3</div><div class="caja"><h3>Idea <span class="chip y">subagente barato (Sonnet)</span></h3>
+      <ul><li>07:47: ronda completa de ideas (ver abajo) → elige 2: una para ahora y otra «siguiente» para las 12:47.</li>
+      <li>Asigna el experimento del día (1 de cada 2 vídeos prueba UNA cosa) y aplica las reglas aprendidas.</li></ul></div></div>
+    <div class="paso"><div class="num">4</div><div class="caja"><h3>Guion</h3>
+      <ul><li>Tono de colega, frases cortas, datos con fuente. Gancho elegido entre 5 candidatos.</li>
+      <li>Penúltima frase: «pásaselo a…» (compartir). Última: frase abierta que enlaza con la primera (<b>bucle</b>).</li>
+      <li>Título escrito ≤ 6 palabras = la <b>portada</b> del canal.</li></ul></div></div>
+    <div class="paso"><div class="num">5</div><div class="caja"><h3>Voz <span class="chip">ElevenLabs v4 · tu voz</span></h3>
+      <ul><li>Una toma corrida, sin etiquetas. La primera palabra entra a 0,30 s (Instagram y TikTok se comían la «T»).</li>
+      <li>La última frase se regraba sabiendo que detrás viene el gancho → suena enlazada al volver a empezar.</li>
+      <li>Whisper comprueba que se oye lo que dice el guion; regraba solo la frase que falle (máx. 2 intentos).</li></ul></div></div>
+    <div class="paso"><div class="num">6</div><div class="caja"><h3>Animación y render <span class="chip">motor propio · Skia</span></h3>
+      <ul><li>Escenas dibujadas por código, reutilizando piezas; solo lo propio del tema se programa nuevo.</li>
+      <li>Fotograma 0 = portada («TE LO CUENTO BRO» + título). El último fotograma vuelve al primero (bucle visual).</li>
+      <li>Efectos: biblioteca de 101 sonidos reales con variantes que se alternan, al volumen de siempre.</li></ul></div></div>
+    <div class="paso"><div class="num">7</div><div class="caja"><h3>Control de calidad <span class="chip r">no se publica si falla</span></h3>
+      <ul><li>Volumen −14 LUFS, zonas seguras de TikTok, palabras completas, sin clics, bucle (primer y último fotograma parecidos).</li></ul></div></div>
+    <div class="paso"><div class="num">8</div><div class="caja"><h3>Publicar <span class="chip">Metricool</span></h3>
+      <ul><li>El MP4 va a la rama <code>medios</code> (no a <code>main</code>) y Metricool lo descarga.</li>
+      <li>Instagram, YouTube y TikTok en los siguientes huecos libres (14:30 / 19:30). Texto «🤯 TÍTULO + emoji» + 5 hashtags, pregunta en el primer comentario (IG y YT), portada en el fotograma 0, declaración de IA.</li></ul></div></div>
+    <div class="paso"><div class="num">9</div><div class="caja"><h3>Registrar, guardar y avisar</h3>
+      <ul><li>Registra el vídeo (y su estructura) para medirlo dentro de 72 h. Log del día, push a <code>main</code>.</li>
+      <li>Te llega un aviso al móvil: título, cuándo sale en cada red y créditos restantes.</li></ul></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>El generador de ideas</h2>
+  <p class="sub">Cada ronda junta señales frescas, genera muchas ideas, las puntúa con una rúbrica de 130 puntos y se queda con las mejores.</p>
+  <div class="grid2">
+    <div class="panel">
+      <h3>De dónde salen las ideas</h3>
+      <ul>
+        <li><b>Competidores de Instagram (Metricool)</b>, la fuente principal: cuánto funcionó cada reel frente a lo normal en su cuenta (<i>veces su media</i>) y lo rápido que lo consigue (<i>velocidad</i>). Menos de 7 días y 5× más rápido = <b>EN RACHA</b>.</li>
+        <li><b>Arbitraje de idiomas:</b> temas que triunfan en inglés y casi nadie ha hecho en español.</li>
+        <li><b>Tu canal:</b> lo que mejor te ha funcionado.</li>
+        <li><b>Web:</b> efemérides, preguntas muy buscadas, noticias curiosas.</li>
+        <li><b>Tus fichas:</b> reels que tú analizas con <code>/analizar-reel</code> (valen 4/5 en «patrón»).</li>
+      </ul>
+      <div class="flujo"><span>señales</span><i>→</i><span>≥ 80 ideas</span><i>→</i><span>filtro duro</span><i>→</i><span>rúbrica</span><i>→</i><span>top 15 investigado</span><i>→</i><span>2 elegidas con variedad</span><i>→</i><span>5 ganchos → 1</span></div>
+      <p class="nota"><b>Gancho:</b> de 5 tipos (pregunta, situación tuya, cifra, reto, afirmación que choca) gana el que pida el experimento; si no, el que menos gente salta según tus datos. El gancho provocador o de doble sentido es un recurso ocasional: como mucho 1 de cada 6–8 vídeos.</p>
+    </div>
+    <div class="panel">
+      <h3>Rúbrica · máximo 130 puntos</h3>
+      <p class="nota" style="margin-top:.1rem">Cada criterio se puntúa de 1 a 5 y se multiplica por su peso.</p>
+      <div class="rub">
+        <div class="fila"><span>Gancho en 3 s</span><div class="barra"><b style="width:100%"></b></div><span class="x">×3</span></div>
+        <div class="fila"><span>Señal de competidores (en racha = 5)</span><div class="barra"><b style="width:100%"></b></div><span class="x">×3</span></div>
+        <div class="fila"><span>Compartible (¿a quién se lo mandas?)</span><div class="barra"><b style="width:100%"></b></div><span class="x">×3</span></div>
+        <div class="fila"><span>Concepto completo hasta el final</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Patrón de éxito (biblioteca)</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Hueco de curiosidad</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Universal (le importa a todos)</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Encaje con tu canal</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Animable con el kit</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Arbitraje de idiomas</span><div class="barra"><b style="width:66%"></b></div><span class="x">×2</span></div>
+        <div class="fila"><span>Otra señal (web, efeméride)</span><div class="barra"><b style="width:33%"></b></div><span class="x">×1</span></div>
+        <div class="fila"><span>Giro o remate final</span><div class="barra"><b style="width:33%"></b></div><span class="x">×1</span></div>
+        <div class="fila"><span>Datos sólidos y fáciles</span><div class="barra"><b style="width:33%"></b></div><span class="x">×1</span></div>
+      </div>
+      <p class="nota">Ajustes que aprende solo: «encaje con tu canal» × multiplicador por categoría y fórmula (0,6–1,5); cada semana el criterio que mejor predice el éxito sube un 10 % y el que peor baja un 10 %.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>El ciclo de aprendizaje</h2>
+  <p class="sub">Claude no cambia por dentro: lo que mejora son las reglas y los datos. Lo aprendido se guarda resumido, así que no engorda con el tiempo.</p>
+  <div class="ciclo">
+    <div class="et"><h3>Medir</h3>Vistas, salto en 3 s, retención, % completo, guardados y compartidos a las 72 h y a los 7 días.</div>
+    <div class="et"><h3>Diagnosticar</h3>Nota de éxito frente a tu media y motivo: gancho, medio, final, alcance o valor.</div>
+    <div class="et"><h3>Agrupar</h3>Por categoría, gancho, duración, protagonista, ritmo y estructura medida (palabras en 3 s, primer corte…).</div>
+    <div class="et"><h3>Experimentar</h3>1 de cada 2 vídeos prueba UNA cosa. 6 en cola; cuando se acaban, propone otros (anuncio el lunes, 5 días, puedes vetarlo).</div>
+    <div class="et"><h3>Decidir</h3>Reglas nuevas solo con ≥ 3 vídeos por grupo y como mucho 2 por semana.</div>
+    <div class="et"><h3>Informe del lunes</h3>Aprendimos X → cambiamos Y → probamos Z.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Los módulos</h2>
+  <div class="mods">
+    <div class="mod"><code>/ideas</code><br>Genera y puntúa las ideas con señales frescas.</div>
+    <div class="mod"><code>/lote</code> · <code>documental-animado</code><br>Pipeline del vídeo: guion, voz, escenas, render y QA. Sus reglas (§7) son las tuyas.</div>
+    <div class="mod"><code>motor vertical</code><br>Dibuja cada fotograma (Skia), portada, bucle, transiciones y mezcla de audio.</div>
+    <div class="mod"><code>voz_eleven.py</code><br>Tu voz v4, margen de 0,30 s y final enlazado; Whisper la verifica.</div>
+    <div class="mod"><code>motor/sfx/</code> · <code>sfx_eleven.py</code><br>101 efectos reales con variantes; crea nuevos cuando hacen falta (~9 créditos).</div>
+    <div class="mod"><code>/distribuir</code><br>Programa en Metricool con tu estilo, portada y primer comentario.</div>
+    <div class="mod"><code>medios.py</code><br>Sube el MP4 a la rama de paso que Metricool descarga; se vacía cada mes.</div>
+    <div class="mod"><code>aprendizaje.py</code><br>Mide, diagnostica, experimentos, reglas e informe semanal.</div>
+    <div class="mod"><code>mantenimiento.py</code><br>Topes a la memoria diaria; los patrones se acumulan siempre.</div>
+    <div class="mod"><code>/analizar-reel</code><br>Desmonta los reels que tú mandas y los convierte en fichas.</div>
+    <div class="mod"><code>calendario.json</code> · <code>redes.json</code><br>Huecos ocupados y libres, y el estilo de los textos por red.</div>
+    <div class="mod"><code>/resume-session</code> · <code>/save-session</code><br>Retomar y guardar el contexto entre conversaciones.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Frenos de seguridad</h2>
+  <div class="frenos">
+    <div class="freno"><b>Sin acceso a GitHub</b> → para antes de gastar.</div>
+    <div class="freno"><b>Sin Metricool</b> → no produce (no habría ideas ni publicación).</div>
+    <div class="freno"><b>Sin créditos</b> → para y avisa.</div>
+    <div class="freno"><b>Voz o QA mal</b> → ese vídeo no se programa.</div>
+    <div class="freno"><b>Ejecución anterior caída</b> → aviso ⚠️ en el móvil.</div>
+    <div class="freno"><b>Decisiones tuyas</b> (voz, estética, horarios, textos, volumen) → ningún experimento las toca.</div>
+  </div>
+</section>
+
+<footer>Estado al 29-nov-2026. Fuentes: <code>docs/AUTOMATIZACION.md</code>, <code>.claude/skills/ideas/SKILL.md</code>, <code>tools/aprendizaje.py</code> del repositorio.</footer>
+</div>
