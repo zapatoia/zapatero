@@ -12,7 +12,8 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
 - **SIN PEDIR OK (decisión del usuario, 2026-11-28: «total confianza»):** los títulos, textos y hashtags NO se enseñan antes ni esperan aprobación.
   Se generan con su estilo (`config/redes.json → formato_texto`: «🤯 TÍTULO EN MAYÚSCULAS + emoji del tema», 5 hashtags máx.) y se programan directamente.
   Se informan DESPUÉS, en el informe final.
-- Cada vídeo debe tener `documentales/NN-tema/publicacion.json` y su MP4 final (`final/NN-tema.mp4` en los vídeos con final en bucle, desde el 29-nov; en los antiguos con outro, `final/NN-tema-v2.mp4`) con commit **empujado**. Si falta el
+- Cada vídeo debe tener `documentales/NN-tema/publicacion.json` y su MP4 final (`final/NN-tema.mp4` en los vídeos con final en bucle, desde el 29-nov; en los antiguos con outro, `final/NN-tema-v2.mp4`); el resto del
+  proyecto (guion, audio, publicacion.json…) con commit **empujado** a `main`, y el MP4 subido a la rama `medios` (paso 3). Si falta el
   `publicacion.json`, generarlo (formato en `docs/DISTRIBUCION.md` §5) y seguir.
 - No preguntar por huecos manuales: se usa el cursor de `calendario.json`. Si el usuario dice que ha programado algo a mano, apuntarlo en
   `calendario.json → ocupado_manual` y mover el cursor de esa red.
@@ -26,8 +27,9 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
 1. **Ocupado** = `calendario.json` (cursor `siguiente_libre` por red + `publicaciones`) ∪ `getScheduledPosts(brandId 8415557, hoy → +90 días, Europe/Madrid)`.
 2. **Huecos**: para cada red por separado, desde su `siguiente_libre`, los huecos 14:30 / 19:30 que no estén ocupados y que caigan ≥ 60 min
    en el futuro; se asignan en el orden de los vídeos. Las redes NO tienen por qué ir alineadas (cada una con su cursor).
-3. **Medio**: URL `https://raw.githubusercontent.com/zapatoia/zapatero/<hash del commit>/<ruta del mp4>` (hash, nunca rama). Comprobar con
-   `curl -sI` que responde 200 y que el `Content-Length` coincide con el fichero local.
+3. **Medio** (desde el 29-nov los MP4 NO van a `main`): `python3 tools/medios.py subir documentales/NN-tema/final/NN-tema.mp4` → lo sube a la
+   rama `medios` e imprime la URL `https://raw.githubusercontent.com/zapatoia/zapatero/<hash>/<ruta>` (por hash, nunca por rama). Comprobar con
+   `curl -sI` que responde 200 y que el `Content-Length` coincide con el fichero local. (Vídeos antiguos ya en `main`: su URL por hash de `main`.)
 4. **Un post por vídeo y red** con `createScheduledPost(blogId=8415557, date=<ISO con desfase>, info=<JSON>)`:
    - comunes: `providers:[{"network":…}]`, `publicationDate:{"dateTime":"AAAA-MM-DDTHH:MM:00","timezone":"Europe/Madrid"}`, `text`, `media:[url]`,
      `autoPublish:true`, `draft:false`, `videoCoverMilliseconds` = `portada_ms`.

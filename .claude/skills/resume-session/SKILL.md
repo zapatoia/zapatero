@@ -31,8 +31,7 @@ description: Retoma el proyecto en un chat nuevo. Lee CLAUDE.md, docs/PIPELINE_S
    **Dar al usuario la lista COMPLETA de todo lo pendiente** (él lo pidió), en este orden: prueba → ciclo de aprendizaje → visual → kit 2.0 (además: limpieza de MP4 y comprobar que se publicó el 21 el 2/3-dic).
    Ya hecho el 28-nov: clave nueva de ElevenLabs operativa (saldo y voz probados).
 3c. **Mejoras pendientes que el usuario pidió recordar** (`docs/PIPELINE_STATE.md` §15, «Recordar al usuario»): mencionarlas en una línea al
-   final del resumen mientras sigan pendientes: (1) limpieza de MP4 con una rama aparte que se vacía cada mes (necesita su permiso; urgente
-   antes de ~febrero 2027, cuando el repo pase de ~4–5 GB); (2) ~~clave de ElevenLabs con saldo~~: resuelto el 28-nov, ya no recordarlo.
+   final del resumen mientras sigan pendientes: (1) ~~limpieza de MP4~~: HECHA el 29-nov (rama `medios`, `tools/medios.py`); (2) ~~clave de ElevenLabs con saldo~~: resuelto el 28-nov, ya no recordarlo.
 4. Responder en español, breve (máx. ~15 líneas):
    - **Dónde estamos**: versión actual, último vídeo, rama y si hay cambios sin commit.
    - **Pendiente**: lo que quedó abierto, incluidas las decisiones que tocan al usuario.

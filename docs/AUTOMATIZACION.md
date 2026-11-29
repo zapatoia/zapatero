@@ -25,6 +25,11 @@
   (4) un módulo de escenas nuevo desde cero con simulaciones de prueba; (5) el render cortado por un límite de 10 min y relanzado;
   (6) varias imágenes de revisión. Detectar tarde que no había push hizo que todo ese gasto fuera en balde.
 
+## Permiso del usuario (2026-11-29): rama `medios`
+- Los MP4 ya NO van a `main` (`.gitignore`): se suben con `python3 tools/medios.py subir <mp4>` a la rama `medios` (push normal) y su URL
+  por hash va a Metricool. **El día 1 de cada mes** (ejecución de las 07:47, DESPUÉS de distribuir el vídeo del día): `python3 tools/medios.py
+  vaciar` (único force-push permitido, solo en `medios`; Metricool ya tiene su copia de todo lo programado).
+
 ## Permiso del usuario (2026-11-28)
 - Al terminar, **fusionar el trabajo en `main` y hacer push a `main`** directamente (sin pull request). Si el push se rechaza: `git fetch origin main`,
   `git merge --no-edit origin/main`, resolver y volver a empujar. Nunca reescribir historia ni forzar.
@@ -85,7 +90,7 @@
    gastados y restantes, posts con fecha/hora y enlace del planner, avisos de Whisper, errores). Sin `/save-session` completo: solo una
    línea en el índice de `docs/PIPELINE_STATE.md` §16 si hubo algo nuevo. Commit y **push a `main`**.
 6. Si es lunes (ejecución de las 07:47): incluir en el log y en el mensaje las conclusiones semanales de `ideas/aprendizaje.json`.
-7. **Mensaje final** (llega al usuario como notificación): 3–6 líneas: el título con el **enlace directo al MP4** (URL raw de GitHub por hash),
+7. **Mensaje final** (llega al usuario como notificación): 3–6 líneas: el título con el **enlace directo al MP4** (la URL de `medios` que imprimió `tools/medios.py`),
    cuándo sale en cada red, créditos restantes estimados, y si no se programó, por qué.
 
 ## Si algo falla

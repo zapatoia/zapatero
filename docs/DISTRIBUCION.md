@@ -20,6 +20,9 @@
   → Metricool la descarga (`media` acepta «public URLs to image or video files»). Sin Drive ni Dropbox. Usar el **hash del commit** en la URL
   (no el nombre de la rama: las ramas se borran tras el merge). Límite de GitHub: 100 MB por fichero (los MP4 rondan 20–60 MB).
   Consecuencia aceptable: quien tenga el enlace puede ver el vídeo antes de su hora (ya pasaba: el repo es público).
+- **Desde el 29-nov (limpieza pedida por el usuario): los MP4 NUEVOS no entran en `main`** (`.gitignore`). Van a la rama `medios` con
+  `python3 tools/medios.py subir <mp4>` (imprime la URL por hash) y esa rama se vacía el día 1 de cada mes (`tools/medios.py vaciar`).
+  Metricool guarda su copia al programar, así que vaciarla no afecta a lo programado. El repo deja de crecer ~2 GB/mes.
 
 ## 3. Conexión verificada (2026-11-28, solo lectura)
 - Conector **«Metricool Social Media Management»** conectado por el usuario en claude.ai/customize/connectors. Tools en la sesión:

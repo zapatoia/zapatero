@@ -302,7 +302,7 @@
      (6) **(pedido 29-nov) Calibrar el generador de ideas:** guardar la nota prevista de cada idea producida y compararla con su resultado real
      (≥ 72 h); cada semana reajustar solos los PESOS de la rúbrica de `/ideas` (p. ej. el ×3 de competidores) según lo que acierta;
      (7) aprender qué GANCHOS retienen con `reelsSkipRate` de Instagram (salto en 3 s) y guardarlo por tipo de gancho. Hoy solo existe la parte de elegir ideas (`ideas/aprendizaje.json`, Fase 1b).
-  1. **Limpieza de MP4**: borrar de `main` no reduce el repo (el historial los guarda). Propuesta: los MP4 en una rama aparte (p. ej. `medios`)
+  1. ~~Limpieza de MP4~~ **HECHA el 29-nov** (rama `medios` + `tools/medios.py`, se vacía el día 1 de cada mes; los MP4 nuevos no entran en `main`). Antes: borrar de `main` no reduce el repo (el historial los guarda). Propuesta: los MP4 en una rama aparte (p. ej. `medios`)
      que se vacía y se recrea cada mes, porque Metricool ya guarda su copia al programar. Requiere su permiso explícito (borrar/recrear esa rama).
      A ~1,5 GB/mes con 2 vídeos al día, hacerlo antes de ~febrero 2027.
   2. ~~Saldo real de ElevenLabs~~: RESUELTO el 28-nov (la clave nueva lee el saldo con `tools/eleven_saldo.py`: 62.910 de 122.197 créditos, renovación 26-dic; voz probada con TTS: ok).
