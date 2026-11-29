@@ -25,7 +25,9 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
    **falló** → volver a crearlo igual en el siguiente hueco libre de esa red, marcar el viejo `estado: "fallido"` y el nuevo `"reprogramado"`, y
    avisar en el informe (si el viejo sigue en Metricool, pedir al usuario que lo borre: el conector no borra). Si ya no aparece → `estado: "publicado"`.
 1. **Ocupado** = `calendario.json` (cursor `siguiente_libre` por red + `publicaciones`) ∪ `getScheduledPosts(brandId 8415557, hoy → +90 días, Europe/Madrid)`.
-2. **Huecos**: para cada red por separado, desde su `siguiente_libre`, los huecos 14:30 / 19:30 que no estén ocupados y que caigan ≥ 60 min
+2. **Huecos**: para cada red por separado, desde su `siguiente_libre`, los huecos 14:30 / 19:30 que no estén ocupados (**un hueco está ocupado si hay
+   CUALQUIER post de esa red a ±90 min**, p. ej. el 21 a las 20:30 ocupa el de 19:30; el cursor puede ir por detrás de posts ya programados:
+   se saltan) y que caigan ≥ 60 min
    en el futuro; se asignan en el orden de los vídeos. Las redes NO tienen por qué ir alineadas (cada una con su cursor).
 3. **Medio** (desde el 29-nov los MP4 NO van a `main`): `python3 tools/medios.py subir documentales/NN-tema/final/NN-tema.mp4` → lo sube a la
    rama `medios` e imprime la URL `https://raw.githubusercontent.com/zapatoia/zapatero/<hash>/<ruta>` (por hash, nunca por rama). Comprobar con

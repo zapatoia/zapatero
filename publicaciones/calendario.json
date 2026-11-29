@@ -1,37 +1,21 @@
 {
- "_doc": "Registro de huecos de publicación (14:30 y 19:30 desde el 2026-12-03 (fijado por el usuario); antes 15:30 y 20:30 Europe/Madrid). Cada red lleva su propio cursor. 'ocupado_hasta' = último hueco ya cubierto (también lo programado a mano por el usuario, que Metricool no ve). Lo actualiza /distribuir; no editar a mano salvo para apuntar huecos manuales.",
+ "_doc": "Registro de huecos de publicación (14:30 y 19:30 desde el 2026-12-03 (fijado por el usuario); antes 15:30 y 20:30 Europe/Madrid). Cada red lleva su propio cursor. 'ocupado_hasta' = último hueco ya cubierto (también lo programado a mano por el usuario, que Metricool no ve). Lo actualiza /distribuir; no editar a mano salvo para apuntar huecos manuales. Desde el 29-nov el usuario quitó sus programaciones manuales: la tarea rellena desde el 30-nov 14:30 saltándose los huecos ya ocupados (21 y 23).",
  "actualizado": "2026-11-29",
  "redes": {
   "instagram": {
    "ocupado_hasta": "2026-12-03T19:30",
-   "siguiente_libre": "2026-12-03T14:30"
+   "siguiente_libre": "2026-11-30T14:30"
   },
   "youtube": {
    "ocupado_hasta": "2026-12-03T19:30",
-   "siguiente_libre": "2026-12-03T14:30"
+   "siguiente_libre": "2026-11-30T14:30"
   },
   "tiktok": {
    "ocupado_hasta": "2026-12-04T14:30",
-   "siguiente_libre": "2026-12-03T19:30"
+   "siguiente_libre": "2026-11-30T14:30"
   }
  },
- "ocupado_manual": [
-  {
-   "redes": [
-    "instagram",
-    "youtube"
-   ],
-   "hasta": "2026-12-02T15:30",
-   "nota": "programado a mano por el usuario desde las apps (dato del 2026-11-28)"
-  },
-  {
-   "redes": [
-    "tiktok"
-   ],
-   "hasta": "2026-12-02T20:30",
-   "nota": "programado a mano por el usuario desde las apps (dato del 2026-11-28)"
-  }
- ],
+ "ocupado_manual": [],
  "publicaciones": [
   {
    "video": "21-parpado-tiembla",
