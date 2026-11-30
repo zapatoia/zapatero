@@ -201,5 +201,10 @@
     ]
    }
   }
- ]
+ ],
+ "qa_aceptadas": {
+  "zona_segura": "medido con cuadros cada 0,25 s: derecha = portada fija del canal (0–2,5 s) y bordes oscuros de los móviles; arriba (y 150–230) = monitor, ventana o tarjeta, sin texto",
+  "literal_final": "«Spyrex» se pronuncia «Spáirex» a propósito (tts); «tienen gancho» suena igual que «tiene engancho» (la n enlaza: tie-nen-gan-cho); «Y» del final con puntos suspensivos",
+  "transitorios": "medido: 2,078 s = arranque de «una» 60 ms antes de su marca (alineación), 4,482 s = voz continua «sin‿micrófono»; salto máximo entre muestras 0,009 (no hay clic); empalmes con fundido de 6 ms"
+ }
 }

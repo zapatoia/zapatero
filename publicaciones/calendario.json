@@ -112,6 +112,138 @@
    "estado": "publicado",
    "nota": "publicado a petición del usuario fuera de los huecos (prueba de distribución); no mueve el cursor",
    "url_publica": "https://www.tiktok.com/@telocuentobroo/video/7713679364411493654"
+  },
+  {
+   "video": "anuncios/spyrex-01",
+   "red": "instagram",
+   "fecha": "2026-12-02T21:30",
+   "id": 447137637,
+   "uuid": "6437278870880930215",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=6437278870880930215",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-01",
+   "red": "youtube",
+   "fecha": "2026-12-02T21:30",
+   "id": 447137671,
+   "uuid": "9114101529863277978",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=9114101529863277978",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-01",
+   "red": "tiktok",
+   "fecha": "2026-12-02T21:30",
+   "id": 447137701,
+   "uuid": "-3443205028502288592",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-3443205028502288592",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-03",
+   "red": "instagram",
+   "fecha": "2026-12-05T21:30",
+   "id": 447137778,
+   "uuid": "3844047195726233629",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=3844047195726233629",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-03",
+   "red": "youtube",
+   "fecha": "2026-12-05T21:30",
+   "id": 447137813,
+   "uuid": "7976896512510675416",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=7976896512510675416",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-03",
+   "red": "tiktok",
+   "fecha": "2026-12-05T21:30",
+   "id": 447137852,
+   "uuid": "7817775244136038862",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=7817775244136038862",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-02",
+   "red": "instagram",
+   "fecha": "2026-12-09T21:30",
+   "id": 447137892,
+   "uuid": "1023000259932144423",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=1023000259932144423",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-02",
+   "red": "youtube",
+   "fecha": "2026-12-09T21:30",
+   "id": 447137928,
+   "uuid": "-2471155799382602943",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-2471155799382602943",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-02",
+   "red": "tiktok",
+   "fecha": "2026-12-09T21:30",
+   "id": 447137959,
+   "uuid": "-8756101057736324180",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-8756101057736324180",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-04",
+   "red": "instagram",
+   "fecha": "2026-12-12T21:30",
+   "id": 447137991,
+   "uuid": "-8385396484372610902",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-8385396484372610902",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-04",
+   "red": "youtube",
+   "fecha": "2026-12-12T21:30",
+   "id": 447138023,
+   "uuid": "3920498309759978200",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=3920498309759978200",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
+  },
+  {
+   "video": "anuncios/spyrex-04",
+   "red": "tiktok",
+   "fecha": "2026-12-12T21:30",
+   "id": 447138073,
+   "uuid": "-985842015340247220",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-985842015340247220",
+   "estado": "programado",
+   "tipo": "anuncio_spyrex",
+   "nota": "Anuncio de Spyrex a las 21:30 (fuera de los huecos 14:30/19:30: no mueve los cursores)"
   }
  ]
 }

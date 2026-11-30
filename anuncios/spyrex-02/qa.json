@@ -1,0 +1,270 @@
+{
+ "video": "/home/user/zapatero/anuncios/spyrex-02/final/spyrex-02.mp4",
+ "duracion_s": 40.76,
+ "nivel": {
+  "lufs": -14.2,
+  "dbtp": -1.2,
+  "ok": true
+ },
+ "zona_segura": {
+  "pct_muestras": {
+   "arriba": 14.1,
+   "abajo": 1.2,
+   "derecha": 17.8
+  },
+  "tramo_s": {
+   "arriba": 3.75,
+   "abajo": 0.25,
+   "derecha": 2.75
+  },
+  "ok": false,
+  "aceptada": "medido con cuadros cada 0,25 s: derecha = portada fija del canal (0–2,5 s) y bordes oscuros de los móviles; arriba (y 150–230) = monitor, ventana o tarjeta, sin texto"
+ },
+ "contenido": {
+  "hallazgos": [],
+  "ok": true
+ },
+ "voz_cuadro_0": {
+  "onset_s": 0.3057,
+  "pico_cuadro0_db": -180.0,
+  "primera_palabra_s": 0.3,
+  "video_cuadro0_rms_db": -180.0,
+  "margen_s": 0.3,
+  "ok": true
+ },
+ "pausas": {
+  "pausa_max_s": 0.405,
+  "hueco_entre_marcas_s": 0.4,
+  "fin_voz_s": 40.641,
+  "cierre_s": 0.12,
+  "ok": true
+ },
+ "palabras_completas": {
+  "n": 18,
+  "peor": {
+   "w": "usarlo.",
+   "t": 34.185,
+   "caida_db": 27.0,
+   "desde_db": -26.9
+  },
+  "malas": [
+   {
+    "w": "usarlo.",
+    "t": 34.185,
+    "caida_db": 27.0,
+    "desde_db": -26.9
+   }
+  ],
+  "detalle": [
+   {
+    "w": "vídeos.",
+    "t": 2.463,
+    "caida_db": 0.0,
+    "desde_db": -50.2
+   },
+   {
+    "w": "frase:",
+    "t": 4.493,
+    "caida_db": 0.0,
+    "desde_db": -52.0
+   },
+   {
+    "w": "quieras.",
+    "t": 6.171,
+    "caida_db": 10.2,
+    "desde_db": -34.0
+   },
+   {
+    "w": "demás:",
+    "t": 8.535,
+    "caida_db": 8.0,
+    "desde_db": -20.7
+   },
+   {
+    "w": "entero.",
+    "t": 12.427,
+    "caida_db": 21.8,
+    "desde_db": -33.7
+   },
+   {
+    "w": "hecho:",
+    "t": 14.415,
+    "caida_db": 8.2,
+    "desde_db": -18.3
+   },
+   {
+    "w": "venganza.",
+    "t": 15.472,
+    "caida_db": 13.7,
+    "desde_db": -33.7
+   },
+   {
+    "w": "mosquitos.",
+    "t": 17.143,
+    "caida_db": 0.0,
+    "desde_db": -40.6
+   },
+   {
+    "w": "antepasados.",
+    "t": 18.486,
+    "caida_db": 7.8,
+    "desde_db": -34.9
+   },
+   {
+    "w": "animar.",
+    "t": 22.582,
+    "caida_db": 0.8,
+    "desde_db": -21.4
+   },
+   {
+    "w": "final.",
+    "t": 24.393,
+    "caida_db": 0.0,
+    "desde_db": -49.2
+   },
+   {
+    "w": "empiezan.",
+    "t": 27.74,
+    "caida_db": 16.1,
+    "desde_db": -27.0
+   },
+   {
+    "w": "Spyrex.",
+    "t": 29.512,
+    "caida_db": 0.0,
+    "desde_db": -54.3
+   },
+   {
+    "w": "ordenador.",
+    "t": 31.45,
+    "caida_db": 19.4,
+    "desde_db": -24.2
+   },
+   {
+    "w": "usarlo.",
+    "t": 34.185,
+    "caida_db": 27.0,
+    "desde_db": -26.9
+   },
+   {
+    "w": "perfil.",
+    "t": 36.152,
+    "caida_db": 18.5,
+    "desde_db": -29.7
+   },
+   {
+    "w": "canal.",
+    "t": 39.077,
+    "caida_db": 13.0,
+    "desde_db": -38.4
+   },
+   {
+    "w": "perdido",
+    "t": 40.575,
+    "caida_db": 13.0,
+    "desde_db": -27.8
+   }
+  ],
+  "ok": false,
+  "aceptada": "medido a 25 ms: «usarlo.» baja −29 → −53 → −63 dB (suelo) antes de la siguiente palabra; sin corte"
+ },
+ "literal_final": {
+  "ok": false,
+  "fallas": [
+   "distinta «spyrex» por «spairex»"
+  ],
+  "motivos": [
+   "«Es» prob 0.04"
+  ],
+  "aceptadas": [
+   [
+    [
+     "Te"
+    ],
+    [
+     "Te"
+    ],
+    "marca de 0.76 s pero 0.06 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "y"
+    ],
+    [
+     "y"
+    ],
+    "marca de 0.46 s pero 0.08 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "y"
+    ],
+    [
+     "y"
+    ],
+    "marca de 0.66 s pero 0.16 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "y"
+    ],
+    [
+     "y"
+    ],
+    "marca de 0.46 s pero 0.14 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Se"
+    ],
+    [
+     "Se"
+    ],
+    "marca de 0.60 s pero 0.15 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Si"
+    ],
+    [
+     "Si"
+    ],
+    "marca de 0.54 s pero 0.10 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Lo"
+    ],
+    [
+     "Lo"
+    ],
+    "marca de 0.52 s pero 0.09 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Y"
+    ],
+    [
+     "Y"
+    ],
+    "marca de 0.52 s pero 0.10 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Te"
+    ],
+    [
+     "Te"
+    ],
+    "marca de 0.76 s pero 0.06 s de voz continua: es la pausa, no una vocal alargada"
+   ]
+  ],
+  "aceptada": "«Spyrex» se pronuncia «Spáirex» a propósito (tts); «Es» (29,8 s) se oye bien: Whisper sobre el tramo lo transcribe con prob 0,99"
+ },
+ "transitorios": {
+  "n": 0,
+  "t": [],
+  "ok": true
+ },
+ "ok": true
+}

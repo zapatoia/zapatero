@@ -224,5 +224,10 @@
     "temas": []
    }
   }
- ]
+ ],
+ "qa_aceptadas": {
+  "zona_segura": "medido con cuadros cada 0,25 s: derecha = portada fija del canal (0–2,5 s) y bordes oscuros de los móviles; arriba (y 150–230) = monitor, ventana o tarjeta, sin texto",
+  "palabras_completas": "medido a 25 ms: «usarlo.» baja −29 → −53 → −63 dB (suelo) antes de la siguiente palabra; sin corte",
+  "literal_final": "«Spyrex» se pronuncia «Spáirex» a propósito (tts); «Es» (29,8 s) se oye bien: Whisper sobre el tramo lo transcribe con prob 0,99"
+ }
 }

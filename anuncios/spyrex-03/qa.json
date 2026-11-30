@@ -1,0 +1,174 @@
+{
+ "video": "/home/user/zapatero/anuncios/spyrex-03/final/spyrex-03.mp4",
+ "duracion_s": 32.22,
+ "nivel": {
+  "lufs": -14.1,
+  "dbtp": -1.2,
+  "ok": true
+ },
+ "zona_segura": {
+  "pct_muestras": {
+   "arriba": 11.6,
+   "abajo": 0.8,
+   "derecha": 7.0
+  },
+  "tramo_s": {
+   "arriba": 2.75,
+   "abajo": 0.25,
+   "derecha": 0.75
+  },
+  "ok": false,
+  "aceptada": "medido con cuadros cada 0,25 s: derecha = portada fija del canal (0–2,5 s) y bordes oscuros de los móviles; arriba (y 150–230) = monitor, ventana o tarjeta, sin texto"
+ },
+ "contenido": {
+  "hallazgos": [],
+  "ok": true
+ },
+ "voz_cuadro_0": {
+  "onset_s": 0.3068,
+  "pico_cuadro0_db": -180.0,
+  "primera_palabra_s": 0.3,
+  "video_cuadro0_rms_db": -92.5,
+  "margen_s": 0.3,
+  "ok": true
+ },
+ "pausas": {
+  "pausa_max_s": 0.38,
+  "hueco_entre_marcas_s": 0.257,
+  "fin_voz_s": 32.105,
+  "cierre_s": 0.12,
+  "ok": true
+ },
+ "palabras_completas": {
+  "n": 13,
+  "peor": {
+   "w": "final,",
+   "t": 18.463,
+   "caida_db": 20.6,
+   "desde_db": -33.6
+  },
+  "malas": [],
+  "detalle": [
+   {
+    "w": "frase.",
+    "t": 3.454,
+    "caida_db": 15.8,
+    "desde_db": -19.4
+   },
+   {
+    "w": "edición.",
+    "t": 7.057,
+    "caida_db": 15.4,
+    "desde_db": -31.1
+   },
+   {
+    "w": "Claude:",
+    "t": 8.367,
+    "caida_db": 1.7,
+    "desde_db": -6.6
+   },
+   {
+    "w": "quieras.",
+    "t": 10.287,
+    "caida_db": 18.9,
+    "desde_db": -24.5
+   },
+   {
+    "w": "palabra.",
+    "t": 15.62,
+    "caida_db": 3.3,
+    "desde_db": -39.6
+   },
+   {
+    "w": "enganchar:",
+    "t": 17.181,
+    "caida_db": 7.2,
+    "desde_db": -13.8
+   },
+   {
+    "w": "final,",
+    "t": 18.463,
+    "caida_db": 20.6,
+    "desde_db": -33.6
+   },
+   {
+    "w": "empezar.",
+    "t": 22.028,
+    "caida_db": 3.6,
+    "desde_db": -39.9
+   },
+   {
+    "w": "Spyrex.",
+    "t": 23.787,
+    "caida_db": 1.2,
+    "desde_db": -6.7
+   },
+   {
+    "w": "ordenador.",
+    "t": 25.827,
+    "caida_db": 13.0,
+    "desde_db": -29.8
+   },
+   {
+    "w": "perfil.",
+    "t": 27.791,
+    "caida_db": 17.6,
+    "desde_db": -39.7
+   },
+   {
+    "w": "tiempo.",
+    "t": 31.297,
+    "caida_db": 1.5,
+    "desde_db": -16.6
+   },
+   {
+    "w": "acuérdate",
+    "t": 32.046,
+    "caida_db": 11.3,
+    "desde_db": -39.1
+   }
+  ],
+  "ok": true
+ },
+ "literal_final": {
+  "ok": false,
+  "fallas": [
+   "distinta «tiene engancho» por «tienen gancho»",
+   "distinta «spyrex» por «spairex»"
+  ],
+  "motivos": [
+   "«Y» prob 0.07"
+  ],
+  "aceptadas": [
+   [
+    [
+     "Y"
+    ],
+    [
+     "Y"
+    ],
+    "marca de 0.50 s pero 0.07 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Todos"
+    ],
+    [
+     "Todos"
+    ],
+    "marca de 0.86 s pero 0.15 s de voz continua: es la pausa, no una vocal alargada"
+   ]
+  ],
+  "aceptada": "«Spyrex» se pronuncia «Spáirex» a propósito (tts); «tienen gancho» suena igual que «tiene engancho» (la n enlaza: tie-nen-gan-cho); «Y» del final con puntos suspensivos"
+ },
+ "transitorios": {
+  "n": 2,
+  "t": [
+   2.078,
+   4.482
+  ],
+  "ok": false,
+  "aceptada": "medido: 2,078 s = arranque de «una» 60 ms antes de su marca (alineación), 4,482 s = voz continua «sin‿micrófono»; salto máximo entre muestras 0,009 (no hay clic); empalmes con fundido de 6 ms"
+ },
+ "ok": true
+}
