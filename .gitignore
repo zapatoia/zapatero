@@ -3,3 +3,8 @@ __pycache__/
 
 # MP4 finales: NO van a main desde el 29-nov-2026 (limpieza pedida por el usuario). Se suben a la rama `medios` con tools/medios.py.
 documentales/*/final/*.mp4
+
+# Anuncios: MP4 finales y copias de clips (los originales están en web/spyrex/media) fuera del repo
+anuncios/*/final/*.mp4
+anuncios/*/clips/
+anuncios/*/revision/
