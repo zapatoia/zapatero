@@ -1,12 +1,19 @@
 {
  "_doc": "Lo que el canal va aprendiendo de SUS resultados (lo actualiza /ideas en cada ronda; análisis a fondo los lunes). Multiplicadores 0,6–1,5 que se aplican al criterio «Encaje con tu canal» de la rúbrica. Empiezan neutros (1,0) hasta tener ≥ 3 vídeos de esa categoría/fórmula con ≥ 72 h publicados.",
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "por_categoria": {},
  "por_formula": {},
  "por_gancho": {},
  "duracion": {},
  "conclusiones": [],
- "historial_semanal": [],
+ "historial_semanal": [
+  {
+   "fecha": "2026-11-30",
+   "aprendimos": [],
+   "cambiamos": [],
+   "probamos": "«gancho_tipo»: situación en 2.ª persona («Llevas media hora parado…») con la pregunta después frente a pregunta directa («¿Por qué…?») (medido por salto_3s; llevamos {'A': 0, 'B': 0})"
+  }
+ ],
  "por_hashtag": {},
  "por_protagonista": {},
  "por_ritmo": {},
@@ -14,6 +21,11 @@
  "salto_3s_por_gancho": {},
  "calibracion": {
   "n": 0,
-  "actualizado": "2026-11-29"
- }
+  "actualizado": "2026-11-30"
+ },
+ "por_primer_corte": {},
+ "por_ritmo_cortes": {},
+ "por_velocidad_voz": {},
+ "por_palabras_3s": {},
+ "por_cifra_gancho": {}
 }
