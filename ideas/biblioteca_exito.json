@@ -325,6 +325,30 @@
     "estructura",
     "formato"
    ]
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-30",
+   "aportado_por": "usuario",
+   "cuenta": "chococlis (TikTok, marca de agua)",
+   "interacciones": null,
+   "tema": "atragantarte estando solo: maniobra de Heimlich contigo mismo y una silla",
+   "gancho": "Si te atragantas y estás solo, busca una silla.",
+   "gancho_visual": "primer plano GRANDE (≈80 % del ancho) del protagonista atragantándose (cara roja, marcas rojas de alarma, manos al cuello) que se aleja en el primer segundo y revela la silla; la silla se ilumina con contorno cian justo cuando la voz dice «silla» (2,7 s)",
+   "gancho_texto_pantalla": "subtítulo palabra a palabra ARRIBA (dicho en gris, actual en blanco), sin franja; «¡TOSE!» en verde sobre el diagrama",
+   "gancho_voz": "Si te atragantas y estás solo, busca una silla.",
+   "palabras_3s": 9,
+   "t_primer_corte": 3.23,
+   "cortes_por_min": 6.9,
+   "palabras_por_s": 3.12,
+   "duracion_s": 43.7,
+   "estructura": "emergencia en 2.ª persona + objeto inesperado (silla) → descarta el mito («gritar no sirve») → corte a diagrama de rayos X (por qué: sin aire no hay voz, 4 min sin oxígeno) → instrucciones paso a paso con el mismo personaje → metáfora visual (tapón de champán) → «envíaselo a ese amigo que come con prisa» → ~5 s de acción final sin voz",
+   "cierre": "frase de compartir con destinatario + 5 s de imagen sin voz; NO es bucle (primer/último fotograma muy distintos)",
+   "sonido": "voz desde 0,0 s; efectos por concepto (alarma, tos)",
+   "por_que_engancha": "situación de vida o muerte en 2.ª persona + un objeto que no esperas (¿una silla?) abre la pregunta en 3 s; la imagen se entiende sin sonido",
+   "motivo": "utilidad que puede salvarte + sorpresa + compartible con destinatario claro",
+   "patron": "emergencia de tu cuerpo en 2.ª persona con un objeto cotidiano inesperado como solución",
+   "aplicable": "(1) gancho visual: protagonista enorme en el fotograma 0 y zoom out que revela el objeto clave (confirma la regla 5b del kit, 1-dic); (2) el objeto clave se ilumina JUSTO al nombrarlo; (3) UN solo protagonista y un solo decorado todo el vídeo, con un corte a un diagrama «por dentro» para el porqué; (4) metáfora visual final (tapón de champán). No copiamos: subtítulos arriba sin franja (nuestra franja la fijó el usuario), personaje ni textos. Ojo: el usuario votó «no» a «qué hacer si» de plagas (cucarachas, chinches), pero esto es una emergencia del CUERPO (pilar cuerpo): candidato a probar en una votación."
   }
  ],
  "patrones": [
@@ -387,6 +411,12 @@
    "patron": "gancho provocador/doble sentido que gira a algo útil o serio",
    "ejemplo": "«Tócate los huevos una vez al mes…» (thazze_)",
    "uso": "OCASIONAL: como mucho ~1 de cada 6–8 vídeos y solo si el tema lo da de forma natural; nunca de regla"
+  },
+  {
+   "patron": "emergencia de tu cuerpo en 2.ª persona con un objeto cotidiano inesperado como solución",
+   "fichas": 1,
+   "veces_media": null,
+   "fuente": "reel analizado (usuario)"
   }
  ]
 }
