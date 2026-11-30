@@ -1683,6 +1683,8 @@ from escenas_paralisis import instalar as _inst_paralisis          # noqa: E402
 _inst_paralisis(Vertical, globals())
 from escenas_rubik import instalar as _inst_rubik          # noqa: E402
 _inst_rubik(Vertical, globals())
+from escenas_calendario import instalar as _inst_calendario          # noqa: E402
+_inst_calendario(Vertical, globals())
 
 from escenas_spyrex import instalar as _inst_spyrex          # noqa: E402
 _inst_spyrex(Vertical, globals())

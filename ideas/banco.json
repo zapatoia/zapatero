@@ -190,6 +190,23 @@
  ],
  "reserva": [
   {
+   "titulo": "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
+   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA",
+   "puntos": 90,
+   "categoria": "cuerpo humano",
+   "duracion_s": "45-55",
+   "ronda": "2026-11-29-auto",
+   "concepto": "Gancho: el pulgar aprieta la uña, blanquea, cronómetro de 2 s. Corte del lecho de la uña como tubo con sangre (apretar = sale, soltar = el corazón la empuja). Se llama tiempo de relleno capilar, lo miran en urgencias, lo normal < ~2 s. Giro: con frío tarda más sin que pase nada (y con la edad). Prueba de circulación, no diagnóstico. Cierre: vuelve a apretar + 'si tienes dudas, al médico'. Outro: pásaselo al de las manos heladas.",
+   "fuentes": [
+    "https://medlineplus.gov/ency/article/003394.htm",
+    "https://ufhealth.org/conditions-and-treatments/capillary-nail-refill-test",
+    "https://en.wikipedia.org/wiki/Capillary_refill"
+   ],
+   "aviso": "roza el veto de consejos médicos: como curiosidad, sin diagnosticar",
+   "estado": "reserva",
+   "nota_reserva": "desplazada por la ronda 2026-11-30-auto"
+  },
+  {
    "titulo": "¿Cuántas veces más vas a ver a tus padres?",
    "puntos": 82,
    "categoria": "tiempo/emocional",
@@ -480,18 +497,19 @@
  ],
  "series": [],
  "siguiente": {
-  "titulo": "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
-  "gancho_pantalla": "PRUEBA ESTO CON TU UÑA",
-  "puntos": 90,
-  "categoria": "cuerpo humano",
+  "titulo": "Cada vez que escribes con un lápiz, rompes capas de grafeno",
+  "gancho_pantalla": "TU LÁPIZ ES UN SUPERMATERIAL",
+  "gancho_hablado": "Cada vez que escribes con un lápiz, estás rompiendo la lámina más fina del mundo.",
+  "puntos": 97,
+  "categoria": "materiales/objeto cotidiano",
   "duracion_s": "45-55",
-  "ronda": "2026-11-29-auto",
-  "concepto": "Gancho: el pulgar aprieta la uña, blanquea, cronómetro de 2 s. Corte del lecho de la uña como tubo con sangre (apretar = sale, soltar = el corazón la empuja). Se llama tiempo de relleno capilar, lo miran en urgencias, lo normal < ~2 s. Giro: con frío tarda más sin que pase nada (y con la edad). Prueba de circulación, no diagnóstico. Cierre: vuelve a apretar + 'si tienes dudas, al médico'. Outro: pásaselo al de las manos heladas.",
+  "ronda": "2026-11-30-auto",
+  "concepto": "Trazo de lápiz en zoom: láminas de grafito apiladas como hojas de un libro; una lámina = un átomo de grosor = grafeno; al escribir se deslizan y se quedan en el papel. Giro: Geim y Novoselov lo aislaron con cinta adhesiva y grafito, Nobel de Física 2010. Cierre: la mano escribe y la punta se gasta capa a capa. Compartir: «Pásaselo al que muerde el lápiz».",
   "fuentes": [
-   "https://medlineplus.gov/ency/article/003394.htm",
-   "https://ufhealth.org/conditions-and-treatments/capillary-nail-refill-test",
-   "https://en.wikipedia.org/wiki/Capillary_refill"
+   "https://www.nobelprize.org/prizes/physics/2010/press-release/",
+   "https://www.sciencenews.org/article/graphite-flatland-carbon-sheets-may-rival-nanotubes"
   ],
-  "aviso": "roza el veto de consejos médicos: como curiosidad, sin diagnosticar"
+  "aviso": "decir «las marcas contienen grafito y posiblemente láminas de pocas capas de grafeno»; no decir que el lápiz fabrica grafeno",
+  "senal": "haceclick.oficial 28-nov 14,6 k (29× su media)"
  }
 }

@@ -108,6 +108,8 @@ def instalar(V, G):
                 c.drawCircle(0, 0, 8, relleno("#5A6478", a)); c.restore()
         c.restore()
 
+    G["mano_zurdo"] = _mano                      # reutilizable por otros módulos (p. ej. escenas_calendario)
+
     # ---------------------------------------------------------------- habitación (gancho / cierre)
     def _habitacion(c, t, S, s, a=1.0):
         c.drawRect(skia.Rect(-80, -80, W + 80, H + 80), _p(_lin(0, H, ["#2A2448", "#1A1634", "#0C0A1E"])))

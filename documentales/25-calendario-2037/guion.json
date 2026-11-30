@@ -1,0 +1,225 @@
+{
+ "titulo": "Tu calendario de 2026 volverá a servir en 2037",
+ "formato": "vertical 1080x1920 (TikTok / Reels)",
+ "tope_caracteres": 1200,
+ "pausa": 0.42,
+ "sfx": true,
+ "bucle": true,
+ "gancho_pantalla": "¿POR QUÉ NO TIRAR TU CALENDARIO?",
+ "experimento": {
+  "variable": "gancho_tipo",
+  "brazo": "A",
+  "nota": "pregunta directa («¿Por qué…?»)"
+ },
+ "visual": {
+  "protagonista": "mano + objeto (calendario de pared)",
+  "paleta": "propia (pared verde azulado + papel crema, mesa de madera)",
+  "gancho": "acción con objeto: la mano va a tirarlo y un sello lo para",
+  "estructura": "dato sorprendente → por qué (365 = 52×7+1) → cadena de años → bonus (Pascua, 2021→2027) → bucle",
+  "transiciones": "card / zoom / mask / whip"
+ },
+ "lineas": [
+  {
+   "texto": "¿Por qué no deberías tirar el calendario de este año?",
+   "tts": "¿Por qué no deberías tirar el calendario de este año?",
+   "key": "tirar el calendario",
+   "escena": {
+    "tipo": "pared",
+    "surface": "pared",
+    "modo": "gancho",
+    "anio": 2026,
+    "tira_word": "tirar",
+    "sello_word": "2037",
+    "sello_txt": "VALE PARA 2037",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "Porque en 2037 te va a servir otra vez, día por día.",
+   "tts": "Porque en dos mil treinta y siete te va a servir otra vez, día por día.",
+   "key": "día por día"
+  },
+  {
+   "texto": "El 1 de enero de los dos años cae en jueves,",
+   "tts": "El uno de enero de los dos años cae en jueves,",
+   "key": "cae en jueves",
+   "escena": {
+    "tipo": "comparar",
+    "surface": "mesa",
+    "anios": [
+     2026,
+     2037
+    ],
+    "dia_word": "jueves",
+    "encaja_word": "encaja",
+    "chips": [
+     {
+      "word": "lunes",
+      "txt": "LUNES"
+     },
+     {
+      "word": "cumpleaños",
+      "txt": "CUMPLES"
+     },
+     {
+      "word": "Navidad",
+      "txt": "NAVIDAD"
+     }
+    ],
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "y a partir de ahí, todo encaja: cada lunes, cada cumpleaños, cada Navidad.",
+   "tts": "y a partir de ahí, todo encaja: cada lunes, cada cumpleaños, cada Navidad.",
+   "key": "cada Navidad"
+  },
+  {
+   "texto": "¿Por qué pasa esto? Un año tiene 365 días.",
+   "tts": "¿Por qué pasa esto? Un año tiene trescientos sesenta y cinco días.",
+   "key": "365 días",
+   "escena": {
+    "tipo": "semanas",
+    "surface": "dark",
+    "dias_word": "tiene",
+    "semanas_word": "52",
+    "sobra_word": "sobra",
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "Eso son 52 semanas justas... y un día que sobra.",
+   "tts": "Eso son cincuenta y dos semanas justas... y un día que sobra.",
+   "key": "un día que sobra"
+  },
+  {
+   "texto": "Ese día de más empuja el calendario: cada año empieza un día más tarde.",
+   "tts": "Ese día de más empuja el calendario: cada año empieza un día más tarde.",
+   "key": "un día más tarde",
+   "escena": {
+    "tipo": "rueda",
+    "surface": "noche",
+    "anio": 2026,
+    "pasos": [
+     {
+      "word": "tarde",
+      "anio": 2027
+     },
+     {
+      "word": "bisiesto",
+      "anio": 2028
+     },
+     {
+      "word": "dos",
+      "anio": 2029
+     }
+    ],
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Y si hay un bisiesto por medio, el salto es de dos.",
+   "tts": "Y si hay un bisiesto por medio, el salto es de dos.",
+   "key": "el salto es de dos"
+  },
+  {
+   "texto": "Por eso un año normal tarda 6 u 11 años en repetirse.",
+   "tts": "Por eso un año normal tarda seis u once años en repetirse.",
+   "key": "6 u 11 años",
+   "escena": {
+    "tipo": "anios",
+    "surface": "mesa",
+    "desde": 2026,
+    "hasta": 2037,
+    "seis_word": "6",
+    "once_word": "11#2",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "De 2026 a 2037 hay justo 11.",
+   "tts": "De dos mil veintiséis a dos mil treinta y siete hay justo once.",
+   "key": "justo 11"
+  },
+  {
+   "texto": "Y lo mejor: en 2037 hasta el Domingo de Resurrección cae igual, el 5 de abril.",
+   "tts": "Y lo mejor: en dos mil treinta y siete hasta el Domingo de Resurrección cae igual... el cinco de abril.",
+   "key": "el 5 de abril",
+   "escena": {
+    "tipo": "pascua",
+    "surface": "clay",
+    "anio": 2037,
+    "mes": 4,
+    "dia": 5,
+    "domingo_word": "Domingo",
+    "abril_word": "abril",
+    "transicion": "zoom",
+    "flip_word": "2037",
+    "desde": 2026
+   }
+  },
+  {
+   "texto": "¿Y el de 2021? Guárdalo: te sirve para 2027.",
+   "tts": "¿Y el de dos mil veintiuno? Guárdalo: te sirve para dos mil veintisiete.",
+   "key": "te sirve para 2027",
+   "escena": {
+    "tipo": "comparar",
+    "surface": "mesa",
+    "anios": [
+     2021,
+     2027
+    ],
+    "a_word": "2021",
+    "b_word": "2027",
+    "dia_word": "2027",
+    "encaja_word": "2027",
+    "dia_retraso": 0.5,
+    "encaja_retraso": 0.9,
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "Pásaselo al que guarda los calendarios viejos.",
+   "tts": "Pásaselo al que guarda los calendarios viejos.",
+   "key": "calendarios viejos",
+   "escena": {
+    "tipo": "pared",
+    "surface": "pared",
+    "modo": "cierre",
+    "anio": 2026,
+    "cuelga_word": "viejos",
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Así que, si alguien te pregunta",
+   "tts": "Así que, si alguien te pregunta,",
+   "key": "te pregunta"
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "2026 es un año común que empieza en jueves; los años comunes que empiezan en jueves se repiten en ciclo 6-11-11 (… 2015, 2026, 2037, 2043 …)",
+   "url": "https://simple.wikipedia.org/wiki/Common_year_starting_on_Thursday"
+  },
+  {
+   "dato": "Años con el mismo calendario (repeticiones a 6, 11 u 28 años; 2021 = 2027)",
+   "url": "https://www.timeanddate.com/calendar/repeating.html?year=2021"
+  },
+  {
+   "dato": "365 días = 52 semanas + 1 día; cada año el 1 de enero avanza un día de la semana (dos tras un bisiesto)",
+   "url": "https://www.timeanddate.com/calendar/repeating.html"
+  },
+  {
+   "dato": "Domingo de Pascua: 5 de abril de 2026 y 5 de abril de 2037 (algoritmo de Gauss/Meeus para la Pascua gregoriana, comprobado en Python)",
+   "url": "https://www.timeanddate.com/holidays/spain/easter-sunday"
+  },
+  {
+   "dato": "Días de la semana de 1-ene de 2021, 2026, 2027, 2037 comprobados con el calendario gregoriano de Python (datetime)",
+   "url": "https://docs.python.org/3/library/calendar.html"
+  }
+ ],
+ "qa_aceptadas": {
+  "literal_final": "medido en voz.wav (19,20–19,70 s, energía >4 kHz cada 20 ms): E-s-o-s-o-n con UNA sola /s/ de 80 ms entre «eso» y «son» → se dice «Eso son» (Whisper oye «Esos son» por el enlace de las dos s). «días.» 0,47 s de voz al final de frase sin vocal estirada; «un» con prob. 0,45 sí aparece en la transcripción literal en todas sus posiciones."
+ }
+}
