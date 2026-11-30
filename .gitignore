@@ -8,3 +8,4 @@ documentales/*/final/*.mp4
 anuncios/*/final/*.mp4
 anuncios/*/clips/
 anuncios/*/revision/
+anuncios/*/.render/
