@@ -1,6 +1,0 @@
-# Configuración de Netlify para la web de Spyrex (carpeta base: web/spyrex).
-# Sin «publish»: Netlify publica la carpeta base tal cual (con publish la ruta se duplicaba: web/spyrex/web/spyrex).
-[build]
-  command = ""
-  # Solo se republica si cambia algo de la web: los pushes diarios de la automatización a main no gastan despliegues.
-  ignore = "[ -n \"$CACHED_COMMIT_REF\" ] && [ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."

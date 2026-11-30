@@ -1,0 +1,6 @@
+# Netlify: publica la web de Spyrex (carpeta web/spyrex). En Netlify, Base / Package / Publish directory van VACÍOS: manda este archivo.
+[build]
+  publish = "web/spyrex"
+  command = ""
+  # Solo se republica si cambia la web: los pushes diarios de la automatización a main no gastan despliegues.
+  ignore = "[ -n \"$CACHED_COMMIT_REF\" ] && [ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- web/spyrex netlify.toml"
