@@ -4,6 +4,7 @@ del usuario cuando éste quiere votar unas cuantas ideas (opcional, nunca bloque
 
   python3 tools/votos.py proponer [N]        elige N ideas (por defecto 5) de la reserva y de la última ronda, mezcladas (una «de contraste»
                                              de nota baja para comprobar si la rúbrica acierta), las numera y guarda qué se propuso.
+  python3 tools/votos.py cargar ideas.json   carga una lista de ideas ELEGIDAS A MANO (JSON: titulo, categoria, formula, fuente, puntos?, gancho, gancho_pantalla, escena, giro, pasalo) como votación pendiente.
   python3 tools/votos.py votar 1=si 2=no:«motivo» 3=meh …
                                              registra los votos de las ideas propuestas (si / meh / no; el motivo es opcional pero vale mucho).
   python3 tools/votos.py regla "texto"       guarda una REGLA de gusto escrita (la deduce Claude de los motivos tras cada votación; máx. 3 por votación). Lo lee /ideas.
@@ -90,6 +91,15 @@ def votar(tokens):
         print(f"  {num}. {titulo} → {v}{' · ' + motivo if motivo else ''}")
     escribir(VOTOS, d); print(f"{hechos} voto(s) guardado(s). Total: {len(d['votos'])}."); resumen(silencio=True)
 
+def cargar(archivo):
+    d = leer(VOTOS, estado_inicial()); L = json.loads(Path(archivo).read_text(encoding="utf-8"))
+    d["pendientes"] = {}; d.setdefault("propuestas", {})
+    for i, x in enumerate(L, 1):
+        d["pendientes"][str(i)] = x["titulo"]
+        d["propuestas"][x["titulo"]] = {k: x.get(k) for k in ("categoria", "formula", "fuente", "puntos", "gancho", "gancho_pantalla", "escena", "giro", "pasalo")}
+        d["propuestas"][x["titulo"]]["categoria"] = x.get("categoria", "?"); d["propuestas"][x["titulo"]]["fuente"] = x.get("fuente", "propia")
+    escribir(VOTOS, d); print(f"{len(L)} ideas cargadas para votar")
+
 def regla(texto):
     d = leer(VOTOS, estado_inicial()); R = d.setdefault("reglas", [])
     if any(r["texto"].strip().lower() == texto.strip().lower() for r in R): print("esa regla ya existe"); return
@@ -122,6 +132,7 @@ if __name__ == "__main__":
     if not a or a[0] in ("-h", "--help"): print(__doc__)
     elif a[0] == "proponer": proponer(int(a[1]) if len(a) > 1 else 5)
     elif a[0] == "votar": votar(a[1:])
+    elif a[0] == "cargar": cargar(a[1])
     elif a[0] == "regla": regla(" ".join(a[1:]))
     elif a[0] == "resumen": resumen()
     else: sys.exit(__doc__)
