@@ -54,7 +54,8 @@ def banco():
     b = leer(p); msg = []
     r = b.get("reserva", [])
     if len(r) > TOPE_RESERVA:
-        r.sort(key=lambda x: float(x.get("puntos") or x.get("nota") or 0), reverse=True)
+        # Las votadas «sí» por el usuario (voto_usuario) van primero: no se archivan por no tener nota (30-nov).
+        r.sort(key=lambda x: (": si" in str(x.get("voto_usuario", "")), float(x.get("puntos") or x.get("nota") or 0)), reverse=True)
         archivar("reserva", r[TOPE_RESERVA:]); b["reserva"] = r[:TOPE_RESERVA]; msg.append(f"reserva {len(r)}→{TOPE_RESERVA}")
     d = b.get("descartadas", [])
     if isinstance(d, list) and len(d) > TOPE_DESCARTADAS:
