@@ -1,0 +1,242 @@
+[
+ {
+  "titulo": "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
+  "categoria": "cerebro",
+  "formula": null,
+  "fuente": "competidor",
+  "puntos": 88,
+  "gancho_pantalla": "¿A QUÉ HAS ENTRADO?",
+  "giro": "Cruzar una puerta hace que el cerebro «cierre un capítulo» y archive lo que ibas a hacer (un estudio lo midió; otro no lo repitió).",
+  "pilar": "cuerpo",
+  "ganchos": [
+   {
+    "tipo": "situación",
+    "texto": "Entras en la cocina… y no tienes ni idea de a qué venías."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Por qué olvidas a qué entraste en una habitación?"
+   },
+   {
+    "tipo": "afirmación",
+    "texto": "No es mala memoria: la culpa es de la puerta."
+   }
+  ]
+ },
+ {
+  "titulo": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
+  "categoria": "cerebro",
+  "formula": "por qué",
+  "fuente": "web",
+  "puntos": 72,
+  "gancho_pantalla": "HAZTE COSQUILLAS. NO PUEDES.",
+  "giro": "El cerebro predice tu propio movimiento y apaga la sorpresa: sin sorpresa no hay cosquillas.",
+  "pilar": "pruebalo",
+  "ganchos": [
+   {
+    "tipo": "reto",
+    "texto": "Intenta hacerte cosquillas ahora mismo. Venga, prueba."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Por qué no puedes hacerte cosquillas a ti mismo?"
+   },
+   {
+    "tipo": "afirmación",
+    "texto": "Tu cerebro te espía para que no te rías."
+   }
+  ]
+ },
+ {
+  "titulo": "Sudokus / baraja de 52 cartas: combinaciones imposibles",
+  "categoria": "?",
+  "formula": null,
+  "fuente": "propia",
+  "puntos": 79,
+  "gancho_pantalla": "ESE ORDEN NUNCA HA EXISTIDO",
+  "giro": "Hay unos 8×10⁶⁷ órdenes posibles de una baraja: más que átomos tiene la Tierra. Cada vez que barajas bien, creas uno que nadie ha visto nunca.",
+  "pilar": "escala",
+  "ganchos": [
+   {
+    "tipo": "reto",
+    "texto": "Baraja unas cartas: acabas de hacer algo que nadie ha hecho jamás."
+   },
+   {
+    "tipo": "cifra",
+    "texto": "52 cartas tienen más combinaciones que átomos hay en la Tierra."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Alguien ha barajado alguna vez igual que tú?"
+   }
+  ]
+ },
+ {
+  "titulo": "¿Cuántas veces más vas a ver a tus padres?",
+  "categoria": "tiempo/emocional",
+  "formula": "cuenta con tu tiempo",
+  "fuente": "competidor",
+  "puntos": 82,
+  "gancho_pantalla": "¿CUÁNTAS VECES MÁS LOS VERÁS?",
+  "giro": "Si ya no vives con ellos y los ves unas pocas veces al año, el número que queda cabe en una pantalla. Pásaselo a tu madre.",
+  "pilar": "escala",
+  "ganchos": [
+   {
+    "tipo": "pregunta",
+    "texto": "¿Cuántas veces más vas a ver a tus padres?"
+   },
+   {
+    "tipo": "cifra",
+    "texto": "Si los ves 5 veces al año, te quedan menos de 200."
+   },
+   {
+    "tipo": "situación",
+    "texto": "Cuando te fuiste de casa, gastaste la mayor parte del tiempo con ellos sin saberlo."
+   }
+  ]
+ },
+ {
+  "titulo": "¿Por qué das un respingo justo al quedarte dormido?",
+  "categoria": "sueño/cuerpo",
+  "formula": "por qué",
+  "fuente": "web",
+  "puntos": 75,
+  "gancho_pantalla": "¿POR QUÉ TE CAES AL DORMIRTE?",
+  "giro": "Es la sacudida hípnica: al relajarse los músculos de golpe, el cerebro lo interpreta como una caída y te «agarra».",
+  "pilar": "cuerpo",
+  "ganchos": [
+   {
+    "tipo": "situación",
+    "texto": "Te estás quedando dormido… y de repente, ¡zas!, te caes."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Por qué das un respingo justo al quedarte dormido?"
+   },
+   {
+    "tipo": "afirmación",
+    "texto": "Tu cerebro cree que te estás cayendo de un árbol."
+   }
+  ]
+ },
+ {
+  "titulo": "¿Por qué se pegan los bostezos?",
+  "categoria": "cuerpo/psicología",
+  "formula": "por qué",
+  "fuente": "web",
+  "puntos": 77,
+  "gancho_pantalla": "NO BOSTECES. A VER.",
+  "giro": "Ver o incluso leer sobre un bostezo dispara el tuyo; se pega más con la gente cercana (dato por verificar).",
+  "pilar": "pruebalo",
+  "ganchos": [
+   {
+    "tipo": "reto",
+    "texto": "Aguanta el vídeo entero sin bostezar. A ver."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Por qué se pegan los bostezos?"
+   },
+   {
+    "tipo": "afirmación",
+    "texto": "Ahora mismo vas a bostezar, y lo sabes."
+   }
+  ]
+ },
+ {
+  "titulo": "Ves el pasado: la luz del Sol tarda 8 minutos",
+  "categoria": "espacio",
+  "formula": "afirmación sorprendente",
+  "fuente": "web",
+  "puntos": 69,
+  "gancho_pantalla": "EL SOL QUE VES YA NO ESTÁ",
+  "giro": "La luz tarda unos 8 minutos y 20 segundos en llegar: si el Sol se apagara, seguirías viéndolo 8 minutos.",
+  "pilar": "escala",
+  "ganchos": [
+   {
+    "tipo": "afirmación",
+    "texto": "El Sol que ves ahora mismo ya no existe así."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Y si el Sol se apagara ahora mismo?"
+   },
+   {
+    "tipo": "cifra",
+    "texto": "Lo que ves en el cielo pasó hace 8 minutos."
+   }
+  ]
+ },
+ {
+  "titulo": "Así funciona un vinilo",
+  "categoria": "tecnología cotidiana",
+  "formula": null,
+  "fuente": "competidor",
+  "puntos": 93,
+  "gancho_pantalla": "UN SURCO. UNA ORQUESTA.",
+  "giro": "Toda la canción es un único surco ondulado: la aguja vibra, un imán lo convierte en electricidad y suena la orquesta entera.",
+  "pilar": "cotidiano",
+  "ganchos": [
+   {
+    "tipo": "afirmación",
+    "texto": "Una orquesta entera cabe en una sola raya."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Cómo sale música de un trozo de plástico?"
+   },
+   {
+    "tipo": "reto",
+    "texto": "Mira de cerca este surco: ahí dentro hay una canción."
+   }
+  ]
+ },
+ {
+  "titulo": "La cremallera fracasó y su nombre vino de unas botas",
+  "categoria": "historia de objetos",
+  "formula": null,
+  "fuente": "competidor",
+  "puntos": 90,
+  "gancho_pantalla": "LA CREMALLERA FRACASÓ",
+  "giro": "Su inventor murió sin oír la palabra «zipper», que salió de unas botas de goma de 1923.",
+  "pilar": "cotidiano",
+  "ganchos": [
+   {
+    "tipo": "afirmación",
+    "texto": "La cremallera fue un fracaso durante 20 años."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Por qué en inglés se llama «zipper»?"
+   },
+   {
+    "tipo": "situación",
+    "texto": "Te subes la cremallera unas mil veces al año, y su inventor murió sin saber cómo se llamaría."
+   }
+  ]
+ },
+ {
+  "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
+  "categoria": "coches/hogar",
+  "formula": null,
+  "fuente": "competidor",
+  "puntos": 93,
+  "gancho_pantalla": "¿APARCAS EN CUESTA?",
+  "giro": "Si solo pones la P, un pestillo pequeño sujeta todo el coche. Orden: pedal, freno de mano y luego P.",
+  "pilar": "explorar",
+  "ganchos": [
+   {
+    "tipo": "situación",
+    "texto": "Aparcas en cuesta, pones la P… y todo el coche cuelga de una pieza del tamaño de un dedo."
+   },
+   {
+    "tipo": "pregunta",
+    "texto": "¿Pones primero la P o el freno de mano?"
+   },
+   {
+    "tipo": "afirmación",
+    "texto": "Lo estás haciendo al revés."
+   }
+  ]
+ }
+]
