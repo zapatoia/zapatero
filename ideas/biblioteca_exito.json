@@ -349,6 +349,30 @@
    "motivo": "utilidad que puede salvarte + sorpresa + compartible con destinatario claro",
    "patron": "emergencia de tu cuerpo en 2.ª persona con un objeto cotidiano inesperado como solución",
    "aplicable": "(1) gancho visual: protagonista enorme en el fotograma 0 y zoom out que revela el objeto clave (confirma la regla 5b del kit, 1-dic); (2) el objeto clave se ilumina JUSTO al nombrarlo; (3) UN solo protagonista y un solo decorado todo el vídeo, con un corte a un diagrama «por dentro» para el porqué; (4) metáfora visual final (tapón de champán). No copiamos: subtítulos arriba sin franja (nuestra franja la fijó el usuario), personaje ni textos. Ojo: el usuario votó «no» a «qué hacer si» de plagas (cucarachas, chinches), pero esto es una emergencia del CUERPO (pilar cuerpo): candidato a probar en una votación."
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-30",
+   "aportado_por": "usuario",
+   "cuenta": "dateunshortxtra («Date un Short», TikTok)",
+   "interacciones": null,
+   "tema": "por qué envejecemos y morimos si el cuerpo sabe repararse (teoría evolutiva del envejecimiento)",
+   "gancho": "¿Por qué envejeces y mueres si tu cuerpo sabe repararse solo?",
+   "gancho_visual": "personaje GRANDE y centrado en el fotograma 0; en 1,5 s ENVEJECE ante tus ojos (joven → canoso → anciano) mientras un anillo de reloj se llena, y en «mueres» (~2 s) se DESINTEGRA en partículas: la acción va sincronizada palabra a palabra con la pregunta",
+   "gancho_texto_pantalla": "subtítulo palabra a palabra arriba en MAYÚSCULAS grandes, la palabra clave en rojo («MUERES»)",
+   "gancho_voz": "¿Por qué envejeces y mueres si tu cuerpo sabe repararse solo?",
+   "palabras_3s": 10,
+   "t_primer_corte": 6.57,
+   "cortes_por_min": 6.1,
+   "palabras_por_s": 2.9,
+   "duracion_s": 89.2,
+   "estructura": "pregunta con CONTRADICCIÓN (si se repara, ¿por qué muere?) → 2 ejemplos que te pasan a ti (herida, hueso) → mito desmentido («morimos para dejar sitio») → la razón real en pasos → 2 ANALOGÍAS cotidianas («como comprar a crédito», «nadie le pone motor nuevo a un coche que va a chocar») → PRUEBA con comparación (ratón 3 años vs murciélago 41 vs tiburón de Groenlandia 270) → conclusión → gancho al presente (laboratorios que ya alargan la vida) → frase final que enlaza con la pregunta del principio",
+   "cierre": "«Y todos empezaron con la misma pregunta» → enlaza con «¿Por qué envejeces…?»: BUCLE por la voz (fotograma final parecido, diferencia 31)",
+   "sonido": "voz desde 0,0 s; efectos suaves",
+   "por_que_engancha": "pregunta universal que te toca (vas a morir) con una contradicción que no sabes resolver; la imagen hace la pregunta sola (te ves envejecer y desaparecer en 2 s)",
+   "motivo": "universal + contradicción + analogías que lo hacen fácil + prueba sorprendente (murciélago, tiburón 270 años)",
+   "patron": "pregunta grande sobre tu cuerpo con una contradicción, resuelta con analogías cotidianas y una prueba sorprendente con animales",
+   "aplicable": "(1) gancho visual de TRANSFORMACIÓN sincronizada con las palabras (envejece → se desintegra) — encaja con la regla 5b del kit; (2) palabra clave del subtítulo en otro color (nosotros ya resaltamos la clave en la franja); (3) 2 analogías cotidianas por vídeo para explicar lo difícil; (4) «¿La prueba?» + comparación de 3 casos que escalan (3 → 41 → 270 años); (5) cierre que enlaza con la pregunta (ya lo hacemos: bucle). No copiamos: personaje, trama de semitono, subtítulos arriba."
   }
  ],
  "patrones": [
@@ -414,6 +438,12 @@
   },
   {
    "patron": "emergencia de tu cuerpo en 2.ª persona con un objeto cotidiano inesperado como solución",
+   "fichas": 1,
+   "veces_media": null,
+   "fuente": "reel analizado (usuario)"
+  },
+  {
+   "patron": "pregunta grande sobre tu cuerpo con una contradicción, resuelta con analogías cotidianas y una prueba sorprendente con animales",
    "fichas": 1,
    "veces_media": null,
    "fuente": "reel analizado (usuario)"

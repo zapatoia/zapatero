@@ -1,5 +1,5 @@
 {
- "_doc": "Pilares (línea editorial) del canal, sacados de los votos del usuario (30-nov: 25 votos). /ideas genera y elige SOLO dentro de ellos (Fase 2 y 6); cada idea lleva el campo \"pilar\". Lo lee también tools/aprendizaje.py (por_pilar) para medir qué pilar rinde. Revisar con datos reales en ~4 semanas (28-dic).",
+ "_doc": "Pilares (línea editorial) del canal, sacados de los votos del usuario (30-nov/1-dic) y de los reels que manda. /ideas genera y elige SOLO dentro de ellos (Fase 2 y 6); cada idea lleva el campo \"pilar\". Lo lee también tools/aprendizaje.py (por_pilar) para medir qué pilar rinde. Revisar con datos reales en ~4 semanas (28-dic).",
  "actualizado": "2026-12-01",
  "pilares": [
   {
@@ -61,9 +61,23 @@
     "tono triste sin giro final: siempre acabar con algo que puedas hacer hoy"
    ],
    "nota": "Nuevo el 1-dic (sustituye a «Lo cotidiano esconde algo», que tuvo 0 «sí» en 5 votos). Elegido por: el voto más entusiasta del usuario (padres), el criterio Cena y el de Compartible a la vez; vigilar en el informe."
+  },
+  {
+   "id": "quehacer",
+   "nombre": "¿Qué hacer si…? (bien ejecutado)",
+   "que_es": "Una emergencia o situación de riesgo que te puede pasar A TI (atragantarte solo, quedarte encerrado, un golpe de calor…) con una solución útil e INESPERADA (una silla) y el porqué explicado por dentro. Gancho de situación en 2.ª persona con imagen enorme del momento crítico; acaba con «pásaselo a…» con destinatario claro.",
+   "si": [
+    "atragantarte estando solo: busca una silla (reel analizado de chococlis, 30-nov: «bien ejecutado»)"
+   ],
+   "no": [
+    "plagas o tareas de casa sin giro (cucarachas, chinches)",
+    "consejos que ya sabe todo el mundo o sin solución sorprendente",
+    "temas médicos que necesiten diagnóstico: solo primeros auxilios básicos y con fuente oficial"
+   ],
+   "nota": "Añadido por el usuario el 1-dic tras analizar el reel de la silla: «me gusta, pero bien ejecutado». Datos de salud: verificar SIEMPRE en fuente oficial (OMS, Cruz Roja, PubMed)."
   }
  ],
- "fuera_de_pilar": "Mitos de verdad/mentira (votos «meh») y «qué hacer si…» (voto «no»): no se eligen. Como mucho 1 idea por votación fuera de pilar, para explorar.",
+ "fuera_de_pilar": "Mitos de verdad/mentira (votos «meh»). «Qué hacer si…» de plagas o de casa sin giro (votos «no»). Como mucho 1 idea por votación fuera de pilar, para explorar.",
  "retirados": [
   {
    "id": "cotidiano",

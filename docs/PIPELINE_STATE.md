@@ -40,8 +40,8 @@
 | Clientes | `clientes/aura-espai/` | vídeo de muestra; no entra en el kit |
 
 ## 5. Generador de ideas (estado 1-dic)
-- **4 pilares** (`ideas/pilares.json`): **Pruébalo tú ahora** (sin materiales; gusto 38 %, vigilar), **Escala imposible**, **Tu cuerpo y tu cerebro
-  (lo que te pasa a ti)** (el favorito) y **Tu vida en números** (nuevo, sustituye a «Lo cotidiano», retirado por 0 «sí»). Fuera: mitos, «qué hacer si».
+- **5 pilares** (`ideas/pilares.json`; el 5.º, **«¿Qué hacer si…?» bien ejecutado** —emergencias tuyas con solución inesperada, no plagas—, lo añadió el usuario el 1-dic tras el reel de la silla): **Pruébalo tú ahora** (sin materiales; gusto 38 %, vigilar), **Escala imposible**, **Tu cuerpo y tu cerebro
+  (lo que te pasa a ti)** (el favorito) y **Tu vida en números** (nuevo, sustituye a «Lo cotidiano», retirado por 0 «sí»). Fuera: mitos y «qué hacer si» de plagas o de casa sin giro.
 - **Rúbrica /140:** «Cena» ×3 y **«Tu gusto» ×3** (estricto: 5 solo para «sí» votados de pilares con gusto ≥ 0,7); competidores, patrón y arbitraje ×1.
   Regla de chispa: `cena` ≤ 2 no pasa. La rúbrica aún no acierta con el gusto del usuario (media «sí» < «no»): por eso pesan votos y reglas.
 - **Ronda:** ~45 ideas dentro de pilares (los «sí» de la reserva entran siempre), filtro, top 10 verificado (**abriendo la fuente** en las webs
@@ -97,3 +97,4 @@
 - [2026-11-30-02](sessions/2026-11-30-02.md) — **rebranding a Por Eso.TV** (Instagram perdido): portada morada, @poreso.tv en web/kit/anuncios, anuncios re-renderizados y reprogramados en las cuentas nuevas, dominio spyrex.bio, imagen al compartir, cola a 0; restricción de enlaces en Instagram.
 - [2026-11-30-02](sessions/2026-11-30-02.md) (2.ª parte) — garantía 7 días, Search Console, enlace en YouTube, análisis del estilo 3.0 (en espera), skill de Instagram revisada y catálogo de ganchos aplicado (`gancho_formula`).
 - [2026-11-30-03](sessions/2026-11-30-03.md) — **votaciones (45 votos, 12 reglas, ganchos), generador con 4 pilares** («Tu vida en números» sustituye a «Lo cotidiano»), «Tu gusto» ×3, abogado del diablo, cola del usuario (padres → 1-dic 07:47); **análisis del sistema**: arreglo de métricas (anuncios/cancelados), fuentes de datos en la red, gancho visual obligatorio, PIPELINE_STATE aligerado.
+- 2026-11-30 noche (misma sesión, tras guardar): `/analizar-reel` × 2 (silla para atragantarte — chococlis; por qué envejecemos — dateunshortxtra) → 2 fichas y 2 patrones en `ideas/biblioteca_exito.json`; **5.º pilar «¿Qué hacer si…?» (bien ejecutado)**.
