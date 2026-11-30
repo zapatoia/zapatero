@@ -1,13 +1,15 @@
 {
  "ok": false,
- "sha1": "bf9beb12b4ed9dc29761aadf17114416ce337f55",
+ "sha1": "5567e181e7126d533d00b6ff4f315d1ab132fca7",
  "modelo": "eleven_v4",
- "literal": "Este vídeo no lo ha editado nadie. Lo ha hecho una sola frase. Escribe es... hazme un vídeo sobre lo que quieras. Y Claude investiga los datos, escribe el guión, le pone voz, anima cada escena y lo sincroniza palabra por palabra. Mira lo que sale. Un párpado que tiembla. Un viaje al centro de la Tierra. Un cubo de Rubik imposible. Sin cámara, sin programas y sin saber editar. ¿Y por qué enganchan? Porque las redes enseñan más los vídeos que se ven hasta el final. Y estos enganchan en el primer segundo y acaban justo donde empiezan. Se llama Spyrex. Un solo pago, sin suscripciones. Si sabes escribir un mensaje, sabes hacer esto. Lo tienes en el enlace de mi perfil. Pásaselo a ese amigo que siempre dice que no sabe editar. Y recuerda...",
+ "literal": "Este vídeo no lo ha editado nadie. Lo ha hecho una sola frase. Escribes, hazme un vídeo sobre lo que quieras. Y Claude investiga los datos, escribe el guión, le pone voz, anima cada escena y lo sincroniza palabra por palabra. Mira lo que sale. Un párpado que tiembla. Un viaje al centro de la Tierra. Un cubo de Rubik imposible. Sin cámara, sin programas y sin saber editar. ¿Y por qué enganchan? Porque las redes enseñan más los vídeos que se ven hasta el final. Y estos se enganchan en el primer segundo y acaban justo donde empiezan. Se llama Spyrex. Es un kit que se instala en tu ordenador. Si sabes escribir un mensaje, sabes hacer esto. Lo tienes en el enlace de mi perfil. Pásaselo a ese amigo que siempre dice que no sabe editar. Y recuerda...",
  "fallas": [
-  "distinta «escribe es» por «escribes»",
+  "sobra «se»",
   "distinta «spyrex» por «spairex»"
  ],
- "motivos": [],
+ "motivos": [
+  "«se» prob 0.49"
+ ],
  "aceptadas": [
   {
    "oido": [
@@ -16,34 +18,34 @@
    "guion": [
     "Este"
    ],
-   "razon": "marca de 0.90 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.90 s pero 0.13 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "es..."
+    "y"
    ],
    "guion": [
-    "es..."
+    "y"
    ],
-   "razon": "marca de 0.52 s pero 0.39 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.50 s pero 0.04 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "Mira"
+    "Y"
    ],
    "guion": [
-    "Mira"
+    "Y"
    ],
-   "razon": "marca de 0.48 s pero 0.20 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.50 s pero 0.10 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "¿Y"
+    "y"
    ],
    "guion": [
-    "¿Y"
+    "y"
    ],
-   "razon": "marca de 0.54 s pero 0.06 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.54 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -52,7 +54,7 @@
    "guion": [
     "Este"
    ],
-   "razon": "marca de 0.90 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.90 s pero 0.13 s de voz continua: es la pausa, no una vocal alargada"
   }
  ],
  "palabras": [
@@ -60,817 +62,841 @@
    "Este",
    0.0,
    0.9,
-   0.96
+   0.99
   ],
   [
    "vídeo",
    0.9,
-   0.3,
-   0.97
+   0.28,
+   0.99
   ],
   [
    "no",
-   1.2,
-   0.36,
+   1.18,
+   0.3,
    1.0
   ],
   [
    "lo",
-   1.56,
+   1.48,
    0.12,
    1.0
   ],
   [
    "ha",
-   1.68,
-   0.12,
+   1.6,
+   0.08,
    1.0
   ],
   [
    "editado",
-   1.8,
-   0.4,
+   1.68,
+   0.36,
    1.0
   ],
   [
    "nadie.",
-   2.2,
+   2.04,
    0.32,
-   1.0
+   0.99
   ],
   [
    "Lo",
-   2.98,
-   0.14,
+   2.78,
+   0.12,
    1.0
   ],
   [
    "ha",
-   3.12,
+   2.9,
    0.08,
    1.0
   ],
   [
    "hecho",
-   3.2,
-   0.24,
+   2.98,
+   0.22,
    1.0
   ],
   [
    "una",
-   3.44,
+   3.2,
    0.4,
    1.0
   ],
   [
    "sola",
-   3.84,
-   0.3,
+   3.6,
+   0.28,
    1.0
   ],
   [
    "frase.",
-   4.14,
-   0.38,
+   3.88,
+   0.36,
    1.0
   ],
   [
-   "Escribe",
-   4.84,
-   0.54,
-   0.9
-  ],
-  [
-   "es...",
-   5.38,
-   0.52,
-   0.53
+   "Escribes,",
+   4.8,
+   0.56,
+   0.76
   ],
   [
    "hazme",
-   5.9,
-   0.38,
-   0.79
+   5.5,
+   0.56,
+   0.99
   ],
   [
    "un",
-   6.28,
+   6.06,
    0.1,
    1.0
   ],
   [
    "vídeo",
-   6.38,
-   0.22,
+   6.16,
+   0.24,
    1.0
   ],
   [
    "sobre",
-   6.6,
-   0.26,
+   6.4,
+   0.32,
    1.0
   ],
   [
    "lo",
-   6.86,
+   6.72,
    0.16,
    1.0
   ],
   [
    "que",
-   7.02,
+   6.88,
    0.12,
    1.0
   ],
   [
    "quieras.",
-   7.14,
-   0.42,
+   7.0,
+   0.46,
    1.0
   ],
   [
    "Y",
-   7.82,
-   0.26,
+   7.72,
+   0.22,
    1.0
   ],
   [
    "Claude",
-   8.08,
-   0.3,
-   0.87
+   7.94,
+   0.32,
+   0.82
   ],
   [
    "investiga",
-   8.38,
-   0.6,
+   8.26,
+   0.54,
    1.0
   ],
   [
    "los",
-   8.98,
-   0.16,
+   8.8,
+   0.14,
    1.0
   ],
   [
    "datos,",
-   9.14,
-   0.32,
+   8.94,
+   0.3,
    1.0
   ],
   [
    "escribe",
-   9.82,
-   0.34,
+   9.66,
+   0.24,
    1.0
   ],
   [
    "el",
-   10.16,
+   9.9,
    0.14,
    1.0
   ],
   [
    "guión,",
-   10.3,
-   0.34,
+   10.04,
+   0.32,
    0.99
   ],
   [
    "le",
-   10.92,
-   0.14,
+   10.66,
+   0.12,
    1.0
   ],
   [
    "pone",
-   11.06,
+   10.78,
    0.22,
    1.0
   ],
   [
    "voz,",
-   11.28,
+   11.0,
    0.36,
    1.0
   ],
   [
    "anima",
-   11.94,
-   0.3,
-   1.0
-  ],
-  [
-   "cada",
-   12.24,
+   11.68,
    0.28,
    1.0
   ],
   [
+   "cada",
+   11.96,
+   0.3,
+   1.0
+  ],
+  [
    "escena",
-   12.52,
+   12.26,
    0.42,
    1.0
   ],
   [
    "y",
-   12.94,
-   0.22,
+   12.68,
+   0.38,
    1.0
   ],
   [
    "lo",
-   13.16,
+   13.06,
    0.12,
    1.0
   ],
   [
    "sincroniza",
-   13.28,
-   0.56,
+   13.18,
+   0.52,
    1.0
   ],
   [
    "palabra",
-   13.84,
-   0.5,
+   13.7,
+   0.52,
    1.0
   ],
   [
    "por",
-   14.34,
+   14.22,
    0.32,
    1.0
   ],
   [
    "palabra.",
-   14.66,
+   14.54,
    0.42,
    1.0
   ],
   [
    "Mira",
-   15.3,
-   0.48,
-   0.97
+   15.22,
+   0.34,
+   1.0
   ],
   [
    "lo",
-   15.78,
+   15.56,
    0.12,
    1.0
   ],
   [
    "que",
-   15.9,
+   15.68,
    0.1,
    1.0
   ],
   [
    "sale.",
-   16.0,
-   0.26,
+   15.78,
+   0.24,
    1.0
   ],
   [
    "Un",
-   16.46,
-   0.42,
+   16.24,
+   0.36,
    1.0
   ],
   [
    "párpado",
-   16.88,
-   0.46,
+   16.6,
+   0.48,
    1.0
   ],
   [
    "que",
-   17.34,
-   0.2,
+   17.08,
+   0.22,
    1.0
   ],
   [
    "tiembla.",
-   17.54,
+   17.3,
    0.4,
    1.0
   ],
   [
    "Un",
-   18.22,
-   0.26,
+   17.84,
+   0.42,
    1.0
   ],
   [
    "viaje",
-   18.48,
-   0.34,
+   18.26,
+   0.36,
    1.0
   ],
   [
    "al",
-   18.82,
+   18.62,
    0.22,
    1.0
   ],
   [
    "centro",
-   19.04,
+   18.84,
    0.4,
    1.0
   ],
   [
    "de",
-   19.44,
+   19.24,
    0.14,
    1.0
   ],
   [
    "la",
-   19.58,
+   19.38,
    0.1,
    1.0
   ],
   [
    "Tierra.",
-   19.68,
-   0.32,
-   0.85
+   19.48,
+   0.3,
+   0.79
   ],
   [
    "Un",
-   20.32,
-   0.32,
-   1.0
-  ],
-  [
-   "cubo",
-   20.64,
-   0.32,
-   1.0
-  ],
-  [
-   "de",
-   20.96,
-   0.1,
-   1.0
-  ],
-  [
-   "Rubik",
-   21.06,
-   0.32,
-   0.99
-  ],
-  [
-   "imposible.",
-   21.38,
-   0.68,
-   1.0
-  ],
-  [
-   "Sin",
-   22.32,
+   20.06,
    0.34,
    1.0
   ],
   [
+   "cubo",
+   20.4,
+   0.28,
+   1.0
+  ],
+  [
+   "de",
+   20.68,
+   0.12,
+   1.0
+  ],
+  [
+   "Rubik",
+   20.8,
+   0.32,
+   1.0
+  ],
+  [
+   "imposible.",
+   21.12,
+   0.7,
+   1.0
+  ],
+  [
+   "Sin",
+   22.1,
+   0.32,
+   1.0
+  ],
+  [
    "cámara,",
-   22.66,
+   22.42,
    0.38,
    1.0
   ],
   [
    "sin",
-   23.32,
-   0.18,
+   23.1,
+   0.14,
    1.0
   ],
   [
    "programas",
-   23.5,
-   0.68,
+   23.24,
+   0.62,
    1.0
   ],
   [
    "y",
-   24.18,
-   0.32,
+   23.86,
+   0.5,
    0.99
   ],
   [
    "sin",
-   24.5,
-   0.18,
+   24.36,
+   0.16,
    1.0
   ],
   [
    "saber",
-   24.68,
-   0.24,
+   24.52,
+   0.3,
    1.0
   ],
   [
    "editar.",
-   24.92,
+   24.82,
    0.38,
    1.0
   ],
   [
    "¿Y",
-   25.3,
-   0.54,
-   0.96
+   25.44,
+   0.28,
+   1.0
   ],
   [
    "por",
-   25.84,
+   25.72,
    0.18,
    1.0
   ],
   [
    "qué",
-   26.02,
-   0.1,
+   25.9,
+   0.08,
    1.0
   ],
   [
    "enganchan?",
-   26.12,
+   25.98,
    0.46,
    1.0
   ],
   [
    "Porque",
-   26.84,
-   0.42,
+   26.74,
+   0.36,
    1.0
   ],
   [
    "las",
-   27.26,
+   27.1,
    0.18,
    1.0
   ],
   [
    "redes",
-   27.44,
-   0.28,
+   27.28,
+   0.26,
    1.0
   ],
   [
    "enseñan",
-   27.72,
-   0.58,
+   27.54,
+   0.56,
    1.0
   ],
   [
    "más",
-   28.3,
-   0.24,
-   1.0
-  ],
-  [
-   "los",
-   28.54,
+   28.1,
    0.22,
    1.0
   ],
   [
+   "los",
+   28.32,
+   0.18,
+   1.0
+  ],
+  [
    "vídeos",
-   28.76,
-   0.28,
-   0.99
+   28.5,
+   0.3,
+   1.0
   ],
   [
    "que",
-   29.04,
+   28.8,
    0.2,
    1.0
   ],
   [
    "se",
-   29.24,
+   29.0,
    0.12,
    1.0
   ],
   [
    "ven",
-   29.36,
-   0.18,
+   29.12,
+   0.16,
    1.0
   ],
   [
    "hasta",
-   29.54,
-   0.18,
+   29.28,
+   0.2,
    1.0
   ],
   [
    "el",
-   29.72,
-   0.12,
+   29.48,
+   0.14,
    1.0
   ],
   [
    "final.",
-   29.84,
-   0.28,
+   29.62,
+   0.26,
    1.0
   ],
   [
    "Y",
-   30.32,
-   0.38,
-   1.0
+   30.0,
+   0.5,
+   0.75
   ],
   [
    "estos",
-   30.7,
-   0.22,
-   0.95
+   30.5,
+   0.24,
+   0.96
+  ],
+  [
+   "se",
+   30.74,
+   0.24,
+   0.49
   ],
   [
    "enganchan",
-   30.92,
-   0.58,
-   0.94
+   30.98,
+   0.36,
+   1.0
   ],
   [
    "en",
-   31.5,
+   31.34,
    0.12,
    1.0
   ],
   [
    "el",
-   31.62,
+   31.46,
    0.12,
    1.0
   ],
   [
    "primer",
-   31.74,
-   0.26,
+   31.58,
+   0.3,
    1.0
   ],
   [
    "segundo",
-   32.0,
-   0.48,
+   31.88,
+   0.5,
    1.0
   ],
   [
    "y",
-   32.48,
-   0.44,
+   32.38,
+   0.54,
    0.99
   ],
   [
    "acaban",
    32.92,
-   0.4,
+   0.34,
    1.0
   ],
   [
    "justo",
-   33.32,
-   0.48,
+   33.26,
+   0.44,
    1.0
   ],
   [
    "donde",
-   33.8,
-   0.3,
+   33.7,
+   0.28,
    1.0
   ],
   [
    "empiezan.",
-   34.1,
+   33.98,
    0.52,
    1.0
   ],
   [
    "Se",
-   34.8,
-   0.4,
-   1.0
-  ],
-  [
-   "llama",
-   35.2,
-   0.28,
-   1.0
-  ],
-  [
-   "Spyrex.",
-   35.48,
-   0.8,
-   0.81
-  ],
-  [
-   "Un",
-   36.46,
-   0.34,
-   1.0
-  ],
-  [
-   "solo",
-   36.8,
-   0.22,
-   0.99
-  ],
-  [
-   "pago,",
-   37.02,
-   0.32,
-   1.0
-  ],
-  [
-   "sin",
-   37.48,
-   0.16,
-   1.0
-  ],
-  [
-   "suscripciones.",
-   37.64,
-   0.64,
-   1.0
-  ],
-  [
-   "Si",
-   38.56,
-   0.32,
-   1.0
-  ],
-  [
-   "sabes",
-   38.88,
-   0.24,
-   1.0
-  ],
-  [
-   "escribir",
-   39.12,
+   34.68,
    0.38,
    1.0
   ],
   [
-   "un",
-   39.5,
-   0.12,
+   "llama",
+   35.06,
+   0.26,
    1.0
   ],
   [
-   "mensaje,",
-   39.62,
-   0.48,
+   "Spyrex.",
+   35.32,
+   0.82,
+   0.83
+  ],
+  [
+   "Es",
+   36.3,
+   0.26,
+   1.0
+  ],
+  [
+   "un",
+   36.56,
+   0.14,
+   1.0
+  ],
+  [
+   "kit",
+   36.7,
+   0.22,
+   1.0
+  ],
+  [
+   "que",
+   36.92,
+   0.14,
+   1.0
+  ],
+  [
+   "se",
+   37.06,
+   0.14,
+   1.0
+  ],
+  [
+   "instala",
+   37.2,
+   0.3,
+   1.0
+  ],
+  [
+   "en",
+   37.5,
+   0.08,
+   1.0
+  ],
+  [
+   "tu",
+   37.58,
+   0.1,
+   1.0
+  ],
+  [
+   "ordenador.",
+   37.68,
+   0.44,
+   1.0
+  ],
+  [
+   "Si",
+   38.32,
+   0.3,
    1.0
   ],
   [
    "sabes",
-   40.32,
+   38.62,
+   0.22,
+   1.0
+  ],
+  [
+   "escribir",
+   38.84,
+   0.4,
+   1.0
+  ],
+  [
+   "un",
+   39.24,
+   0.1,
+   1.0
+  ],
+  [
+   "mensaje,",
+   39.34,
+   0.46,
+   1.0
+  ],
+  [
+   "sabes",
+   39.98,
    0.42,
    1.0
   ],
   [
    "hacer",
-   40.74,
-   0.24,
+   40.4,
+   0.22,
    1.0
   ],
   [
    "esto.",
-   40.98,
-   0.28,
+   40.62,
+   0.24,
    1.0
   ],
   [
    "Lo",
-   41.44,
-   0.38,
+   41.08,
+   0.3,
    1.0
   ],
   [
    "tienes",
-   41.82,
+   41.38,
    0.22,
    1.0
   ],
   [
    "en",
-   42.04,
-   0.18,
+   41.6,
+   0.2,
    1.0
   ],
   [
    "el",
-   42.22,
+   41.8,
    0.1,
    1.0
   ],
   [
    "enlace",
-   42.32,
+   41.9,
    0.3,
    1.0
   ],
   [
    "de",
-   42.62,
+   42.2,
    0.12,
    1.0
   ],
   [
    "mi",
-   42.74,
-   0.12,
-   1.0
+   42.32,
+   0.1,
+   0.99
   ],
   [
    "perfil.",
-   42.86,
+   42.42,
    0.38,
    1.0
   ],
   [
    "Pásaselo",
-   43.6,
-   0.52,
+   43.14,
+   0.48,
    1.0
   ],
   [
    "a",
-   44.12,
-   0.1,
+   43.62,
+   0.08,
    1.0
   ],
   [
    "ese",
-   44.22,
-   0.16,
+   43.7,
+   0.12,
    1.0
   ],
   [
    "amigo",
-   44.38,
-   0.24,
+   43.82,
+   0.26,
    1.0
   ],
   [
    "que",
-   44.62,
+   44.08,
    0.18,
    1.0
   ],
   [
    "siempre",
-   44.8,
-   0.38,
+   44.26,
+   0.4,
    1.0
   ],
   [
    "dice",
-   45.18,
-   0.3,
+   44.66,
+   0.32,
    1.0
   ],
   [
    "que",
-   45.48,
+   44.98,
    0.14,
    1.0
   ],
   [
    "no",
-   45.62,
+   45.12,
    0.12,
    1.0
   ],
   [
    "sabe",
-   45.74,
-   0.24,
+   45.24,
+   0.22,
    1.0
   ],
   [
    "editar.",
-   45.98,
+   45.46,
    0.38,
    1.0
   ],
   [
    "Y",
-   46.52,
-   0.3,
-   0.92
+   46.02,
+   0.28,
+   0.97
   ],
   [
    "recuerda...",
-   46.82,
-   0.72,
-   0.9
+   46.3,
+   0.68,
+   0.88
   ]
  ]
 }

@@ -12,8 +12,8 @@ muro       tres móviles con vídeos reales que entran en su palabra: clips [{sr
 ceros      contadores que caen a 0: items [{word, txt, ico: cam/pc/tijera}].
 viral      móvil con un vídeo y su barra de reproducción: final_word (la barra llega al final y salen personas alrededor),
            gancho_word (marca del primer segundo), bucle_word (flecha circular: vuelve a empezar). clip: "clips/x.mp4".
-producto   logo + nombre (logo_word), tarjeta de precio (precio_word: antes/ahora), sello «SIN SUSCRIPCIÓN» (sin_word),
-           burbuja de mensaje (msg_word). antes_txt, precio_txt.
+producto   logo + nombre (logo_word), portátil (kit_word) donde se instala el logo (instala_word), píldora «KIT PARA CLAUDE»,
+           burbuja de mensaje (msg_word). Sin precio (decisión del usuario).
 perfil     tarjeta de perfil genérica (handle, bio) con el enlace (enlace_word: pulso + toque), avión de papel que vuela a «ese amigo»
            (comparte_word, amigo_word). link_txt.
 """
@@ -399,11 +399,32 @@ def instalar(V, G):
     # ---------------------------------------------------------------- 7 · el producto
     def e_producto(self, c, e, t, S):
         s = e["spec"]; fondo(c, t, "#121A3C", "#060A1A", ORO)
-        tl, tp, tsn, tm = (tw(self, e, s, k) for k in ("logo_word", "precio_word", "sin_word", "msg_word"))
+        tl, tk, ti, tm = (tw(self, e, s, k) for k in ("logo_word", "kit_word", "instala_word", "msg_word"))
         dt0 = t - e["t0"]
+        # portátil (aparece con «kit»); el logo entra en su pantalla con «ordenador»
+        if t > tk:
+            u = aparece(t - tk, .2); k = resorte(t - tk, 8, 11)
+            c.save(); c.translate(CX, 1000); c.scale(.85 + .15 * k, .85 + .15 * k)
+            c.drawRRect(rrc(0, 20, 560, 40, 12), skia.Paint(AntiAlias=True, Color=color("#000000", .5 * u), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 24)))
+            c.drawRRect(rrc(0, -150, 520, 330, 22), relleno("#05070F", u)); c.drawRRect(rrc(0, -150, 520, 330, 22), trazo("#3A4578", 3, u))
+            c.drawRRect(rrc(0, -150, 488, 298, 12), relleno("#121A3C", u))
+            c.drawPath(skia.Path.Polygon([(-300, 22), (300, 22), (270, -12), (-270, -12)], True), relleno("#2A3466", u))
+            c.drawRRect(rrc(0, 28, 620, 16, 8), relleno("#1A2348", u))
+            ui = io((t - ti) / .45) if t > ti else 0
+            if ui > 0:
+                y_ = -150 - 260 * (1 - ui)
+                c.save(); c.clipRRect(rrc(0, -150, 488, 298, 12), True)
+                c.drawRRect(rrc(0, y_ - 20, 130, 130, 30), relleno(ORO, u))
+                c.drawPath(skia.Path.Polygon([(-18, y_ - 54), (-18, y_ + 14), (38, y_ - 20)], True), relleno(ORO_T, u))
+                c.restore()
+                uo = aparece(t - ti - .45, .15)
+                if uo > 0:
+                    c.drawRRect(rrc(0, -40, 260, 48, 24), relleno("#3DDC84", uo)); texto(c, "✓ INSTALADO", 0, -40, F(800, 26), "#062012", alfa=uo)
+            c.restore()
+            self.pildora(c, "KIT PARA CLAUDE", CX, 1100, S, u * ((1 - aparece(t - tm, .2)) if t > tm else 1.0), fnt=F(800, 32), fondo=ORO, col=ORO_T)
         ul = TI.clamp((t - tl + .25) / .2) if t > tl - .25 else 0; kl = resorte(t - tl + .25, 8, 10) if ul else 0
         if ul:
-            c.save(); c.translate(CX, 360); c.scale(.6 + .4 * kl, .6 + .4 * kl); c.rotate(-8 * (1 - kl))
+            c.save(); c.translate(CX, 290); c.scale(.6 + .4 * kl, .6 + .4 * kl); c.rotate(-8 * (1 - kl))
             c.drawRRect(rrc(0, 10, 240, 240, 56), skia.Paint(AntiAlias=True, Color=color(ORO, .45), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 50)))
             c.drawRRect(rrc(0, 0, 240, 240, 56), relleno(ORO))
             c.drawPath(skia.Path.Polygon([(-34, -62), (-34, 62), (70, 0)], True), relleno(ORO_T))
@@ -411,28 +432,13 @@ def instalar(V, G):
             c.save(); c.clipRRect(rrc(0, 0, 240, 240, 56), True)
             c.drawPath(skia.Path.Polygon([(-200 + 300 * sh, -140), (-140 + 300 * sh, -140), (-260 + 300 * sh, 140), (-320 + 300 * sh, 140)], True), relleno("#FFFFFF", .35))
             c.restore(); c.restore()
-            texto(c, "Spyrex", CX, 590, F(800, 120, "Inter"), PAPEL, alfa=ul, tracking=-.02)
-        if t > tp:
-            u = aparece(t - tp, .2); k = resorte(t - tp, 9, 12)
-            c.save(); c.translate(CX, 830); c.scale(.85 + .15 * k, .85 + .15 * k)
-            c.drawRRect(rrc(0, 0, 700, 240, 36), relleno(PAPEL, u))
-            fa = F(700, 40); at = s.get("antes_txt", "29,99 €"); wa = ancho(at, fa)
-            texto(c, at, -235, -36, fa, "#7A7FA0", alfa=u)
-            c.drawLine(-235 - wa / 2 - 6, -36, -235 + wa / 2 + 6, -36, trazo("#E0482A", 6, u))
-            texto(c, s.get("precio_txt", "9,99 €"), 110, -30, F(900, 104), TINTA, alfa=u, tnum=True)
-            c.drawRRect(rrc(0, 70, 300, 56, 28), relleno(TINTA, u)); texto(c, "PAGO ÚNICO", 0, 70, F(800, 30), ORO, alfa=u, tracking=.06)
-            c.restore()
-        if t > tsn:
-            u = aparece(t - tsn, .12); k = resorte(t - tsn, 10, 11)
-            c.save(); c.translate(CX + 200, 990); c.rotate(-9); s_ = 1.6 - .6 * k; c.scale(s_, s_)
-            c.drawRRect(rrc(0, 0, 420, 84, 14), trazo("#3DDC84", 7, u)); texto(c, "SIN SUSCRIPCIÓN", 0, 0, F(900, 40), "#3DDC84", alfa=u, tracking=.04)
-            c.restore()
+            texto(c, "Spyrex", CX, 500, F(800, 110, "Inter"), PAPEL, alfa=ul, tracking=-.02)
         if t > tm:
             u = aparece(t - tm, .2) * TI.clamp((tm + 4 - t) / .3)
-            c.save(); c.translate(CX - 120, 1110)
+            c.save(); c.translate(CX - 120, 1120)
             w_ = burbuja(c, "Hazme un vídeo sobre…", 0, 0, F(700, 34), u, fondo_="#1A2450", col=PAPEL, cola="i")
             c.restore()
-            check(c, CX - 120 + w_ / 2 + 50, 1110, 26, t - tm - .4, u)
+            check(c, CX - 120 + w_ / 2 + 50, 1120, 26, t - tm - .4, u)
 
     # ---------------------------------------------------------------- 8 · perfil y enlace
     def e_perfil(self, c, e, t, S):
@@ -511,8 +517,8 @@ def instalar(V, G):
             if g("bucle_word") is not None: sf(g("bucle_word") - .05, "giro", .6)
         if tp == "producto":
             if g("logo_word") is not None: sf(g("logo_word") - .3, "riser", .45); sf(g("logo_word") - .05, "revelacion", .7)
-            if g("precio_word") is not None: sf(g("precio_word") - .05, "caja_registradora", .6)
-            if g("sin_word") is not None: sf(g("sin_word"), "sello", .9)
+            if g("kit_word") is not None: sf(g("kit_word") - .1, "desliz", .6); sf(g("kit_word") + .05, "pop", .5)
+            if g("instala_word") is not None: sf(g("instala_word"), "whoosh", .5); sf(g("instala_word") + .45, "correcto", .6)
             if g("msg_word") is not None: sf(g("msg_word"), "mensaje", .5); sf(g("msg_word") + .45, "correcto", .45)
         if tp == "perfil":
             sf(e["t0"] + .05, "desliz", .5)

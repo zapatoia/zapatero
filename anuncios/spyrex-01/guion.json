@@ -53,13 +53,7 @@
     "escribe_word": "Hazme",
     "fin_word": "quieras",
     "escribe_txt": "Hazme un vídeo sobre lo que quieras",
-    "temas": [
-     "por qué tiembla el párpado",
-     "el centro de la Tierra",
-     "el cubo de Rubik",
-     "dormir por venganza",
-     "un mundo sin mosquitos"
-    ]
+    "temas": []
    }
   },
   {
@@ -216,17 +210,15 @@
     "surface": "estudio",
     "transicion": "zoom",
     "logo_word": "Spyrex",
-    "precio_word": "pago",
-    "sin_word": "suscripciones",
     "msg_word": "mensaje",
-    "antes_txt": "29,99 €",
-    "precio_txt": "9,99 €"
+    "kit_word": "kit",
+    "instala_word": "ordenador"
    }
   },
   {
-   "texto": "Un solo pago, sin suscripciones.",
-   "tts": "Un solo pago, sin suscripciones.",
-   "key": "sin suscripciones"
+   "texto": "Es un kit que se instala en tu ordenador.",
+   "tts": "Es un kit que se instala en tu ordenador.",
+   "key": "tu ordenador"
   },
   {
    "texto": "Si sabes escribir un mensaje, sabes hacer esto.",
@@ -281,8 +273,8 @@
   }
  ],
  "qa_aceptadas": {
-  "literal_final": "medido: «Escribes» se oye bien (Whisper sobre el tramo 4,3–6,2 s transcribe «escribes,»); «Spyrex» se pronuncia «Spáirex» a propósito (tts)",
-  "palabras_completas": "medido: «guion,» (10,49 s) baja suave de −18 a −47 dB en 0,25 s y después silencio; no hay corte",
-  "zona_segura": "medido con cuadros cada 0,25 s: derecha = la portada fija del canal (0–2,5 s, igual que en todos los vídeos) y bordes oscuros de los móviles (p99,5 ≤ 68); arriba (y 150–230) = monitor del editor y borde de la tarjeta de perfil, sin texto. Ningún texto, precio ni botón queda en la zona de los botones de TikTok"
+  "literal_final": "medido: «Y estos enganchan» (30,0–30,9 s): Whisper oye «se» con prob 0,3–0,6 pero entre «estos» y «enganchan» hay 0,08 s (enlace de la s, no hay palabra); «Spyrex» se pronuncia «Spáirex» a propósito (tts)",
+  "zona_segura": "medido con cuadros cada 0,25 s: derecha = la portada fija del canal (0–2,5 s, igual que en todos los vídeos) y bordes oscuros de los móviles; arriba (y 150–230) = monitor del editor y borde de la tarjeta de perfil, sin texto",
+  "palabras_completas": "medido a 25 ms: «guion,» baja −26 → −49 → −76 dB antes de «le»; «escena» baja −25 → −41 → −54 dB y silencio antes de «y»; colas naturales, sin corte"
  }
 }
