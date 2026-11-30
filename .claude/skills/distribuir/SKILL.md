@@ -49,6 +49,7 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
      lo permite (el texto de TikTok no se toca: estilo fijo del usuario). No se mide ni se analiza (el usuario no lo quiere: ahorro de uso).
      **Mención del kit (usuario, 30-nov):** el `firstCommentText` es la pregunta + salto de línea + `config/redes.json → primer_comentario.mencion_kit`
      («🎬 ¿Quieres hacer vídeos así? El kit está en el enlace de mi perfil»). En todos los vídeos de IG y YouTube.
+     **En YouTube (usuario, 30-nov) usar `primer_comentario.mencion_kit_youtube`** (con `https://spyrex.bio`, que YouTube convierte en enlace pulsable); en Instagram, `mencion_kit`.
    - **Hashtag del tema:** si `ideas/aprendizaje.json → por_hashtag` tiene datos, usar el hashtag temático que mejor ha funcionado entre los que encajen.
    - instagram: `instagramData:{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`.
    - youtube: `youtubeData:{"title","type":"short","privacy":"public","madeForKids":false,"category":"EDUCATION","tags":[…],"isAiGeneratedContent":true}`.
