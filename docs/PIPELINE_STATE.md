@@ -24,7 +24,7 @@
 - Últimos vídeos: **25** calendario 2037 y **26** lápiz/grafeno (publicados el 30-nov en las 3 redes, verificado). El 21 y el 23 se cancelaron al
   cambiar de cuentas; el 24 salió en las cuentas antiguas (solo se mide en YouTube).
 - **Mañana 1-dic 07:47:** sale de la **cola del usuario** «¿Cuántas veces más vas a ver a tus padres?» (`ideas/banco.json → cola_usuario`).
-- **Generador de ideas** renovado el 30-nov/1-dic (ver §5). **Votos del usuario:** 45 (`ideas/votos.json`), 12 reglas de gusto.
+- **Generador de ideas** renovado el 30-nov/1-dic (ver §5). **Votos del usuario:** 55 (`ideas/votos.json`), 16 reglas; la ronda lee el resumen `ideas/gusto.json` (16 KB, todos los votos con motivo). **Biblioteca:** 23 fichas, 5 de reels analizados el 30-nov (`ideas/biblioteca_exito.json`).
 
 ## 4. Piezas del sistema (dónde está cada cosa)
 | Pieza | Dónde | Notas |
@@ -45,7 +45,8 @@
 - **Rúbrica /140:** «Cena» ×3 y **«Tu gusto» ×3** (estricto: 5 solo para «sí» votados de pilares con gusto ≥ 0,7); competidores, patrón y arbitraje ×1.
   Regla de chispa: `cena` ≤ 2 no pasa. La rúbrica aún no acierta con el gusto del usuario (media «sí» < «no»): por eso pesan votos y reglas.
 - **Ronda:** ~45 ideas dentro de pilares (los «sí» de la reserva entran siempre), filtro, top 10 verificado (**abriendo la fuente** en las webs
-  permitidas), **5 finalistas de ≥ 3 pilares (máx. 2 por pilar)**, **abogado del diablo** y elección final del agente principal.
+  permitidas), **5 finalistas de ≥ 3 pilares (máx. 2 por pilar)**, **abogado del diablo** y elección final del agente principal. **Máx. 1 vídeo de sueño cada 10 días** (usuario: ya hay 09, 13 y 24).
+  Patrones nuevos de los reels del usuario: gancho de transformación/zoom que revela el objeto, metáfora visual continua (2 reels), paradoja de dos casos, promesa numerada, compartir emocional.
   Pasada de 90 días de Metricool solo los lunes. TikTok: solo web (no hay competidores en Metricool); YouTube: si el usuario añade canales.
 - Cada vídeo guarda `nota`, `desglose` (con `cena` y `gusto`) y `pilar` en `guion.json → idea_ficha` → **revisión de «Cena» con datos el 28-dic**.
 - **Cola del usuario** (`banco.json → cola_usuario`): ideas que el usuario fija; la tarea las produce antes que cualquier otra.
@@ -96,4 +97,4 @@
 - [2026-11-30-02](sessions/2026-11-30-02.md) — **rebranding a Por Eso.TV** (Instagram perdido): portada morada, @poreso.tv en web/kit/anuncios, anuncios re-renderizados y reprogramados en las cuentas nuevas, dominio spyrex.bio, imagen al compartir, cola a 0; restricción de enlaces en Instagram.
 - [2026-11-30-02](sessions/2026-11-30-02.md) (2.ª parte) — garantía 7 días, Search Console, enlace en YouTube, análisis del estilo 3.0 (en espera), skill de Instagram revisada y catálogo de ganchos aplicado (`gancho_formula`).
 - [2026-11-30-03](sessions/2026-11-30-03.md) — **votaciones (45 votos, 12 reglas, ganchos), generador con 4 pilares** («Tu vida en números» sustituye a «Lo cotidiano»), «Tu gusto» ×3, abogado del diablo, cola del usuario (padres → 1-dic 07:47); **análisis del sistema**: arreglo de métricas (anuncios/cancelados), fuentes de datos en la red, gancho visual obligatorio, PIPELINE_STATE aligerado.
-- 2026-11-30 noche (misma sesión, tras guardar): `/analizar-reel` × 2 (silla para atragantarte — chococlis; por qué envejecemos — dateunshortxtra) → 2 fichas y 2 patrones en `ideas/biblioteca_exito.json`; **5.º pilar «¿Qué hacer si…?» (bien ejecutado)**.
+- 2026-11-30 noche (misma sesión, tras guardar): `/analizar-reel` × 2 (silla para atragantarte — chococlis; por qué envejecemos — dateunshortxtra) → 2 fichas y 2 patrones en `ideas/biblioteca_exito.json`; **5.º pilar «¿Qué hacer si…?» (bien ejecutado)**; luego 3 reels más (siesta, 8 h vs 6 h, casi imposible), votación (c) y «Costumbres» sustituye a «Pruébalo»; `ideas/gusto.json`.
