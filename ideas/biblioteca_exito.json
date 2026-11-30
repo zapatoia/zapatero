@@ -373,6 +373,30 @@
    "motivo": "universal + contradicción + analogías que lo hacen fácil + prueba sorprendente (murciélago, tiburón 270 años)",
    "patron": "pregunta grande sobre tu cuerpo con una contradicción, resuelta con analogías cotidianas y una prueba sorprendente con animales",
    "aplicable": "(1) gancho visual de TRANSFORMACIÓN sincronizada con las palabras (envejece → se desintegra) — encaja con la regla 5b del kit; (2) palabra clave del subtítulo en otro color (nosotros ya resaltamos la clave en la franja); (3) 2 analogías cotidianas por vídeo para explicar lo difícil; (4) «¿La prueba?» + comparación de 3 casos que escalan (3 → 41 → 270 años); (5) cierre que enlaza con la pregunta (ya lo hacemos: bucle). No copiamos: personaje, trama de semitono, subtítulos arriba."
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-30",
+   "aportado_por": "usuario",
+   "cuenta": "chococlis (TikTok)",
+   "interacciones": null,
+   "tema": "cuánto debe durar la siesta perfecta (menos de 30 min; NASA 26 min) y por qué la de 2 h te deja atontado",
+   "gancho": "La siesta perfecta dura mucho menos de lo que crees, y la de dos horas del domingo te deja peor que antes.",
+   "gancho_visual": "desde el fotograma 0 la METÁFORA ya está en pantalla: una persona dormida flota en la superficie de una piscina y empieza a HUNDIRSE; la cámara la sigue hacia abajo por una regla de profundidad marcada en TIEMPO (10 min, 20 min, 1 h, 2 h, 3 h). La metáfora no se explica en voz hasta el segundo 15",
+   "gancho_texto_pantalla": "subtítulo palabra a palabra arriba; la palabra clave dentro de un rectángulo fino («menos», «veintiséis», «recarga»)",
+   "gancho_voz": "La siesta perfecta dura mucho menos de lo que crees,",
+   "palabras_3s": 10,
+   "t_primer_corte": 3.23,
+   "cortes_por_min": 5.1,
+   "palabras_por_s": 3.13,
+   "duracion_s": 47.3,
+   "estructura": "afirmación que contradice lo que crees + tu caso concreto (la siesta de 2 h del domingo) → autoridad (la NASA con pilotos, 26 min) → «¿y por qué no más?» → METÁFORA que ordena todo (dormir = hundirse en una piscina: arriba recarga, abajo te atonta si la alarma te pilla) → regla práctica («sal antes de tocar el fondo») → «envíaselo a ese amigo que se echa siestas de tres horas» → CTA de venta en la voz («si quieres aprender a hacer vídeos como estos, mira el enlace de mi bio») → cartela de TikTok",
+   "cierre": "compartir con destinatario + CTA de su curso/kit DENTRO de la voz, después del compartir; NO es bucle (termina en la cartela de TikTok)",
+   "sonido": "voz desde 0,0 s; burbujas/agua, alarma",
+   "por_que_engancha": "contradice algo que todos hacemos (la siesta larga) y la imagen ya cuenta la explicación antes de oírla: ves hundirse a alguien y quieres saber qué pasa abajo",
+   "motivo": "hábito universal + utilidad inmediata + autoridad (NASA) + metáfora visual que lo hace evidente + destinatario claro",
+   "patron": "una sola METÁFORA visual continua que estructura todo el vídeo (un eje del dibujo = el dato: profundidad = tiempo dormido)",
+   "aplicable": "(1) elegir UNA metáfora visual por vídeo y que sea el escenario entero (no 8 escenas sueltas): un eje del dibujo representa el dato; (2) que la metáfora esté en pantalla desde el fotograma 0, aunque se explique después; (3) autoridad concreta (NASA, pilotos) en los primeros 10 s; (4) regla práctica de una frase al final. Dato de negocio: esta cuenta, que vende un curso de vídeos, mete el CTA de venta en la voz DESPUÉS del «envíaselo» (relevante para la decisión de Spyrex). No copiamos: personaje, piscina, subtítulos arriba."
   }
  ],
  "patrones": [
@@ -444,6 +468,12 @@
   },
   {
    "patron": "pregunta grande sobre tu cuerpo con una contradicción, resuelta con analogías cotidianas y una prueba sorprendente con animales",
+   "fichas": 1,
+   "veces_media": null,
+   "fuente": "reel analizado (usuario)"
+  },
+  {
+   "patron": "una sola METÁFORA visual continua que estructura todo el vídeo (un eje del dibujo = el dato)",
    "fichas": 1,
    "veces_media": null,
    "fuente": "reel analizado (usuario)"
