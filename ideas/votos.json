@@ -1,17 +1,6 @@
 {
  "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
- "pendientes": {
-  "1": "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
-  "2": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
-  "3": "Sudokus / baraja de 52 cartas: combinaciones imposibles",
-  "4": "¿Cuántas veces más vas a ver a tus padres?",
-  "5": "¿Por qué das un respingo justo al quedarte dormido?",
-  "6": "¿Por qué se pegan los bostezos?",
-  "7": "Ves el pasado: la luz del Sol tarda 8 minutos",
-  "8": "Así funciona un vinilo",
-  "9": "La cremallera fracasó y su nombre vino de unas botas",
-  "10": "Estacionas en cuesta: el freno de mano antes de la P"
- },
+ "pendientes": {},
  "propuestas": {
   "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
    "categoria": "cuerpo humano",
@@ -988,6 +977,166 @@
    "giro": "Los conos de tus ojos se cansan y el cerebro ve los colores contrarios donde no hay nada.",
    "pasalo": "al que se cree inmune a las ilusiones",
    "pilar": "pruebalo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
+   "voto": "si",
+   "motivo": "relatable, a todo el mundo le pasa",
+   "categoria": "cerebro",
+   "formula": null,
+   "fuente": "competidor",
+   "puntos": 88,
+   "gancho": null,
+   "gancho_pantalla": "¿A QUÉ HAS ENTRADO?",
+   "escena": null,
+   "giro": "Cruzar una puerta hace que el cerebro «cierre un capítulo» y archive lo que ibas a hacer (un estudio lo midió; otro no lo repitió).",
+   "pasalo": null,
+   "pilar": "cuerpo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
+   "voto": "no",
+   "motivo": "muy tipico, ya lo sabe todo el mundo",
+   "categoria": "cerebro",
+   "formula": "por qué",
+   "fuente": "web",
+   "puntos": 72,
+   "gancho": null,
+   "gancho_pantalla": "HAZTE COSQUILLAS. NO PUEDES.",
+   "escena": null,
+   "giro": "El cerebro predice tu propio movimiento y apaga la sorpresa: sin sorpresa no hay cosquillas.",
+   "pasalo": null,
+   "pilar": "pruebalo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Sudokus / baraja de 52 cartas: combinaciones imposibles",
+   "voto": "si",
+   "motivo": "pedazo de hook",
+   "categoria": "?",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": 79,
+   "gancho": null,
+   "gancho_pantalla": "ESE ORDEN NUNCA HA EXISTIDO",
+   "escena": null,
+   "giro": "Hay unos 8×10⁶⁷ órdenes posibles de una baraja: más que átomos tiene la Tierra. Cada vez que barajas bien, creas uno que nadie ha visto nunca.",
+   "pasalo": null,
+   "pilar": "escala"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Cuántas veces más vas a ver a tus padres?",
+   "voto": "si",
+   "motivo": "toca a los padres; pregunta incomoda que da morbo averiguar",
+   "categoria": "tiempo/emocional",
+   "formula": "cuenta con tu tiempo",
+   "fuente": "competidor",
+   "puntos": 82,
+   "gancho": null,
+   "gancho_pantalla": "¿CUÁNTAS VECES MÁS LOS VERÁS?",
+   "escena": null,
+   "giro": "Si ya no vives con ellos y los ves unas pocas veces al año, el número que queda cabe en una pantalla. Pásaselo a tu madre.",
+   "pasalo": null,
+   "pilar": "escala"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué das un respingo justo al quedarte dormido?",
+   "voto": "si",
+   "motivo": "despierta curiosidad",
+   "categoria": "sueño/cuerpo",
+   "formula": "por qué",
+   "fuente": "web",
+   "puntos": 75,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ TE CAES AL DORMIRTE?",
+   "escena": null,
+   "giro": "Es la sacudida hípnica: al relajarse los músculos de golpe, el cerebro lo interpreta como una caída y te «agarra».",
+   "pasalo": null,
+   "pilar": "cuerpo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué se pegan los bostezos?",
+   "voto": "no",
+   "motivo": "no siempre se pegan, y menos viendo personajes 2D bostezar",
+   "categoria": "cuerpo/psicología",
+   "formula": "por qué",
+   "fuente": "web",
+   "puntos": 77,
+   "gancho": null,
+   "gancho_pantalla": "NO BOSTECES. A VER.",
+   "escena": null,
+   "giro": "Ver o incluso leer sobre un bostezo dispara el tuyo; se pega más con la gente cercana (dato por verificar).",
+   "pasalo": null,
+   "pilar": "pruebalo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Ves el pasado: la luz del Sol tarda 8 minutos",
+   "voto": "meh",
+   "motivo": "esta bien, no de lo mejor",
+   "categoria": "espacio",
+   "formula": "afirmación sorprendente",
+   "fuente": "web",
+   "puntos": 69,
+   "gancho": null,
+   "gancho_pantalla": "EL SOL QUE VES YA NO ESTÁ",
+   "escena": null,
+   "giro": "La luz tarda unos 8 minutos y 20 segundos en llegar: si el Sol se apagara, seguirías viéndolo 8 minutos.",
+   "pasalo": null,
+   "pilar": "escala"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Así funciona un vinilo",
+   "voto": "meh",
+   "motivo": "interesa pero no es cotidiano; el publico joven no tiene vinilos aunque los conoce",
+   "categoria": "tecnología cotidiana",
+   "formula": null,
+   "fuente": "competidor",
+   "puntos": 93,
+   "gancho": null,
+   "gancho_pantalla": "UN SURCO. UNA ORQUESTA.",
+   "escena": null,
+   "giro": "Toda la canción es un único surco ondulado: la aguja vibra, un imán lo convierte en electricidad y suena la orquesta entera.",
+   "pasalo": null,
+   "pilar": "cotidiano"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "La cremallera fracasó y su nombre vino de unas botas",
+   "voto": "no",
+   "motivo": "le da igual la cremallera",
+   "categoria": "historia de objetos",
+   "formula": null,
+   "fuente": "competidor",
+   "puntos": 90,
+   "gancho": null,
+   "gancho_pantalla": "LA CREMALLERA FRACASÓ",
+   "escena": null,
+   "giro": "Su inventor murió sin oír la palabra «zipper», que salió de unas botas de goma de 1923.",
+   "pasalo": null,
+   "pilar": "cotidiano"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
+   "voto": "no",
+   "motivo": "solo interesa a conductores; ni siendo conductor se quedaria",
+   "categoria": "coches/hogar",
+   "formula": null,
+   "fuente": "competidor",
+   "puntos": 93,
+   "gancho": null,
+   "gancho_pantalla": "¿APARCAS EN CUESTA?",
+   "escena": null,
+   "giro": "Si solo pones la P, un pestillo pequeño sujeta todo el coche. Orden: pedal, freno de mano y luego P.",
+   "pasalo": null,
+   "pilar": "explorar"
   }
  ],
  "gusto": {
@@ -1013,59 +1162,87 @@
     "n": 3,
     "gusto": 0.0,
     "mult": 0.7
+   },
+   "por qué": {
+    "n": 3,
+    "gusto": 0.33,
+    "mult": 0.9
    }
   },
   "por_fuente": {
    "propia": {
-    "n": 18,
-    "gusto": 0.58,
-    "mult": 1.05
+    "n": 19,
+    "gusto": 0.61,
+    "mult": 1.06
    },
    "competidor": {
-    "n": 7,
-    "gusto": 0.43,
-    "mult": 0.96
+    "n": 12,
+    "gusto": 0.46,
+    "mult": 0.97
+   },
+   "web": {
+    "n": 4,
+    "gusto": 0.38,
+    "mult": 0.92
    }
   },
   "por_pilar": {
    "pruebalo": {
-    "n": 10,
-    "gusto": 0.5,
-    "mult": 1.0
+    "n": 12,
+    "gusto": 0.42,
+    "mult": 0.95
    },
    "cotidiano": {
-    "n": 3,
-    "gusto": 0.0,
-    "mult": 0.7
+    "n": 5,
+    "gusto": 0.1,
+    "mult": 0.76
    },
    "cuerpo": {
-    "n": 3,
-    "gusto": 0.67,
-    "mult": 1.1
+    "n": 5,
+    "gusto": 0.8,
+    "mult": 1.18
    },
    "escala": {
-    "n": 7,
-    "gusto": 0.86,
+    "n": 10,
+    "gusto": 0.85,
     "mult": 1.21
    }
   },
   "rubrica": {
-   "n": 25,
-   "media_puntos_si": 87.3,
-   "media_puntos_no": 93.6,
+   "n": 35,
+   "media_puntos_si": 84.8,
+   "media_puntos_no": 88.9,
    "nota": "si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto"
   },
-  "ganchos": {},
-  "gancho_preferido": null,
+  "ganchos": {
+   "situación": {
+    "mostrado": 3,
+    "elegido": 2,
+    "tasa": 0.67
+   },
+   "pregunta": {
+    "mostrado": 6,
+    "elegido": 2,
+    "tasa": 0.33
+   },
+   "afirmación": {
+    "mostrado": 4,
+    "elegido": 1,
+    "tasa": 0.25
+   },
+   "reto": {
+    "mostrado": 2,
+    "elegido": 1,
+    "tasa": 0.5
+   },
+   "cifra": {
+    "mostrado": 3,
+    "elegido": 0,
+    "tasa": 0.0
+   }
+  },
+  "gancho_preferido": "situación",
   "motivos_no": [
-   {
-    "titulo": "¿Sabes multiplicar 7 por 8 con las manos?",
-    "motivo": "básico y el gancho no me llama la atención"
-   },
-   {
-    "titulo": "Tu móvil no está roto: está lleno de pelusa",
-    "motivo": "el gancho «tu móvil no está roto» no me haría quedarme a verlo"
-   },
    {
     "titulo": "Te cambias el estómago por dentro cada pocos días",
     "motivo": "el hook no llama y 'te cambias el estomago' no se entiende"
@@ -1097,6 +1274,22 @@
    {
     "titulo": "El agujero en tu mano",
     "motivo": "necesita un tubo de papel higienico; no todo el mundo lo tiene a mano"
+   },
+   {
+    "titulo": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
+    "motivo": "muy tipico, ya lo sabe todo el mundo"
+   },
+   {
+    "titulo": "¿Por qué se pegan los bostezos?",
+    "motivo": "no siempre se pegan, y menos viendo personajes 2D bostezar"
+   },
+   {
+    "titulo": "La cremallera fracasó y su nombre vino de unas botas",
+    "motivo": "le da igual la cremallera"
+   },
+   {
+    "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
+    "motivo": "solo interesa a conductores; ni siendo conductor se quedaria"
    }
   ],
   "actualizado": "2026-11-30"
@@ -1132,6 +1325,89 @@
    "fecha": "2026-11-30",
    "texto": "Descartar trucos o efectos ya machacados en redes (anular, Stroop) y datos que no contarías en una cena (atardecer temprano, huevo crudo); lo 'muy visto' solo pasa si es una escala o pregunta universal (saltar todos, cuadrados que faltan).",
    "votos": 25
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "Preferir situaciones RELATABLES que le pasan a todo el mundo (olvidar a qué entraste, el respingo al dormirte) y abrir con esa situación en 2.ª persona.",
+   "votos": 35
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "Descartar temas que solo tocan a una parte del público (conductores, quien tiene vinilos) o curiosidades de objetos que no importan (cremallera): el tema tiene que tocarle a cualquiera de 15–35 años.",
+   "votos": 35
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "Un 'pruébalo' solo vale si el efecto funciona SIEMPRE y con dibujos 2D en pantalla (bostezos contagiosos no) y no es algo que ya sabe todo el mundo (cosquillas).",
+   "votos": 35
+  }
+ ],
+ "votos_ganchos": [
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
+   "elegido": "situación",
+   "texto": "Entras en la cocina… y no tienes ni idea de a qué venías.",
+   "mostrados": [
+    "situación",
+    "pregunta",
+    "afirmación"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Sudokus / baraja de 52 cartas: combinaciones imposibles",
+   "elegido": "reto",
+   "texto": "Baraja unas cartas: acabas de hacer algo que nadie ha hecho jamás.",
+   "mostrados": [
+    "reto",
+    "cifra",
+    "pregunta"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Cuántas veces más vas a ver a tus padres?",
+   "elegido": "pregunta",
+   "texto": "¿Cuántas veces más vas a ver a tus padres?",
+   "mostrados": [
+    "pregunta",
+    "cifra",
+    "situación"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué das un respingo justo al quedarte dormido?",
+   "elegido": "situación",
+   "texto": "Te estás quedando dormido… y de repente, ¡zas!, te caes.",
+   "mostrados": [
+    "situación",
+    "pregunta",
+    "afirmación"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Ves el pasado: la luz del Sol tarda 8 minutos",
+   "elegido": "afirmación",
+   "texto": "El Sol que ves ahora mismo ya no existe así.",
+   "mostrados": [
+    "afirmación",
+    "pregunta",
+    "cifra"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Así funciona un vinilo",
+   "elegido": "pregunta",
+   "texto": "¿Cómo sale música de un trozo de plástico?",
+   "mostrados": [
+    "afirmación",
+    "pregunta",
+    "reto"
+   ]
   }
  ]
 }

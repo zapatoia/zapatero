@@ -237,7 +237,11 @@
    "senal": "elporquepasaesto 539.215 (~1.300×)",
    "estado": "aparcada",
    "ronda": "2026-11-28-3ideas",
-   "nota_reserva": "30-nov: filtro duro (repite el ángulo «cuenta con tu tiempo» de #19, datos = supuestos). Sería 108/130 si se levantase; revisar cuando #19 tenga datos"
+   "nota_reserva": "30-nov: filtro duro (repite el ángulo «cuenta con tu tiempo» de #19, datos = supuestos). Sería 108/130 si se levantase; revisar cuando #19 tenga datos",
+   "voto_usuario": "voto usuario 1-dic: si (toca a los padres; pregunta incomoda que da morbo averiguar)",
+   "pilar": "escala",
+   "gancho_elegido_usuario": "¿Cuántas veces más vas a ver a tus padres?",
+   "gancho_pantalla": "¿CUÁNTAS VECES MÁS LOS VERÁS?"
   },
   {
    "titulo": "Cuenta hasta 99 con los dedos",
@@ -285,15 +289,6 @@
    "ronda": "2026-11-28-prueba"
   },
   {
-   "titulo": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
-   "puntos": 72,
-   "categoria": "cerebro",
-   "formula": "por qué",
-   "senal": "propia",
-   "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
-  },
-  {
    "titulo": "¿Por qué olvidas a qué entraste en una habitación?",
    "puntos": 72,
    "categoria": "cerebro",
@@ -309,7 +304,11 @@
    "formula": "afirmación sorprendente",
    "senal": "propia",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "voto_usuario": "voto usuario 1-dic: meh (esta bien, no de lo mejor)",
+   "pilar": "escala",
+   "gancho_elegido_usuario": "El Sol que ves ahora mismo ya no existe así.",
+   "gancho_pantalla": "EL SOL QUE VES YA NO ESTÁ"
   },
   {
    "titulo": "¿Por qué tu voz suena rara grabada?",
@@ -366,22 +365,17 @@
    "ronda": "2026-11-28-prueba"
   },
   {
-   "titulo": "¿Por qué se pegan los bostezos?",
-   "puntos": 77,
-   "categoria": "cuerpo/psicología",
-   "formula": "por qué",
-   "senal": "Google «por qué» 2025",
-   "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
-  },
-  {
    "titulo": "¿Por qué das un respingo justo al quedarte dormido?",
    "puntos": 75,
    "categoria": "sueño/cuerpo",
    "formula": "por qué",
    "senal": "encaje canal (insomnio)",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "voto_usuario": "voto usuario 1-dic: si (despierta curiosidad)",
+   "pilar": "cuerpo",
+   "gancho_elegido_usuario": "Te estás quedando dormido… y de repente, ¡zas!, te caes.",
+   "gancho_pantalla": "¿POR QUÉ TE CAES AL DORMIRTE?"
   },
   {
    "titulo": "¿Por qué el espacio es negro si hay billones de estrellas?",
@@ -413,15 +407,6 @@
    "ronda": "2026-11-28-prueba"
   },
   {
-   "titulo": "Respiras el mismo aire que Julio César",
-   "puntos": 71,
-   "categoria": "física/historia",
-   "formula": "afirmación sorprendente",
-   "senal": "favorita del usuario",
-   "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
-  },
-  {
    "titulo": "¿Deberías posponer la alarma?",
    "puntos": 106,
    "estado": "elegida",
@@ -438,83 +423,11 @@
    "titulo": "Sudokus / baraja de 52 cartas: combinaciones imposibles",
    "puntos": 79,
    "estado": "reserva",
-   "ronda": "2026-11-29-auto"
-  },
-  {
-   "titulo": "Tu móvil no está roto: está lleno de pelusa",
-   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO",
-   "puntos": 100,
-   "categoria": "tecnología cotidiana",
-   "duracion_s": "45-55",
-   "senal": "nuncateloexplicaron 85.570 (44×, 21-nov)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Gancho: cable que no entra. Corte del conector: pelusa compactada como un tapón. Apagar, palillo de madera suave, nada metálico ni líquidos; si no, servicio técnico. Giro: lo que lo estropea es lo que llevas en el bolsillo. Pásaselo al que carga el móvil al 1 %.",
-   "fuentes": [
-    "https://asurion.com/connect/tech-tips/how-to-clean-out-your-android-or-iphone-charging-port",
-    "https://www.tomsguide.com/how-to/how-to-clean-iphone-charging-port"
-   ],
-   "aviso": "sin marcas (decir «móvil»); prudencia al meter objetos en el conector"
-  },
-  {
-   "titulo": "La lata, el hilo y el número pi",
-   "gancho_pantalla": "MIDE UNA LATA CON UN HILO",
-   "puntos": 97,
-   "categoria": "matemáticas/objeto",
-   "duracion_s": "40-50",
-   "senal": "haceclick.oficial 16.646 (72×, 25-nov, racha)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Gancho: la mano rodea una lata con un hilo. Vuelta ÷ ancho = 3,14 en cualquier círculo. Reto: mide algo redondo de tu casa. Giro: siempre sale 3 y un poquito.",
-   "fuentes": [
-    "cálculo propio (circunferencia ÷ diámetro)"
-   ]
-  },
-  {
-   "titulo": "Chinches de cama: qué hacer si las encuentras",
-   "gancho_pantalla": "¿CHINCHES EN LA CAMA?",
-   "puntos": 96,
-   "categoria": "hogar/naturaleza",
-   "duracion_s": "50-60",
-   "senal": "quee_hacer_si 516.095 (83×, 21-nov)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Dónde se esconden (costuras), calor 48 °C/90 min o secadora 30 min, fundas un año, profesional. NO afirmar «no es por suciedad» ni «no transmiten enfermedades» sin fuente.",
-   "fuentes": [
-    "https://extension.umn.edu/bed-bugs/bed-bug-prevention-and-control-home",
-    "https://www.epa.gov/bedbugs/preparing-treatment-bed-bugs",
-    "https://extension.entm.purdue.edu/bedbugs/control.php"
-   ],
-   "serie": "«¿Qué hacer si…?» (2/3)"
-  },
-  {
-   "titulo": "¿Cuántos cuadrados ves en una cuadrícula de 4×4?",
-   "gancho_pantalla": "¿CUÁNTOS CUADRADOS VES?",
-   "puntos": 94,
-   "categoria": "matemáticas/reto",
-   "duracion_s": "40-50",
-   "senal": "haceclick.oficial 2.273 (10×, 28-nov)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Reto: 16 y faltan los de 2×2, 3×3 y el grande: 16+9+4+1 = 30. Giro: un tablero de ajedrez tiene 204. Pásaselo al que dijo 16.",
-   "fuentes": [
-    "cálculo propio verificado con Python (30 y 204)"
-   ]
-  },
-  {
-   "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
-   "gancho_pantalla": "¿APARCAS EN CUESTA?",
-   "puntos": 93,
-   "categoria": "coches/hogar",
-   "duracion_s": "45-55",
-   "senal": "proyecto_atom 118.488 (614×, 26-nov, racha)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Un pestillo pequeño sujeta el coche si solo pones la P. Orden: pedal, freno de mano, P. Giro: el «clac» al sacarla. Menos universal en España (más manuales).",
-   "fuentes": [
-    "https://knowhow.napaonline.com/?p=55467",
-    "https://jalopnik.com/1863867/park-incline-without-damaging-transmission/"
-   ]
+   "ronda": "2026-11-29-auto",
+   "voto_usuario": "voto usuario 1-dic: si (pedazo de hook)",
+   "pilar": "escala",
+   "gancho_elegido_usuario": "Baraja unas cartas: acabas de hacer algo que nadie ha hecho jamás.",
+   "gancho_pantalla": "ESE ORDEN NUNCA HA EXISTIDO"
   },
   {
    "titulo": "Así funciona un vinilo",
@@ -529,23 +442,10 @@
    "fuentes": [
     "https://www.livescience.com/33793-record-players-work.html",
     "https://electronics.howstuffworks.com/record-player.htm"
-   ]
-  },
-  {
-   "titulo": "El atardecer más temprano del año NO es el día más corto",
-   "gancho_pantalla": "OSCURECE MÁS TARDE DESDE EL 9-DIC",
-   "puntos": 91,
-   "categoria": "planeta/temporada",
-   "duracion_s": "50-60",
-   "senal": "IGN, WeatherSpark (temporada); sin señal de competidores",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Madrid: atardecer más temprano ~7–10 dic (17:48); día más corto ~21 dic (9 h 17); amanecer más tardío ~4–5 ene (08:38). Causa: ecuación del tiempo. PUBLICAR ANTES DEL 9-DIC.",
-   "fuentes": [
-    "https://astronomia.ign.es/inicio-estaciones/invierno",
-    "https://es.weatherspark.com/s/36848/3/Tiempo-promedio-en-el-invierno-en-Madrid-Espa%C3%B1a"
    ],
-   "ventana": "1–8 dic"
+   "voto_usuario": "voto usuario 1-dic: meh (interesa pero no es cotidiano; el publico joven no tiene vinilos aunque los conoce)",
+   "pilar": "cotidiano",
+   "gancho_elegido_usuario": "¿Cómo sale música de un trozo de plástico?"
   },
   {
    "titulo": "El 21 de diciembre tu sombra mide el doble que tú",
@@ -565,24 +465,8 @@
    "pilar": "pruebalo"
   },
   {
-   "titulo": "La cremallera fracasó y su nombre vino de unas botas",
-   "gancho_pantalla": "LA CREMALLERA FRACASÓ",
-   "puntos": 90,
-   "categoria": "historia de objetos",
-   "duracion_s": "50-60",
-   "senal": "nuncateloexplicaron 48.637 (25×, 13-nov)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Judson 1893, Sundback 1913, «zipper» de unas botas de Goodrich en 1923; Judson murió en 1909 sin oír el nombre. Fechas de patente varían ±1–2 años.",
-   "fuentes": [
-    "https://lemelson.mit.edu/resources/whitcomb-judson",
-    "https://www.britannica.com/art/zipper",
-    "https://www.cbc.ca/1.1305202"
-   ]
-  },
-  {
    "titulo": "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
-   "gancho_pantalla": "¿POR QUÉ OLVIDAS A QUÉ ENTRASTE?",
+   "gancho_pantalla": "¿A QUÉ HAS ENTRADO?",
    "puntos": 88,
    "categoria": "cerebro",
    "duracion_s": "45-55",
@@ -594,21 +478,10 @@
     "https://link.springer.com/article/10.1186/s40359-021-00536-3",
     "https://www.eurekalert.org/news-releases/654470"
    ],
-   "aviso": "dato disputado"
-  },
-  {
-   "titulo": "El hotel infinito: lleno y aún te dan cuarto",
-   "gancho_pantalla": "HOTEL LLENO. AÚN CABES.",
-   "puntos": 85,
-   "categoria": "matemáticas/guau",
-   "duracion_s": "50-60",
-   "senal": "haceclick.oficial 3.775 (16×, 13-nov)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Todos al cuarto siguiente y queda libre el 1; autobús infinito: cada uno al doble de su número. Paradoja de Hilbert.",
-   "fuentes": [
-    "URL pendiente (Wikipedia «Hilbert's paradox of the Grand Hotel», no abierta en esta ronda)"
-   ]
+   "aviso": "dato disputado",
+   "voto_usuario": "voto usuario 1-dic: si (relatable, a todo el mundo le pasa)",
+   "pilar": "cuerpo",
+   "gancho_elegido_usuario": "Entras en la cocina… y no tienes ni idea de a qué venías."
   },
   {
    "titulo": "Haz desaparecer un círculo con tu propio ojo (punto ciego)",
@@ -896,6 +769,61 @@
    "titulo": "El agujero en tu mano",
    "motivo": "voto del usuario 30-nov: no (necesita un tubo de papel higienico; no todo el mundo lo tiene a mano)",
    "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
+   "motivo": "voto del usuario 1-dic: no (muy tipico, ya lo sabe todo el mundo)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "¿Por qué se pegan los bostezos?",
+   "motivo": "voto del usuario 1-dic: no (no siempre se pegan, y menos viendo personajes 2D bostezar)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "La cremallera fracasó y su nombre vino de unas botas",
+   "motivo": "voto del usuario 1-dic: no (le da igual la cremallera)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
+   "motivo": "voto del usuario 1-dic: no (solo interesa a conductores; ni siendo conductor se quedaria)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "¿Cuántos cuadrados ves en una cuadrícula de 4×4?",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "El atardecer más temprano del año NO es el día más corto",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "El hotel infinito: lleno y aún te dan cuarto",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "La lata, el hilo y el número pi",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "Chinches de cama: qué hacer si las encuentras",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "Respiras el mismo aire que Julio César",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "Tu móvil no está roto: está lleno de pelusa",
+   "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
+   "ronda": "votacion-2026-12-01"
   }
  ],
  "rendimiento": {
