@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Spyrex</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Spyrex: el kit para Claude que convierte una frase en un documental animado vertical, con voz y subtítulos. 9,99 €, pago único.">
+<meta name="description" content="Spyrex: el kit para Claude que convierte una frase en un documental animado vertical, con voz y subtítulos. 9,99 € (antes 29,99 €), pago único.">
 <meta property="og:title" content="Spyrex · Escribe una frase. Recibe un documental animado.">
 <meta property="og:description" content="Vídeos verticales animados con voz y subtítulos para TikTok, Reels y Shorts. 9,99 €, pago único.">
 <meta property="og:image" content="media/parpado.jpg">
@@ -84,6 +84,14 @@ p{margin:0}
 .price-tag{display:flex;flex-direction:column;gap:2px}
 .price-tag b{font:800 1.9rem/1 var(--f-display)}
 .price-tag span{color:var(--mist);font-size:.85rem}
+.pt-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.was{color:var(--mist);font:600 1.05rem var(--f-body);text-decoration-thickness:2px;text-decoration-color:#FF8A73}
+.off{font:800 .8rem/1 var(--f-display);font-style:normal;background:#FF6A4D;color:#fff;padding:.35em .55em;border-radius:8px;letter-spacing:0;align-self:center}
+.top .price-mini s{color:var(--mist);text-decoration-color:#FF8A73;margin-right:2px}
+.amount-wrap{display:grid;gap:8px}
+.was-big{display:flex;align-items:center;gap:10px;font:700 1.3rem var(--f-display);color:#7A7FA0}
+.was-big s{text-decoration-thickness:3px;text-decoration-color:#E0482A}
+.dock .was-s{color:var(--mist);font-weight:600;font-size:.85em;text-decoration-color:#FF8A73}
 .hero .trust{margin-top:22px}
 
 /* terminal: la frase que escribes */
@@ -271,7 +279,7 @@ footer a{color:var(--paper)}
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#" aria-label="Spyrex, inicio"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#2A1A00"><path d="M8 5.5v13l10.5-6.5z"/></svg></i>Spyrex</a>
-    <a class="ghost price-mini" href="#precio"><b>9,99 €</b> · pago único</a>
+    <a class="ghost price-mini" href="#precio"><s>29,99 €</s> <b>9,99 €</b> · pago único</a>
   </div>
 </header>
 
@@ -299,7 +307,7 @@ footer a{color:var(--paper)}
       <div class="cta-row">
         <a class="buy js-buy" href="#precio">Quiero Spyrex
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <div class="price-tag"><b>9,99 €</b><span>Pago único · sin suscripción</span></div>
+        <div class="price-tag"><div class="pt-row"><s class="was">29,99 €</s><b>9,99 €</b><em class="off">−67 %</em></div><span>Pago único · sin suscripción</span></div>
       </div>
       <div class="trust">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga al momento</span>
@@ -436,7 +444,7 @@ footer a{color:var(--paper)}
       <div class="eyebrow">Spyrex · kit completo</div>
       <h2>Un pago. Todos los vídeos que quieras.</h2>
       <div class="price-row">
-        <div class="amount">9,99<small> €</small></div>
+        <div class="amount-wrap"><div class="was-big"><s>29,99 €</s><em class="off">−67 %</em></div><div class="amount">9,99<small> €</small></div></div>
         <div class="terms">Pago único<span>Sin suscripción ni cuotas. Es tuyo para siempre.</span></div>
       </div>
       <div class="anchor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M5 11V7a7 7 0 0 1 14 0v4M6 11l1 9h10l1-9"/></svg>
@@ -510,7 +518,7 @@ footer a{color:var(--paper)}
 </footer>
 
 <div class="dock" id="dock" aria-hidden="true">
-  <div><b>Spyrex · 9,99 €</b><span>Pago único · vídeos ilimitados</span></div>
+  <div><b>Spyrex · <s class="was-s">29,99 €</s> 9,99 €</b><span>Pago único · vídeos ilimitados</span></div>
   <a class="buy js-buy" href="#precio" tabindex="-1">Comprar</a>
 </div>
 
