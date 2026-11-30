@@ -397,6 +397,30 @@
    "motivo": "hábito universal + utilidad inmediata + autoridad (NASA) + metáfora visual que lo hace evidente + destinatario claro",
    "patron": "una sola METÁFORA visual continua que estructura todo el vídeo (un eje del dibujo = el dato: profundidad = tiempo dormido)",
    "aplicable": "(1) elegir UNA metáfora visual por vídeo y que sea el escenario entero (no 8 escenas sueltas): un eje del dibujo representa el dato; (2) que la metáfora esté en pantalla desde el fotograma 0, aunque se explique después; (3) autoridad concreta (NASA, pilotos) en los primeros 10 s; (4) regla práctica de una frase al final. Dato de negocio: esta cuenta, que vende un curso de vídeos, mete el CTA de venta en la voz DESPUÉS del «envíaselo» (relevante para la decisión de Spyrex). No copiamos: personaje, piscina, subtítulos arriba."
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-30",
+   "aportado_por": "usuario",
+   "cuenta": "detrasdeloobvio1 («Detrás de lo obvio», TikTok; etiqueta AI-generated)",
+   "interacciones": null,
+   "tema": "por qué 8 horas te dejan destruido y 6 como nuevo: ciclos de sueño de ~90 min e inercia del sueño",
+   "gancho": "¿Por qué a veces duermes ocho horas y despiertas destruido y otras duermes seis y te levantas como nuevo?",
+   "gancho_visual": "fotograma 0: un DESPERTADOR enorme sonando a pantalla completa; a los 0,5 s la cámara se aleja a un dormitorio de noche con alguien en la cama y el despertador vibrando; aparece la pastilla «8 horas» y en «como nuevo» la silueta salta de la cama con los brazos arriba («6 horas»)",
+   "gancho_texto_pantalla": "subtítulo palabra a palabra arriba (dicho en gris, actual en blanco; la clave en un recuadro fino); pastillas con cifra grande («8 horas», «6 horas», «90 min»)",
+   "gancho_voz": "¿Por qué a veces duermes ocho horas y despiertas destruido",
+   "palabras_3s": 10,
+   "t_primer_corte": 11.2,
+   "cortes_por_min": 5.6,
+   "palabras_por_s": 2.97,
+   "duracion_s": 63.9,
+   "estructura": "PARADOJA con dos casos tuyos opuestos (8 h destruido / 6 h como nuevo) → la tesis en una frase («no es cuánto duermes, es en qué momento te agarra la alarma») → METÁFORA visual continua (el sueño = montaña rusa que sube y baja cada 90 min, la cama va montada en la onda) → por dentro (cerebro) → analogía cotidiana (el móvil que aún se está encendiendo) → nombre del fenómeno (inercia del sueño, ~30 min) → comparación final de las dos ondas (6 h acaba arriba, 8 h acaba abajo) → conclusión que vuelve a la pregunta → CTA de seguir",
+   "cierre": "«sígueme para el próximo viaje» con botón SEGUIR; NO es bucle",
+   "sonido": "despertador al inicio; efectos suaves",
+   "por_que_engancha": "paradoja que todos hemos vivido (dormir más y estar peor) planteada con dos casos opuestos en la misma frase; la imagen arranca con el objeto del problema (el despertador) a pantalla completa",
+   "motivo": "universal + paradoja + utilidad inmediata + metáfora visual clara (montaña rusa) + analogía cotidiana (móvil encendiéndose)",
+   "patron": "paradoja de dos casos tuyos opuestos resuelta con una metáfora visual continua",
+   "aplicable": "(1) gancho de PARADOJA con dos casos opuestos («8 horas destruido, 6 como nuevo»); (2) objeto del problema a pantalla completa en el fotograma 0 y zoom out (como el reel de la silla); (3) metáfora visual continua (onda/montaña rusa) con el protagonista montado en ella; (4) analogía con el móvil. SEÑAL: es el 2.º reel analizado sobre ciclos de sueño y alarma (con la siesta de chococlis) y el usuario votó «sí» a «¿por qué te despiertas justo antes de la alarma?» → tema del pilar cuerpo con señal fuerte. No copiamos: personaje, montaña rusa literal, subtítulos arriba."
   }
  ],
  "patrones": [
@@ -474,6 +498,13 @@
   },
   {
    "patron": "una sola METÁFORA visual continua que estructura todo el vídeo (un eje del dibujo = el dato)",
+   "fichas": 2,
+   "veces_media": null,
+   "fuente": "reel analizado (usuario)",
+   "nota": "2 reels: siesta (chococlis) y 8 h vs 6 h (detrasdeloobvio1)"
+  },
+  {
+   "patron": "paradoja de dos casos tuyos opuestos resuelta con una metáfora visual continua",
    "fichas": 1,
    "veces_media": null,
    "fuente": "reel analizado (usuario)"
