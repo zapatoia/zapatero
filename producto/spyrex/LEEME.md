@@ -1,6 +1,6 @@
 # Spyrex · empieza aquí
 
-Spyrex convierte una frase en un documental animado vertical (9:16), con voz, subtítulos y efectos de sonido, listo para TikTok, Reels y Shorts.
+Spyrex convierte una frase en un vídeo viral animado (vertical 9:16), con voz, subtítulos y efectos de sonido, listo para TikTok, Reels y Shorts.
 
 ## Qué necesitas
 - Un ordenador con **Mac, Windows o Linux** (8 GB de RAM o más).

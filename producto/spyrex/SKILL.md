@@ -1,9 +1,9 @@
 ---
 name: spyrex
-description: Spyrex · hace documentales animados VERTICALES (9:16, 1080×1920) para TikTok, Instagram Reels y YouTube Shorts, 100 % animados por código, con voz de ElevenLabs sincronizada palabra por palabra, subtítulos, efectos de sonido y final en bucle. Usar cuando el usuario diga «Hazme un vídeo sobre…», «haz un vídeo de…», «quiero un reel/short/TikTok sobre…», «documental animado» o pida un vídeo vertical explicativo sobre cualquier tema.
+description: Spyrex · hace vídeos virales animados VERTICALES (estilo documental explicativo) (9:16, 1080×1920) para TikTok, Instagram Reels y YouTube Shorts, 100 % animados por código, con voz de ElevenLabs sincronizada palabra por palabra, subtítulos, efectos de sonido y final en bucle. Usar cuando el usuario diga «Hazme un vídeo sobre…», «hazme un vídeo viral de…», «haz un vídeo de…», «quiero un reel/short/TikTok sobre…», «documental animado» o pida un vídeo vertical explicativo sobre cualquier tema.
 ---
 
-# Spyrex · documentales animados verticales
+# Spyrex · vídeos virales animados (verticales)
 
 El usuario escribe **«Hazme un vídeo sobre X»** y tú haces el vídeo COMPLETO y lo entregas: idea → guion con fuentes → escenas → prueba
 visual → voz → verificación → render → QA → MP4 abierto. No entregues planes ni partes.
