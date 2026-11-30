@@ -196,7 +196,7 @@
    "nota": 100,
    "ronda": "2026-11-30-auto",
    "publicado": "2026-11-30 14:30 (IG, YT, TikTok)",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   {
    "n": 26,
@@ -208,7 +208,7 @@
    "publicado": "2026-11-30 19:30 (IG, YT, TikTok; programado)",
    "nota": 97,
    "nota_escala": "sobre 130 (rúbrica anterior al 30-nov)",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   }
  ],
  "reserva": [
@@ -239,7 +239,7 @@
    "ronda": "2026-11-28-3ideas",
    "nota_reserva": "30-nov: filtro duro (repite el ángulo «cuenta con tu tiempo» de #19, datos = supuestos). Sería 108/130 si se levantase; revisar cuando #19 tenga datos",
    "voto_usuario": "voto usuario 1-dic: si (toca a los padres; pregunta incomoda que da morbo averiguar)",
-   "pilar": "escala",
+   "pilar": "vida",
    "gancho_elegido_usuario": "¿Cuántas veces más vas a ver a tus padres?",
    "gancho_pantalla": "¿CUÁNTAS VECES MÁS LOS VERÁS?"
   },
@@ -444,7 +444,7 @@
     "https://electronics.howstuffworks.com/record-player.htm"
    ],
    "voto_usuario": "voto usuario 1-dic: meh (interesa pero no es cotidiano; el publico joven no tiene vinilos aunque los conoce)",
-   "pilar": "cotidiano",
+   "pilar": "retirado:cotidiano",
    "gancho_elegido_usuario": "¿Cómo sale música de un trozo de plástico?"
   },
   {

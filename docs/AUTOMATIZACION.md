@@ -86,7 +86,7 @@
      `"siguiente"` para las 12:47, **con su `nota`, `desglose` y `pilar`**. Así las webs y las ~45 ideas no entran en el contexto principal.
    - **Al producir (las dos ejecuciones):** copiar `nota`, `desglose` (con `cena`), `pilar`, `categoria` y `formula` de la idea a `guion.json → "idea_ficha"`
      y a `banco.json → hechas`. Sin eso no se puede comprobar si el generador acierta (revisión de «Cena» prevista el 28-dic).
-   - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar la mejor de la reserva con nota ≥ 90; solo si
+   - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar primero una idea de la reserva **votada «sí» por el usuario** (`voto_usuario` con «: si»; la de su pilar con más `gusto` en `ideas/votos.json`, con el gancho que eligió en `gancho_elegido_usuario`), verificando antes su dato central con 1–2 búsquedas; si no queda ninguna, la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
 2b. **Experimento y reglas (cada ejecución):** `python3 tools/aprendizaje.py experimento <proyecto>` asigna al vídeo su brazo: si es **B**,
    aplicar la variante que imprime (UNA sola variable; todo lo demás igual); si es **A**, vídeo normal. Leer `aprendizaje/reglas.json` y

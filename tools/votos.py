@@ -38,15 +38,27 @@ def fuente_tipo(idea):
     if re.search(r"web|efem[eé]ride|tendencia|reddit|short|temporada|estudio", s): return "web"
     return "propia"
 
+def _palabras(t):
+    t = re.sub(r"\(.*?\)", " ", str(t).lower())
+    return {w for w in re.findall(r"[a-záéíóúñü0-9]+", t) if len(w) > 3}
+
+def parecida(t, otros, umbral=.5):
+    """Misma idea con otro título (p. ej. «¿Cuántos cuadrados VES…» y «…HAY…»): solapamiento de palabras ≥ umbral."""
+    a = _palabras(t)
+    return any(a and (len(a & (o := _palabras(x))) / max(1, min(len(a), len(o)))) >= umbral for x in otros)
+
 def candidatos(d):
     b = leer(BANCO, {}); vistos = {v["titulo"] for v in d["votos"]}
+    pil = {x["id"] for x in leer(RAIZ / "ideas/pilares.json", {}).get("pilares", [])}
+    excluir = list(vistos) + [x.get("titulo", "") for x in b.get("descartadas", []) + b.get("hechas", [])]
     cands = [dict(x) for x in b.get("reserva", []) if x.get("estado") not in ("aparcada", "elegida") and x.get("titulo")]
     if b.get("rondas"):
         for x in b["rondas"][-1].get("elegidas", []):
             if x.get("titulo"): cands.append(dict(x))
     out, usados = [], set()
     for c in cands:
-        if c["titulo"] in vistos or c["titulo"] in usados: continue
+        if c["titulo"] in vistos or c["titulo"] in usados or parecida(c["titulo"], excluir): continue
+        if c.get("pilar") and pil and c["pilar"] not in pil: continue          # pilar retirado
         usados.add(c["titulo"]); c["fuente"] = fuente_tipo(c); c["puntos"] = c.get("puntos") or 0; out.append(c)
     return out
 

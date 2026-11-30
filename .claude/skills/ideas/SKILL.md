@@ -113,7 +113,7 @@ Para los **10 Reels de competidores con más «veces su media»** (sin promocion
   `tools/mantenimiento.py`: n y suma de «veces su media»), para que la memoria de qué funciona no se pierda nunca. La biblioteca crece ronda a ronda: es la memoria de **por qué** funciona en tu nicho.
 
 ## Fase 2 · Generar ~45 ideas DENTRO DE LOS PILARES (simplificado el 1-dic: menos cantidad, más crítica, menos uso)
-**Cada idea lleva `pilar` (id de `ideas/pilares.json`).** Una idea que no encaja en ningún pilar NO se genera (excepción: como mucho 1 por ronda marcada `pilar: "explorar"`, que solo puede ir a la reserva o a una votación, nunca a las elegidas). Repartir las ideas entre los 4 pilares (≥ 8 por pilar) para que haya variedad.
+**Las ideas votadas «sí» por el usuario que sigan en la reserva (`voto_usuario` con «: si») entran SIEMPRE como candidatas** (con el gancho que eligió, `gancho_elegido_usuario`), cuentan dentro de las ~45 y solo caen si un dato no se puede verificar. **Cada idea lleva `pilar` (id de `ideas/pilares.json`).** Una idea que no encaja en ningún pilar NO se genera (excepción: como mucho 1 por ronda marcada `pilar: "explorar"`, que solo puede ir a la reserva o a una votación, nunca a las elegidas). Repartir las ideas entre los 4 pilares (≥ 8 por pilar) para que haya variedad.
 Mezclar señales con fórmulas probadas. **Cada idea nace como MINI CONCEPTO** (no solo título): `gancho · situación · estructura (3–5 pasos)
 · giro final · patrón de éxito de la biblioteca en el que se apoya · categoría · señal`. Inspirarse en los **patrones** (el porqué), no en el tema
 del Reel: de «situación cotidiana frustrante con culpable inesperado» pueden salir ideas nuevas propias (la cola del súper más lenta…).
@@ -146,10 +146,10 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 |---|---|
 | Gancho en 3 s (¿te para el dedo? ¿hay acción o pregunta que te toca a ti?) | ×3 |
 | **Concepto completo**: la estructura mantiene hasta el final y el giro sorprende (se puntúa el concepto entero, no el título) | **×2** |
-| **Patrón de éxito**: se apoya en un patrón de la biblioteca con buen «veces su media». Las fichas que **aporta el usuario** (`fuente: "reel analizado"`, elegidas a mano) valen **4** aunque no tengan cifras (5 si las tienen) | **×2** |
+| **Patrón de éxito**: se apoya en un patrón de la biblioteca con buen «veces su media». Las fichas que **aporta el usuario** (`fuente: "reel analizado"`, elegidas a mano) valen **4** aunque no tengan cifras (5 si las tienen) | **×1** (antes ×2; 1-dic) |
 | Hueco de curiosidad (necesitas saber la respuesta) | ×2 |
 | Universal (le pasa / le importa a casi todo el mundo) | ×2 |
-| **Señal de competidores de Instagram** (el mayor de «veces su media» y «veces su velocidad»; EN RACHA = 5; aplicar la ROBUSTEZ de la Fase 1: un Reel suelto = máx. 3) | **×2** (antes ×3) |
+| **Señal de competidores de Instagram/YouTube** (el mayor de «veces su media» y «veces su velocidad»; EN RACHA = 5; aplicar la ROBUSTEZ de la Fase 1: un Reel suelto = máx. 3) | **×1** (antes ×2; 1-dic: las ideas de competidor eran las que peor votaba el usuario) |
 | **Cena (30-nov): ¿se lo contarías a alguien cenando? ¿te hace decir «no tenía ni idea» / «¿en serio?»?** Es el criterio de CHISPA: lo cumplen o no, sin medias tintas (5 = lo cuentas seguro; 3 = «vale, curioso»; 1 = ya lo sabía o da igual). Guardar en `desglose` con la clave `cena` | **×3** |
 | Otra señal externa (web, efeméride, tendencia de la semana) | ×1 |
 | Encaje con lo que funciona en TU canal (categoría/fórmula con buen rendimiento) | ×2 |
@@ -157,8 +157,9 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | Giro o remate final (cierre que vuelve al gancho) | ×1 |
 | Datos sólidos y fáciles (2–3 cifras con fuente) | ×1 |
 | **Compartible**: ¿a QUIÉN se lo mandarías? («pásaselo al que siempre va pegado»): destinatario claro y gracioso = 5 (los compartidos son lo que más alcance da; 29-nov) | **×3** |
-| **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×2** |
-Máximo 140. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 10**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
+| **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×1** (antes ×2) |
+| **TU GUSTO (1-dic):** se puntúa con `ideas/votos.json` y `ideas/pilares.json`, nunca a ojo: 5 = la idea es un «sí» del usuario (`voto_usuario`) o casi igual a uno, o cumple de lleno ≥ 2 reglas suyas y su pilar tiene `gusto` ≥ 0,75; 4 = encaja en un pilar con `gusto` ≥ 0,6 y no choca con nada; 3 = encaja en un pilar sin más; 2 = se parece a un «meh» o roza un motivo «no»; 1 = se parece a un «no» o choca con una regla (y entonces ya debería haber caído en la Fase 3). Guardar en `desglose` con la clave `gusto` | **×3** |
+Máximo 140 (1-dic: «Tu gusto» ×3 entra y competidores, patrón y arbitraje bajan a ×1; el total no cambia). Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 10**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
 
 ## Fase 5 · Investigación del top 10
 Por cada una: 1–2 WebSearch para confirmar que el dato central es cierto y tiene fuente (si no, fuera); 3 ganchos alternativos (pregunta,
@@ -178,8 +179,7 @@ y la respuesta en la ronda (`abogado`).
 **Elección final con el modelo principal (usuario, 30-nov).** Si la ronda la hace un subagente (tarea diaria), el subagente devuelve las **5 mejores** (no las 2), cada una con ficha,
 desglose y fuentes; **las N finales las decide el agente principal** (el modelo más potente), releyendo las fichas con el test de la cena, la variedad, los vetos y el
 `gusto`. Es la fase que decide la calidad y cuesta poco uso (5 fichas). Si no hay margen de uso, se toman las 2 mejores del subagente que pasen la regla de chispa.
-Las N de más puntuación que sobrevivan al abogado del diablo, con estas condiciones: **todas dentro de un pilar** y nunca dos del mismo pilar seguidas; nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; al menos la
-mitad respaldadas por competidores de Instagram y 1 por lo que mejor funciona en el canal; alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
+Las N de más puntuación que sobrevivan al abogado del diablo, con estas condiciones: **todas dentro de un pilar** y nunca dos del mismo pilar seguidas; nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; competidores y canal ya NO obligan (1-dic: pesan menos que tu gusto); alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
 Orden del lote = orden de publicación: la más fuerte primero.
 **GANCHO PROVOCADOR / DOBLE SENTIDO (usuario, 29-nov; RECURSO OCASIONAL, NO REGLA):** una frase que parece vulgar, políticamente incorrecta
 o graciosa y enseguida gira a algo útil o serio («Tócate los huevos una vez al mes, porque te puede salvar la vida»). Usarlo solo cuando el

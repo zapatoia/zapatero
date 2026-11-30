@@ -16,7 +16,7 @@
    "fuente": "competidor",
    "puntos": 108,
    "gancho_pantalla": "¿7×8 CON LOS DEDOS?",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   "¿Es malo posponer la alarma? Lo que midieron en un laboratorio": {
    "categoria": "?",
@@ -32,7 +32,7 @@
    "fuente": "competidor",
    "puntos": 100,
    "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   "Te caes de un avión sin paracaídas: ¿qué haces?": {
    "categoria": "qué pasaría si",
@@ -232,7 +232,7 @@
    "escena": "Un calendario de diciembre con la hora del atardecer subiendo y bajando.",
    "giro": "El atardecer más temprano cae hacia el 7–10 de diciembre (Madrid ≈ 17:48); el amanecer más tardío llega en enero. (Ventana: publicar antes del 9-dic.)",
    "pasalo": "al que dice que el 21 ya anochece antes",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   "El agujero en tu mano": {
    "categoria": "pruebalo_tu_ahora",
@@ -371,7 +371,7 @@
    "escena": null,
    "giro": "Toda la canción es un único surco ondulado: la aguja vibra, un imán lo convierte en electricidad y suena la orquesta entera.",
    "pasalo": null,
-   "pilar": "cotidiano",
+   "pilar": "retirado:cotidiano",
    "ganchos": [
     {
      "tipo": "afirmación",
@@ -406,7 +406,7 @@
    "escena": null,
    "giro": "Su inventor murió sin oír la palabra «zipper», que salió de unas botas de goma de 1923.",
    "pasalo": null,
-   "pilar": "cotidiano",
+   "pilar": "retirado:cotidiano",
    "ganchos": [
     {
      "tipo": "afirmación",
@@ -502,7 +502,7 @@
    "escena": null,
    "giro": "Si ya no vives con ellos y los ves unas pocas veces al año, el número que queda cabe en una pantalla. Pásaselo a tu madre.",
    "pasalo": null,
-   "pilar": "escala",
+   "pilar": "vida",
    "ganchos": [
     {
      "tipo": "pregunta",
@@ -620,7 +620,7 @@
    "fuente": "competidor",
    "puntos": 108,
    "gancho_pantalla": "¿7×8 CON LOS DEDOS?",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -644,7 +644,7 @@
    "fuente": "competidor",
    "puntos": 100,
    "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -912,7 +912,7 @@
    "escena": "Un calendario de diciembre con la hora del atardecer subiendo y bajando.",
    "giro": "El atardecer más temprano cae hacia el 7–10 de diciembre (Madrid ≈ 17:48); el amanecer más tardío llega en enero. (Ventana: publicar antes del 9-dic.)",
    "pasalo": "al que dice que el 21 ya anochece antes",
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -1040,7 +1040,7 @@
    "escena": null,
    "giro": "Si ya no vives con ellos y los ves unas pocas veces al año, el número que queda cabe en una pantalla. Pásaselo a tu madre.",
    "pasalo": null,
-   "pilar": "escala"
+   "pilar": "vida"
   },
   {
    "fecha": "2026-11-30",
@@ -1104,7 +1104,7 @@
    "escena": null,
    "giro": "Toda la canción es un único surco ondulado: la aguja vibra, un imán lo convierte en electricidad y suena la orquesta entera.",
    "pasalo": null,
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -1120,7 +1120,7 @@
    "escena": null,
    "giro": "Su inventor murió sin oír la palabra «zipper», que salió de unas botas de goma de 1923.",
    "pasalo": null,
-   "pilar": "cotidiano"
+   "pilar": "retirado:cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -1192,7 +1192,7 @@
     "gusto": 0.42,
     "mult": 0.95
    },
-   "cotidiano": {
+   "retirado:cotidiano": {
     "n": 5,
     "gusto": 0.1,
     "mult": 0.76
@@ -1203,9 +1203,9 @@
     "mult": 1.18
    },
    "escala": {
-    "n": 10,
-    "gusto": 0.85,
-    "mult": 1.21
+    "n": 9,
+    "gusto": 0.83,
+    "mult": 1.2
    }
   },
   "rubrica": {
