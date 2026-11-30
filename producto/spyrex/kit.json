@@ -1,0 +1,18 @@
+{
+ "slug": "spyrex",
+ "nombre": "Spyrex",
+ "version": "1.0",
+ "python": "3.12",
+ "blender": false,
+ "playwright": false,
+ "voz": "eleven",
+ "voces": 1,
+ "whisper": true,
+ "prueba": {
+  "copia": "ejemplos/paralisis-sueno",
+  "comandos": [
+   ["motor/variantes/vertical/motor.py", "{P}", "prueba", "0", "3", "12", "24"]
+  ],
+  "sale": "revision/prueba.jpg"
+ }
+}

@@ -1,0 +1,18 @@
+SPYREX · LICENCIA DE USO
+
+Gracias por comprar Spyrex.
+
+1. Puedes instalar y usar Spyrex en tus propios ordenadores para crear todos los vídeos que quieras.
+2. Los vídeos que crees con Spyrex son tuyos: puedes publicarlos, monetizarlos y usarlos en proyectos de clientes.
+3. No puedes revender, compartir, regalar ni publicar el kit (ni sus archivos, ni partes de su código, ni sus efectos de sonido sueltos).
+   Cada persona que quiera usarlo necesita su propia copia.
+4. Spyrex se entrega «tal cual». Necesita servicios de terceros que se pagan aparte y tienen sus propias condiciones: Claude (Anthropic)
+   y ElevenLabs. Para usar la voz con fines comerciales, revisa que tu plan de ElevenLabs lo permite.
+5. Eres responsable del contenido de tus vídeos: comprueba los datos, respeta derechos de imagen, marcas y la normativa de cada red.
+
+Componentes de terceros incluidos (con sus propias licencias, que se respetan):
+- Fuentes tipográficas (Inter, Instrument Serif, Figtree, Montserrat, Barlow Condensed, IBM Plex Mono, JetBrains Mono):
+  SIL Open Font License 1.1. El texto de cada licencia está en motor/nucleo/fuentes/<fuente>/OFL.txt.
+- Datos de países (motor/variantes/documental/vendor/countries-50m.json): Natural Earth (dominio público) vía world-atlas (licencia ISC).
+
+Claude es una marca de Anthropic. ElevenLabs es una marca de ElevenLabs. Spyrex es un producto independiente y no está afiliado a ninguna de las dos.
