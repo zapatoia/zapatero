@@ -1,0 +1,272 @@
+{
+ "video": "/home/user/zapatero/documentales/25-calendario-2037/final/25-calendario-2037.mp4",
+ "duracion_s": 54.3,
+ "nivel": {
+  "lufs": -14.2,
+  "dbtp": -1.2,
+  "ok": true
+ },
+ "zona_segura": {
+  "pct_muestras": {
+   "arriba": 30.0,
+   "abajo": 1.8,
+   "derecha": 54.4
+  },
+  "tramo_s": {
+   "arriba": 16.25,
+   "abajo": 0.5,
+   "derecha": 17.0
+  },
+  "ok": false
+ },
+ "contenido": {
+  "hallazgos": [],
+  "ok": true
+ },
+ "voz_cuadro_0": {
+  "onset_s": 0.304,
+  "pico_cuadro0_db": -180.0,
+  "primera_palabra_s": 0.3,
+  "video_cuadro0_rms_db": -131.0,
+  "margen_s": 0.3,
+  "ok": true
+ },
+ "pausas": {
+  "pausa_max_s": 0.395,
+  "hueco_entre_marcas_s": 0.34,
+  "fin_voz_s": 54.177,
+  "cierre_s": 0.12,
+  "ok": true
+ },
+ "palabras_completas": {
+  "n": 21,
+  "peor": {
+   "w": "viejos.",
+   "t": 52.003,
+   "caida_db": 50.5,
+   "desde_db": -9.0
+  },
+  "malas": [
+   {
+    "w": "encaja:",
+    "t": 12.029,
+    "caida_db": 27.6,
+    "desde_db": -39.2
+   },
+   {
+    "w": "viejos.",
+    "t": 52.003,
+    "caida_db": 50.5,
+    "desde_db": -9.0
+   },
+   {
+    "w": "pregunta",
+    "t": 54.117,
+    "caida_db": 25.7,
+    "desde_db": -23.8
+   }
+  ],
+  "detalle": [
+   {
+    "w": "año?",
+    "t": 3.186,
+    "caida_db": 2.7,
+    "desde_db": -7.4
+   },
+   {
+    "w": "día.",
+    "t": 7.232,
+    "caida_db": 2.4,
+    "desde_db": -29.4
+   },
+   {
+    "w": "jueves,",
+    "t": 9.951,
+    "caida_db": 3.4,
+    "desde_db": -36.3
+   },
+   {
+    "w": "encaja:",
+    "t": 12.029,
+    "caida_db": 27.6,
+    "desde_db": -39.2
+   },
+   {
+    "w": "Navidad.",
+    "t": 14.768,
+    "caida_db": 0.0,
+    "desde_db": -74.1
+   },
+   {
+    "w": "esto?",
+    "t": 15.896,
+    "caida_db": 15.4,
+    "desde_db": -22.8
+   },
+   {
+    "w": "días.",
+    "t": 19.222,
+    "caida_db": 14.4,
+    "desde_db": -23.4
+   },
+   {
+    "w": "justas...",
+    "t": 21.753,
+    "caida_db": 5.1,
+    "desde_db": -19.0
+   },
+   {
+    "w": "sobra.",
+    "t": 22.758,
+    "caida_db": 0.0,
+    "desde_db": -52.7
+   },
+   {
+    "w": "calendario:",
+    "t": 25.548,
+    "caida_db": 4.0,
+    "desde_db": -38.9
+   },
+   {
+    "w": "tarde.",
+    "t": 27.991,
+    "caida_db": 9.5,
+    "desde_db": -40.0
+   },
+   {
+    "w": "dos.",
+    "t": 30.968,
+    "caida_db": 0.0,
+    "desde_db": -74.3
+   },
+   {
+    "w": "repetirse.",
+    "t": 35.124,
+    "caida_db": 6.3,
+    "desde_db": -17.8
+   },
+   {
+    "w": "11.",
+    "t": 38.798,
+    "caida_db": 0.0,
+    "desde_db": -74.2
+   },
+   {
+    "w": "mejor:",
+    "t": 39.934,
+    "caida_db": 3.2,
+    "desde_db": -9.4
+   },
+   {
+    "w": "abril.",
+    "t": 45.293,
+    "caida_db": 6.5,
+    "desde_db": -17.2
+   },
+   {
+    "w": "2021?",
+    "t": 46.888,
+    "caida_db": 12.1,
+    "desde_db": -13.6
+   },
+   {
+    "w": "Guárdalo:",
+    "t": 47.655,
+    "caida_db": 20.6,
+    "desde_db": -39.3
+   },
+   {
+    "w": "2027.",
+    "t": 49.588,
+    "caida_db": 0.0,
+    "desde_db": -48.6
+   },
+   {
+    "w": "viejos.",
+    "t": 52.003,
+    "caida_db": 50.5,
+    "desde_db": -9.0
+   },
+   {
+    "w": "pregunta",
+    "t": 54.117,
+    "caida_db": 25.7,
+    "desde_db": -23.8
+   }
+  ],
+  "ok": false
+ },
+ "literal_final": {
+  "ok": false,
+  "fallas": [
+   "distinta «esos» por «eso»"
+  ],
+  "motivos": [
+   "«días.» dura 0.78 s (0.47 s con voz)",
+   "«un» prob 0.45"
+  ],
+  "aceptadas": [
+   [
+    [
+     "¿Por"
+    ],
+    [
+     "¿Por"
+    ],
+    "marca de 0.82 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Ese"
+    ],
+    [
+     "Ese"
+    ],
+    "marca de 0.62 s pero 0.20 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "hay"
+    ],
+    [
+     "hay"
+    ],
+    "marca de 0.50 s pero 0.14 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "once."
+    ],
+    [
+     "once."
+    ],
+    "marca de 0.48 s pero 0.26 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Así"
+    ],
+    [
+     "Así"
+    ],
+    "marca de 0.46 s pero 0.21 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "¿Por"
+    ],
+    [
+     "¿Por"
+    ],
+    "marca de 0.82 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
+   ]
+  ],
+  "aceptada": "medido en voz.wav (19,20–19,70 s, energía >4 kHz cada 20 ms): E-s-o-s-o-n con UNA sola /s/ de 80 ms entre «eso» y «son» → se dice «Eso son» (Whisper oye «Esos son» por el enlace de las dos s). «días.» 0,47 s de voz al final de frase sin vocal estirada; «un» con prob. 0,45 sí aparece en la transcripción literal en todas sus posiciones."
+ },
+ "transitorios": {
+  "n": 0,
+  "t": [],
+  "ok": true
+ },
+ "ok": false
+}

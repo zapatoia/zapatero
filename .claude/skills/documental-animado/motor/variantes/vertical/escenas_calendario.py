@@ -142,7 +142,7 @@ def instalar(V, G):
         c.drawLine(x - r, y - r, x + r, y + r, trazo(col, r * .3, a)); c.drawLine(x + r, y - r, x - r, y + r, trazo(col, r * .3, a))
 
     # ---------------------------------------------------------------- escenas
-    P0 = (900, 1240)                    # palma de la mano en el fotograma 0 (y al acabar el cierre)
+    P0 = (830, 1240)                    # palma de la mano en el fotograma 0 (y al acabar el cierre)
     PG = (CX + 240, 1030)               # esquina de abajo a la derecha del calendario
 
     def e_pared(self, c, e, t, S):

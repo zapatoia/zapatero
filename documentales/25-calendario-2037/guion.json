@@ -170,11 +170,11 @@
      2027
     ],
     "a_word": "2021",
-    "b_word": "2027",
-    "dia_word": "2027",
+    "b_word": "sirve",
+    "dia_word": "sirve",
     "encaja_word": "2027",
-    "dia_retraso": 0.5,
-    "encaja_retraso": 0.9,
+    "dia_retraso": 0.3,
+    "encaja_retraso": 0.1,
     "transicion": "mask"
    }
   },
