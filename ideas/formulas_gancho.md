@@ -1,6 +1,6 @@
 # Fórmulas de gancho (catálogo en español para vídeos sin cara)
 
-> Estado: **BORRADOR, NO ACTIVO** (30-nov-2026). Ningún skill ni tarea lo lee todavía. Se activará solo si el usuario lo aprueba (ver «Cómo se usaría»).
+> Estado: **ACTIVO desde el 30-nov-2026** (aprobado por el usuario). Lo leen `/ideas`, `/lote` y la tarea diaria según «Cómo se usa».
 > Origen de la idea: el catálogo de 26 fórmulas de [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) (licencia MIT).
 > Aquí NO se copia su texto: se han elegido y reescrito 10 fórmulas que encajan con nuestros vídeos (curiosidades, sin cara, 45–90 s) con ejemplos de nuestros propios vídeos.
 
@@ -30,12 +30,8 @@
 
 > Nota sobre ids: F3b es una variante de F3 (mito). Si se activa, renumerar de F1 a F10.
 
-## Cómo se usaría (propuesta, **no aplicada**)
-- **Experimento `gancho_tipo`** (ya activo: A = pregunta directa, B = situación en 2.ª persona): el brazo B pasaría a ser «una fórmula de este catálogo que no sea la pregunta directa», y cada `guion.json` guardaría `"formula_gancho": "F4"` para que `tools/aprendizaje.py` pueda comparar **por fórmula** cuando haya datos (ya hay muestras pequeñas: con pocos vídeos solo orienta).
-- **`/ideas`**: al proponer cada idea, sugerir 2 ganchos de formulas distintas y quedarse con el que mejor encaje (sin puntuador numérico: no discrimina bien).
-- Las 4 reglas de arriba (1–4) ya las cumple el kit; la 5 y la 6 se comprueban a mano al revisar el guion.
-- Coste en uso de Claude: añade ≈ 1 página de instrucciones por ejecución. Se puede dejar fuera de la tarea diaria y usarla solo cuando el usuario pida ganchos nuevos.
-
-## Pendiente de decisión del usuario
-1. ¿Activar el cambio del experimento (brazo B por fórmulas + campo `formula_gancho`)?
-2. ¿Usar el catálogo en `/ideas` y en la tarea diaria, o solo a petición?
+## Cómo se usa (aplicado el 30-nov)
+- **Experimento nuevo `gancho_formula`**, en la cola justo DESPUÉS del activo `gancho_tipo` (que sigue su curso intacto con sus 4 vídeos por brazo; no se mezclan). A = pregunta directa; B = una fórmula de este catálogo (no la pregunta directa). Cada vídeo B guarda `"formula_gancho": "F#"` en su `guion.json` y `tools/aprendizaje.py registrar` lo copia a `aprendizaje/videos.json`, para comparar por fórmula cuando haya datos (con pocos vídeos solo orienta).
+- **`/ideas`**: propone para cada idea el gancho de la fórmula que mejor encaje; si el vídeo tiene brazo asignado, manda el brazo.
+- Coste: ≈ 1 página de lectura por ejecución. Si hace falta ahorrar uso, se puede dejar de leer en la tarea diaria y usar el catálogo solo a petición.
+- No toca nada del estilo, la voz, la portada, el bucle ni la distribución.

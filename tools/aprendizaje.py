@@ -58,6 +58,8 @@ EXP_MEJORA = .10        # mejora mínima para adoptar la variante B
 CATALOGO = [
     dict(id="gancho_tipo", area="gancho", objetivo="salto_3s", desc="Tipo de gancho de la 1.ª frase",
          A="pregunta directa («¿Por qué…?»)", B="situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"),
+    dict(id="gancho_formula", area="gancho", objetivo="salto_3s", desc="Fórmula del gancho (catálogo ideas/formulas_gancho.md)",
+         A="pregunta directa («¿Por qué…?»)", B="UNA fórmula del catálogo ideas/formulas_gancho.md que no sea la pregunta directa (la que mejor encaje con la idea); apuntar formula_gancho en guion.json"),
     dict(id="ritmo_visual", area="visual", objetivo="retencion", desc="Ritmo de cambios de escena",
          A="una escena nueva cada ~8–10 s", B="una escena nueva cada ~4–5 s (más escenas cortas, mismas piezas)"),
     dict(id="duracion", area="duracion", objetivo="retencion", desc="Duración del vídeo",
@@ -145,6 +147,7 @@ def registrar(proy, pubs_extra):
              tramo=tramo(dur) if dur else None,
              gancho_texto=lineas[0]["texto"] if lineas else "", gancho_tipo=tipo_gancho(lineas[0]["texto"]) if lineas else None,
              gancho_pantalla=g.get("gancho_pantalla"),
+             formula_gancho=g.get("formula_gancho"),
              idea=dict(nota=idea.get("nota") or idea.get("puntuacion"), categoria=idea.get("categoria"), formula=idea.get("formula"),
                        desglose=idea.get("desglose")),
              visual=dict(kit=vis.get("kit", "kit1"), protagonista=vis.get("protagonista"), estructura=vis.get("estructura"),

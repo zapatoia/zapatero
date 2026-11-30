@@ -14,6 +14,14 @@
    }
   },
   {
+   "id": "gancho_formula",
+   "area": "gancho",
+   "objetivo": "salto_3s",
+   "desc": "Fórmula del gancho (catálogo ideas/formulas_gancho.md)",
+   "A": "pregunta directa («¿Por qué…?»)",
+   "B": "UNA fórmula del catálogo ideas/formulas_gancho.md que no sea la pregunta directa (la que mejor encaje con la idea); apuntar formula_gancho en guion.json"
+  },
+  {
    "id": "ritmo_visual",
    "area": "visual",
    "objetivo": "retencion",

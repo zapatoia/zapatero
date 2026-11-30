@@ -87,6 +87,7 @@
 2b. **Experimento y reglas (cada ejecución):** `python3 tools/aprendizaje.py experimento <proyecto>` asigna al vídeo su brazo: si es **B**,
    aplicar la variante que imprime (UNA sola variable; todo lo demás igual); si es **A**, vídeo normal. Leer `aprendizaje/reglas.json` y
    aplicar las reglas aprendidas (son pocas y concretas). Apuntar en `guion.json` → `"experimento"` el brazo asignado.
+   **Si el experimento es `gancho_formula` y el brazo es B:** elegir UNA fórmula de `ideas/formulas_gancho.md` (la que mejor encaje con la idea, que no sea la pregunta directa) y apuntar `"formula_gancho": "F#"` en `guion.json`. Si es A, pregunta directa y sin `formula_gancho`. Mientras el activo sea `gancho_tipo` no se usan fórmulas para forzar el gancho (no mezclar experimentos).
 3. **Producción (1 vídeo, pipeline completo, misma calidad):** duración 45 s–1:30 según la idea.
    - **Final en bucle + compartir, SIN outro** (usuario, 29-nov): penúltima línea «Pásaselo a…» ligada al tema; última línea incompleta que se
      completa con la primera (la voz de esa última frase se regraba sola para que ENLACE con el gancho: lo hace `voz_eleven.py`);

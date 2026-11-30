@@ -23,6 +23,7 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
 - Leer `ideas/banco.json` (reserva, descartadas, vetos) y `documental-animado/SKILL.md` §7 (tono: pocas cifras, conceptos animados, gancho
   con acción, nada político salvo petición, explicaciones para un niño de 12 años).
 - Fecha de publicación prevista (siguientes huecos en `calendario.json`): efemérides y temporada de ESA semana.
+- **Ganchos:** al escribir el gancho de cada idea, mirar `ideas/formulas_gancho.md` y proponer el que mejor encaje (sin forzarlo: la pregunta directa sigue valiendo). Si el vídeo tiene un experimento de gancho asignado, manda el brazo asignado.
 
 ## Fase 1 · Señales (se piden de nuevo en cada ronda)
 1. **Competidores de Instagram (Metricool) — LA FUENTE PRINCIPAL (decisión del usuario).** Últimos 30 días, por tramos de 3–4 días porque
