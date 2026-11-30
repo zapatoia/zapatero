@@ -15,23 +15,19 @@ Objetivo: que un Claude **sin ningún contexto** pueda continuar el trabajo leye
    - Informes de `build/<id>/report.json`, `qa.md`, `sfx_report.md` si existen (copiar lo relevante a `docs/<id>-vK/`).
    - Repasar la conversación de esta sesión: peticiones del usuario en orden, qué se hizo, qué falló y por qué, qué quedó pendiente, qué decisiones dejó abiertas el usuario.
 
-2. **Actualizar `docs/PIPELINE_STATE.md`** (reescribir las secciones que hayan cambiado; nunca borrar historial). Debe contener siempre estas secciones, con este orden:
-   1. Cómo usar este documento (leerlo al empezar; mantenerlo al día con /save-session)
-   2. Objetivo y filosofía (minimalismo, calidad ante todo, 100 % original)
-   3. Estado en una frase + siguiente paso exacto
-   4. Estilo visual actual (resumen de `documental-animado/SKILL.md` §7 + decisiones clave)
-   5. Narrador fijo (diseño completo, rig, bocas, expresiones, poses, dónde está definido, cómo se bloquea)
-   6. Otros personajes y escenarios
-   7. Arquitectura del pipeline (archivos, comandos, motor de render y por qué)
-   8. Voz (voice_id, modelo, ajustes, coste, caché)
-   9. Reglas: guion, sonido, cámara, textos, físicas/contactos, revisión antes de entregar
-   10. Historial de cambios pedidos por el usuario (en orden, con motivo; bugs incluidos)
-   11. Vídeos producidos (ruta, versión, commit, duración, tiempo de render, estado)
-   12. Versiones aprobadas (tags de git) y contenido
-   13. Problemas conocidos
-   14. Pendiente y siguiente paso exacto
-   15. Decisiones que debe tomar el usuario
-   16. Índice de sesiones (enlaces a docs/sessions/)
+2. **Actualizar `docs/PIPELINE_STATE.md`** — SOLO EL ESTADO VIGENTE (aligerado el 1-dic con permiso del usuario: pesaba 97 KB; objetivo ≤ 15 KB).
+   Reescribir las secciones que hayan cambiado. Lo que deje de ser vigente NO se borra: se MUEVE (literal) al final de
+   `docs/archivo/PIPELINE_STATE-historial-hasta-2026-12-01.md` (o a un archivo de historial nuevo con fecha si ese pasa de 150 KB). Secciones, en este orden:
+   1. Cómo usar este documento
+   2. Qué es el proyecto (formato, voz, bucle, portada, lo descartado)
+   3. Estado en una frase + siguiente paso exacto (automatización, últimos vídeos, cola del usuario)
+   4. Piezas del sistema (tabla: dónde está cada cosa)
+   5. Generador de ideas (pilares, rúbrica, ronda, votos)
+   6. Entorno (red permitida, claves, saldo, visibilidad del repo)
+   7. Arreglos recientes (para no repetirlos; los de > 2 semanas, al historial)
+   15. Decisiones que debe tomar el usuario (incluye «Recordar al usuario», que lee `/resume-session`)
+   16. Índice de sesiones (enlaces a docs/sessions/ y líneas de la tarea automática)
+   El detalle de vídeos, versiones y cambios pedidos vive en `docs/sessions/` y `docs/automatizacion/`; aquí solo lo que hace falta para trabajar hoy.
    Escribir en español, con datos concretos (rutas, comandos, números). Sin relleno.
 
 3. **Crear `docs/sessions/AAAA-MM-DD-NN.md`** (fecha de hoy; NN = siguiente número del día, empezando en 01) con: qué pidió el usuario, qué se hizo, qué falló (y cómo se resolvió o no), qué queda, commits de la sesión.

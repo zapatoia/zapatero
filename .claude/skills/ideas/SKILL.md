@@ -162,7 +162,7 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 Máximo 140 (1-dic: «Tu gusto» ×3 entra y competidores, patrón y arbitraje bajan a ×1; el total no cambia). Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 10**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
 
 ## Fase 5 · Investigación del top 10
-Por cada una: 1–2 WebSearch para confirmar que el dato central es cierto y tiene fuente (si no, fuera); 3 ganchos alternativos (pregunta,
+Por cada una: 1–2 WebSearch para confirmar que el dato central es cierto y tiene fuente (si no, fuera); **y ABRIR la fuente cuando sea de las webs permitidas en la red (1-dic): es.wikipedia.org, en.wikipedia.org, www.ine.es (siempre con «www.»), pubmed.ncbi.nlm.nih.gov, www.nasa.gov, www.who.int** (`curl -sL <url>` o WebFetch) y comprobar la cifra en el texto, no solo en el extracto del buscador; 3 ganchos alternativos (pregunta,
 afirmación, acción) y elegir el mejor; esqueleto en 5 tiempos (gancho → contexto → 2–3 «razones»/pasos → giro → cierre que vuelve al gancho);
 escena de gancho con acción concreta («la mano estampa…», «el mundo se da la vuelta…»); destinatario del «Pásaselo a…»; riesgos; **duración propuesta** (45–60 / 60–75 / 75–90 s según lo que dé la idea, sin rellenar).
 Repuntuar con lo aprendido.

@@ -190,6 +190,14 @@ Corrige y vuelve a revisar hasta que todo pase.
      fotograma 0 va sin subtítulo). Es igual en todos los vídeos: solo cambian el título y el dibujo. Título ≤ 6 palabras con gancho
      («¿POR QUÉ TE TIEMBLA EL OJO?»). **La primera escena deja su objeto o personaje principal por debajo de y≈560** (la placa ocupa
      y≈330–520) y bien visible en el recorte 3:4 del perfil (y 240–1680). Al distribuir, `portada_ms: 0`. Comprobar con `prueba 0`.
+  5b. **GANCHO VISUAL (usuario, 1-dic; OBLIGATORIO, sin cambiar el estilo):** en los vídeos 25 y 26 el objeto del arranque ocupaba ~1/3 del ancho
+     y no pasaba nada en el primer segundo (libreta con lápiz, calendario con mano). Los 3 primeros segundos cumplen las 3 cosas:
+     (a) **GRANDE:** el objeto o personaje del gancho ocupa **≥ 60 % del ancho** (≥ 650 px de 1080) entre y≈560 y la franja de texto; nada de objeto
+     pequeño con fondo vacío alrededor. (b) **ACCIÓN en el 1.er segundo:** algo cambia de forma visible antes de 1,0 s (choca, se rompe, cae, se
+     enciende, la cámara entra, una cifra se dispara), no solo un vaivén o una mano que saluda. (c) **Se entiende sin leer:** con el sonido quitado
+     y sin subtítulos, la imagen ya plantea la pregunta (p. ej. tripas que suenan → barriga que vibra y la cámara entra dentro).
+     Comprobar SIEMPRE con `PY motor.py <proy> prueba 0 1 2.5` (revision/prueba.jpg) a tamaño real y anotar en `qa.json → aceptadas` «gancho_visual: ancho X px,
+     acción en t=…». Si no cumple, se corrige antes del render final (como un fallo de QA).
   6. La entrega es `final/<proyecto>.mp4` (ya no hay `-v2`). **La primera palabra empieza a 0,30 s exactos** (lo hace `voz_eleven.py` solo; `"margen_inicio"` lo cambia): Instagram y TikTok se
      comen las primeras centésimas de audio y sin margen se perdía la primera letra («Te» → «e», 29-nov). La imagen se mueve desde el fotograma 0; el `gancho_pantalla` sigue apareciendo en el fotograma 0.
 **Del usuario (27 nov 2026)**

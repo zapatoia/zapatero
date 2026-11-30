@@ -91,6 +91,9 @@
      y a `banco.json → hechas`. Sin eso no se puede comprobar si el generador acierta (revisión de «Cena» prevista el 28-dic).
    - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar primero una idea de la reserva **votada «sí» por el usuario** (`voto_usuario` con «: si»; la de su pilar con más `gusto` en `ideas/votos.json`, con el gancho que eligió en `gancho_elegido_usuario`), verificando antes su dato central con 1–2 búsquedas; si no queda ninguna, la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
+2a. **Verificar los datos ABRIENDO la fuente (1-dic):** antes de escribir el guion, cada cifra que se diga en voz se comprueba en el texto de la fuente,
+   no en el extracto del buscador. Webs permitidas en la red: es/en.wikipedia.org, www.ine.es (con «www.»), pubmed.ncbi.nlm.nih.gov, www.nasa.gov,
+   www.who.int (`curl -sL <url> | python3 -c …` para buscar la cifra). Si la cifra no aparece o no coincide, se corrige o se dice como aproximación.
 2b. **Experimento y reglas (cada ejecución):** `python3 tools/aprendizaje.py experimento <proyecto>` asigna al vídeo su brazo: si es **B**,
    aplicar la variante que imprime (UNA sola variable; todo lo demás igual); si es **A**, vídeo normal. Leer `aprendizaje/reglas.json` y
    aplicar las reglas aprendidas (son pocas y concretas). Apuntar en `guion.json` → `"experimento"` el brazo asignado.
@@ -110,6 +113,8 @@
      `python3 tools/sfx_eleven.py nuevo …` (casi gratis).
    - **Render en segundo plano sin límite corto** (`run_in_background`, timeout ≥ 30 min); esperar a que termine, no relanzar.
    - **Revisión visual con pocas imágenes:** 1 hoja de contactos + como mucho 1 imagen de recortes a tamaño real. Más solo si algo falla.
+     **Más los 3 fotogramas del GANCHO VISUAL (0, 1 y 2,5 s; `documental-animado/SKILL.md` §7 punto 5b, 1-dic):** objeto ≥ 60 % del ancho, acción antes de 1 s,
+     se entiende sin leer. Si no cumple, se corrige antes del render final.
    - **Control de voz obligatorio:** tras `voz_eleven.py`, `PY motor/nucleo/voz.py <proy> verificar`
    (Whisper). Cada falla real (palabra cambiada/comida, baja confianza confirmada al medir, vocal estirada, pausa rara): regrabar SOLO esa frase y
    encajarla (método del documental 16, `documentales/16-partida-unica/audio/parche_l1.py`, pero con `model_id="eleven_v4"` y sin etiquetas, igual que la toma), máximo 2 intentos por vídeo; si sigue mal, ese vídeo
