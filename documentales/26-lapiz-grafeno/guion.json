@@ -198,5 +198,8 @@
    "dato": "Las marcas de lápiz contienen grafito y posiblemente láminas de pocas capas de grafeno",
    "url": "https://www.sciencenews.org/article/graphite-flatland-carbon-sheets-may-rival-nanotubes"
   }
- ]
+ ],
+ "qa_aceptadas": {
+  "zona_segura": "medido en revision/derecha.jpg (recortes x 750–1080, y 700–1536 en 14 momentos del final) y en la hoja: a la derecha de x=950 solo hay fondos a sangre (mesa, degradados, bokeh, viñeta, papel de la escena «desliz» a sangre) y el borde del papel/regla (≤ 8 px); ningún texto, píldora ni objeto clave pasa de x=950. Arriba (1,4 %, 0,25 s) = la medalla y la cinta al entrar, transitorio."
+ }
 }

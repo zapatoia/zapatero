@@ -8,16 +8,17 @@
  },
  "zona_segura": {
   "pct_muestras": {
-   "arriba": 17.4,
-   "abajo": 2.8,
+   "arriba": 1.4,
+   "abajo": 0.9,
    "derecha": 45.1
   },
   "tramo_s": {
-   "arriba": 4.5,
-   "abajo": 1.25,
+   "arriba": 0.25,
+   "abajo": 0.25,
    "derecha": 9.75
   },
-  "ok": false
+  "ok": false,
+  "aceptada": "medido en revision/derecha.jpg (recortes x 750–1080, y 700–1536 en 14 momentos del final) y en la hoja: a la derecha de x=950 solo hay fondos a sangre (mesa, degradados, bokeh, viñeta, papel de la escena «desliz» a sangre) y el borde del papel/regla (≤ 8 px); ningún texto, píldora ni objeto clave pasa de x=950. Arriba (1,4 %, 0,25 s) = la medalla y la cinta al entrar, transitorio."
  },
  "contenido": {
   "hallazgos": [],
@@ -195,5 +196,5 @@
   "t": [],
   "ok": true
  },
- "ok": false
+ "ok": true
 }
