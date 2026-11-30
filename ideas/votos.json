@@ -1,6 +1,17 @@
 {
  "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
- "pendientes": {},
+ "pendientes": {
+  "1": "¿Por qué tu voz suena rara grabada?",
+  "2": "¿Por qué una canción se te queda pegada?",
+  "3": "¿Por qué te despiertas justo antes de la alarma?",
+  "4": "¿Cuántos veranos te quedan?",
+  "5": "Tu corazón ya ha latido casi mil millones de veces",
+  "6": "¿Cuántos años de tu vida pasarás mirando el móvil?",
+  "7": "¿Por qué el espacio es negro si hay billones de estrellas?",
+  "8": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54",
+  "9": "Tu ojo dominante: el dedo que salta",
+  "10": "¿Por qué comemos 12 uvas en Nochevieja?"
+ },
  "propuestas": {
   "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
    "categoria": "cuerpo humano",
@@ -593,6 +604,266 @@
     {
      "tipo": "cifra",
      "texto": "Lo que ves en el cielo pasó hace 8 minutos."
+    }
+   ]
+  },
+  "¿Por qué tu voz suena rara grabada?": {
+   "categoria": "cuerpo",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿ESA ES MI VOZ?",
+   "escena": null,
+   "giro": "Tú te oyes también a través de los huesos del cráneo, que hacen la voz más grave; la del audio es la que oyen los demás.",
+   "pasalo": null,
+   "pilar": "cuerpo",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Te escuchas en un audio de WhatsApp y piensas: ¿de verdad esa es mi voz?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "La voz rara del audio es la de verdad. La rara es la que oyes tú."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué tu voz suena tan rara cuando te grabas?"
+    }
+   ]
+  },
+  "¿Por qué una canción se te queda pegada?": {
+   "categoria": "cerebro",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "NO PUEDES SACARLA DE TU CABEZA",
+   "escena": null,
+   "giro": "El cerebro repite el trozo que no ha cerrado; terminar la canción o mascar chicle ayuda a cortarla (estudio de 2015, por verificar).",
+   "pasalo": null,
+   "pilar": "cuerpo",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Llevas todo el día con la misma canción en la cabeza y ya no la soportas."
+    },
+    {
+     "tipo": "reto",
+     "texto": "Te apuesto a que al acabar este vídeo tienes una canción pegada."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué hay canciones que no puedes sacarte de la cabeza?"
+    }
+   ]
+  },
+  "¿Por qué te despiertas justo antes de la alarma?": {
+   "categoria": "sueño",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "TE DESPIERTAS ANTES QUE ELLA",
+   "escena": null,
+   "giro": "Tu cuerpo aprende la hora y empieza a soltar hormonas del despertar antes de tiempo (estudio de 1999, por verificar).",
+   "pasalo": null,
+   "pilar": "cuerpo",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Abres los ojos, miras el móvil… y faltan dos minutos para la alarma."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué te despiertas justo antes de que suene la alarma?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Tu cuerpo lleva un reloj más preciso que tu móvil."
+    }
+   ]
+  },
+  "¿Cuántos veranos te quedan?": {
+   "categoria": "tu vida en números",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿CUÁNTOS VERANOS TE QUEDAN?",
+   "escena": null,
+   "giro": "Si tienes 25 años, te quedan unos 58; y veranos con tus amigos de ahora, todos juntos, muchísimos menos. Giro: organiza ese plan este año.",
+   "pasalo": null,
+   "pilar": "vida",
+   "ganchos": [
+    {
+     "tipo": "pregunta",
+     "texto": "¿Cuántos veranos te quedan?"
+    },
+    {
+     "tipo": "cifra",
+     "texto": "Si tienes 25 años, te quedan unos 58 veranos."
+    },
+    {
+     "tipo": "situación",
+     "texto": "Este verano se te pasó volando… y no tienes tantos como crees."
+    }
+   ]
+  },
+  "Tu corazón ya ha latido casi mil millones de veces": {
+   "categoria": "tu vida en números",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "TU CORAZÓN YA LLEVA MIL MILLONES",
+   "escena": null,
+   "giro": "Unos 100.000 latidos al día: a los 25 años, unos 900 millones, sin un solo descanso. Giro: mientras ves esto ya ha latido 60 veces más.",
+   "pasalo": null,
+   "pilar": "vida",
+   "ganchos": [
+    {
+     "tipo": "reto",
+     "texto": "Ponte la mano en el pecho. Ese latido es el número 900 millones."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Cuántas veces ha latido ya tu corazón?"
+    },
+    {
+     "tipo": "cifra",
+     "texto": "A los 25 años, tu corazón ya ha latido 900 millones de veces."
+    }
+   ]
+  },
+  "¿Cuántos años de tu vida pasarás mirando el móvil?": {
+   "categoria": "tu vida en números",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "AÑOS MIRANDO EL MÓVIL",
+   "escena": null,
+   "giro": "Con unas 4 horas al día, en toda una vida suman más de 10 años despierto mirando una pantalla (cifra de uso en España por verificar). Giro: mira tu tiempo de pantalla de hoy.",
+   "pasalo": null,
+   "pilar": "vida",
+   "ganchos": [
+    {
+     "tipo": "pregunta",
+     "texto": "¿Cuántos años de tu vida vas a pasar mirando el móvil?"
+    },
+    {
+     "tipo": "situación",
+     "texto": "Estás viendo esto en el móvil. Y no es la primera vez hoy."
+    },
+    {
+     "tipo": "cifra",
+     "texto": "Más de 10 años de tu vida, mirando esta pantalla."
+    }
+   ]
+  },
+  "¿Por qué el espacio es negro si hay billones de estrellas?": {
+   "categoria": "espacio",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ EL CIELO ES NEGRO?",
+   "escena": null,
+   "giro": "Si el universo fuera infinito y eterno, el cielo brillaría entero; es negro porque tiene edad y la luz de lo más lejano aún no ha llegado.",
+   "pasalo": null,
+   "pilar": "escala",
+   "ganchos": [
+    {
+     "tipo": "pregunta",
+     "texto": "Si hay billones de estrellas, ¿por qué el cielo de noche es negro?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "El cielo negro demuestra que el universo tuvo un principio."
+    },
+    {
+     "tipo": "situación",
+     "texto": "Miras al cielo de noche y casi todo es negro. No debería."
+    }
+   ]
+  },
+  "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54": {
+   "categoria": "escala imposible",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "LLEGAMOS A MEDIANOCHE",
+   "escena": null,
+   "giro": "Comprimiendo 4.500 millones de años en 24 h, los humanos aparecemos en los últimos 6 segundos, y toda la historia escrita cabe en una décima.",
+   "pasalo": null,
+   "pilar": "escala",
+   "ganchos": [
+    {
+     "tipo": "cifra",
+     "texto": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿A qué hora apareceríamos si la Tierra tuviera un solo día?"
+    },
+    {
+     "tipo": "reto",
+     "texto": "Cuenta seis segundos. Eso es todo lo que llevamos aquí."
+    }
+   ]
+  },
+  "Tu ojo dominante: el dedo que salta": {
+   "categoria": "pruébalo tú ahora",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "SEÑALA ESTE PUNTO",
+   "escena": null,
+   "giro": "Señala el punto con el dedo y cierra un ojo y luego el otro: con uno el dedo salta. El que no salta es tu ojo dominante (en la mayoría, el derecho).",
+   "pasalo": null,
+   "pilar": "pruebalo",
+   "ganchos": [
+    {
+     "tipo": "reto",
+     "texto": "Señala este punto con el dedo. Ahora cierra un ojo."
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Uno de tus ojos manda más que el otro, y nunca te habías dado cuenta."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Sabes cuál de tus ojos es el que manda?"
+    }
+   ]
+  },
+  "¿Por qué comemos 12 uvas en Nochevieja?": {
+   "categoria": "costumbres",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ 12 UVAS?",
+   "escena": null,
+   "giro": "La versión más contada: un excedente de uva en 1909 que los productores vendieron como «uvas de la suerte» (hay una versión anterior de 1880; por verificar).",
+   "pasalo": null,
+   "pilar": "explorar",
+   "ganchos": [
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué comemos 12 uvas en Nochevieja?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Las uvas de la suerte fueron una campaña para vender uva que sobraba."
+    },
+    {
+     "tipo": "situación",
+     "texto": "Te atragantas con la séptima uva cada año… por una cosecha de 1909."
     }
    ]
   }
