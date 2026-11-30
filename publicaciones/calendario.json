@@ -1,17 +1,17 @@
 {
  "_doc": "Registro de huecos de publicación (14:30 y 19:30 desde el 2026-12-03 (fijado por el usuario); antes 15:30 y 20:30 Europe/Madrid). Cada red lleva su propio cursor. 'ocupado_hasta' = último hueco ya cubierto (también lo programado a mano por el usuario, que Metricool no ve). Lo actualiza /distribuir; no editar a mano salvo para apuntar huecos manuales. Desde el 29-nov el usuario quitó sus programaciones manuales: la tarea rellena desde el 30-nov 14:30 saltándose los huecos ya ocupados (21 y 23).",
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "redes": {
   "instagram": {
-   "ocupado_hasta": "2026-12-03T19:30",
+   "ocupado_hasta": null,
    "siguiente_libre": "2026-11-30T14:30"
   },
   "youtube": {
-   "ocupado_hasta": "2026-12-03T19:30",
+   "ocupado_hasta": null,
    "siguiente_libre": "2026-11-30T14:30"
   },
   "tiktok": {
-   "ocupado_hasta": "2026-12-04T14:30",
+   "ocupado_hasta": null,
    "siguiente_libre": "2026-11-30T14:30"
   }
  },
@@ -25,8 +25,8 @@
    "uuid": "-5428310908065264696",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-5428310908065264696",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/17257e583ec1feebb9eb1cbb75fa26e8e9faf590/documentales/21-parpado-tiembla/final/21-parpado-tiembla-v2.mp4",
-   "estado": "programado",
-   "nota": "movido el 29-nov a los huecos nuevos (antes 20:30 / 15:30)"
+   "estado": "cancelado",
+   "nota": "30-nov: borrado por el usuario en Metricool (cuenta de Instagram perdida, rebranding a Por Eso.TV); cola a 0"
   },
   {
    "video": "21-parpado-tiembla",
@@ -36,8 +36,8 @@
    "uuid": "6248026755745072755",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=6248026755745072755",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/17257e583ec1feebb9eb1cbb75fa26e8e9faf590/documentales/21-parpado-tiembla/final/21-parpado-tiembla-v2.mp4",
-   "estado": "programado",
-   "nota": "movido el 29-nov a los huecos nuevos (antes 20:30 / 15:30)"
+   "estado": "cancelado",
+   "nota": "30-nov: borrado por el usuario en Metricool (cuenta de Instagram perdida, rebranding a Por Eso.TV); cola a 0"
   },
   {
    "video": "21-parpado-tiembla",
@@ -47,8 +47,8 @@
    "uuid": "-1218774046331616918",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-1218774046331616918",
    "media": "https://raw.githubusercontent.com/zapatoia/zapatero/17257e583ec1feebb9eb1cbb75fa26e8e9faf590/documentales/21-parpado-tiembla/final/21-parpado-tiembla-v2.mp4",
-   "estado": "programado",
-   "nota": "movido el 29-nov a los huecos nuevos (antes 20:30 / 15:30)"
+   "estado": "cancelado",
+   "nota": "30-nov: borrado por el usuario en Metricool (cuenta de Instagram perdida, rebranding a Por Eso.TV); cola a 0"
   },
   {
    "video": "23-cubo-rubik",
@@ -57,8 +57,9 @@
    "id": 446299791,
    "uuid": "-633671710650643099",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-633671710650643099",
-   "estado": "programado",
-   "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4"
+   "estado": "cancelado",
+   "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4",
+   "nota": "30-nov: borrado por el usuario en Metricool (cuenta de Instagram perdida, rebranding a Por Eso.TV); cola a 0"
   },
   {
    "video": "23-cubo-rubik",
@@ -67,8 +68,9 @@
    "id": 446299802,
    "uuid": "2054044972233543268",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=2054044972233543268",
-   "estado": "programado",
-   "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4"
+   "estado": "cancelado",
+   "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4",
+   "nota": "30-nov: borrado por el usuario en Metricool (cuenta de Instagram perdida, rebranding a Por Eso.TV); cola a 0"
   },
   {
    "video": "23-cubo-rubik",
@@ -77,8 +79,9 @@
    "id": 446299816,
    "uuid": "-9128354845153278880",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-9128354845153278880",
-   "estado": "programado",
-   "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4"
+   "estado": "cancelado",
+   "media": "https://raw.githubusercontent.com/zapatoia/zapatero/81f58871e85f2c19e70adbf013b9216f21f28ea5/documentales/23-cubo-rubik/final/23-cubo-rubik-v2.mp4",
+   "nota": "30-nov: borrado por el usuario en Metricool (cuenta de Instagram perdida, rebranding a Por Eso.TV); cola a 0"
   },
   {
    "video": "24-paralisis-sueno",
