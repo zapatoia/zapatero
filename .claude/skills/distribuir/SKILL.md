@@ -47,6 +47,8 @@ Registro de huecos: `publicaciones/calendario.json` (fuente de verdad junto con 
      contestar sobre el vídeo («¿Tú lo has resuelto alguna vez: sí o no?»; estilo en `config/redes.json → primer_comentario`, texto en
      `publicacion.json → primer_comentario`; si falta, escribirla y guardarla ahí). Ningún post de IG o YouTube sin ella. En TikTok la API no
      lo permite (el texto de TikTok no se toca: estilo fijo del usuario). No se mide ni se analiza (el usuario no lo quiere: ahorro de uso).
+     **Mención del kit (usuario, 30-nov):** el `firstCommentText` es la pregunta + salto de línea + `config/redes.json → primer_comentario.mencion_kit`
+     («🎬 ¿Quieres hacer vídeos así? El kit está en el enlace de mi perfil»). En todos los vídeos de IG y YouTube.
    - **Hashtag del tema:** si `ideas/aprendizaje.json → por_hashtag` tiene datos, usar el hashtag temático que mejor ha funcionado entre los que encajen.
    - instagram: `instagramData:{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`.
    - youtube: `youtubeData:{"title","type":"short","privacy":"public","madeForKids":false,"category":"EDUCATION","tags":[…],"isAiGeneratedContent":true}`.

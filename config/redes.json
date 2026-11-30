@@ -81,9 +81,15 @@
    "instagram",
    "youtube"
   ],
-  "estilo": "una pregunta corta y directa ligada al vídeo que invite a contestar («¿A ti te ha pasado alguna vez?», «¿Tú lo sabías: sí o no?»); sin hashtags ni enlaces"
+  "estilo": "una pregunta corta y directa ligada al vídeo que invite a contestar («¿A ti te ha pasado alguna vez?», «¿Tú lo sabías: sí o no?»); sin hashtags ni enlaces",
+  "mencion_kit": "🎬 ¿Quieres hacer vídeos así? El kit está en el enlace de mi perfil",
+  "mencion_kit_nota": "Decisión del usuario (30-nov): en TODOS los vídeos, el primer comentario (IG y YouTube) = la pregunta + un salto de línea + mencion_kit. Promoción suave de Spyrex; sin enlaces (el enlace está en la bio)."
  },
  "portada_no_admitida": {
   "tiktok": "Cuenta PERSONAL (29-nov): en España TikTok solo ofrece «cuenta de empresa verificada» con documentos oficiales; el usuario la deja personal. Metricool ignora la portada en silencio; se sigue mandando portada_ms 0 (no da error) y TikTok suele usar el primer fotograma, que es la portada."
+ },
+ "anuncios_spyrex": {
+  "hora": "21:30",
+  "nota": "Anuncios de Spyrex (anuncios/spyrex-NN): 1 versión DISTINTA cada 3–4 días, a las 21:30 (fuera de los huecos 14:30/19:30 de los vídeos, que no se tocan). Nunca resubir el mismo MP4."
  }
 }

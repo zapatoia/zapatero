@@ -108,6 +108,8 @@
    **no se programa** (queda en el repo marcado «pendiente de revisión»). QA (`qa.json`) en verde con aceptadas medidas; si no, no se programa.
 4. **Distribuir:** `/distribuir` con el vídeo si pasó (textos con el estilo del usuario, sin pedir OK; Instagram, YouTube y TikTok en los
    siguientes huecos de cada red; verificar con `getScheduledPosts`; actualizar `calendario.json`).
+   **Primer comentario (IG/YouTube) = pregunta + salto de línea + `config/redes.json → primer_comentario.mencion_kit`** (mención de Spyrex,
+   usuario 30-nov). Los anuncios de Spyrex (21:30) no son cosa de la tarea: no tocarlos ni ocupar ese horario.
 4b. **Registrar para aprender:** tras programarlo, `python3 tools/aprendizaje.py registrar <proyecto>` (toma las publicaciones de
    `calendario.json`). Sin este paso el vídeo nunca se mide. En el log, la línea de `python3 tools/aprendizaje.py resumen`.
 5. **Guardar (breve):** log del día `docs/automatizacion/AAAA-MM-DD.md` (una sección por ejecución: idea y por qué, duración, créditos

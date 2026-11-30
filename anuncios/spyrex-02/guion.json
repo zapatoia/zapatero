@@ -1,0 +1,228 @@
+{
+ "titulo": "Spyrex V2: te enseño cómo hago todos mis vídeos",
+ "formato": "vertical 1080x1920 (anuncio de Spyrex)",
+ "tope_caracteres": 1400,
+ "pausa": 0.42,
+ "sfx": true,
+ "bucle": true,
+ "gancho_pantalla": "ASÍ HAGO TODOS MIS VÍDEOS",
+ "fuentes": [
+  "Vídeos de muestra: documentales del propio canal hechos con el kit"
+ ],
+ "lineas": [
+  {
+   "texto": "Te enseño cómo hago todos mis vídeos.",
+   "tts": "Te enseño cómo hago todos mis vídeos.",
+   "key": "todos mis vídeos",
+   "escena": {
+    "tipo": "prompt",
+    "surface": "estudio2",
+    "modo": "gancho",
+    "transicion": "cut",
+    "enviado_word": "frase",
+    "enviado_txt": "Hazme un anuncio de Spyrex",
+    "escribe_word": "hazme",
+    "fin_word": "quieras",
+    "escribe_txt": "Hazme un vídeo sobre lo que quieras",
+    "temas": []
+   }
+  },
+  {
+   "texto": "Escribo una sola frase: hazme un vídeo sobre lo que quieras.",
+   "tts": "Escribo una sola frase... hazme un vídeo sobre lo que quieras.",
+   "key": "lo que quieras"
+  },
+  {
+   "texto": "Y Claude hace todo lo demás:",
+   "tts": "Y Clod hace todo lo demás...",
+   "key": "todo lo demás",
+   "escena": {
+    "tipo": "pasos",
+    "surface": "estudio",
+    "transicion": "card",
+    "items": [
+     {
+      "word": "busca",
+      "txt": "Busca los datos",
+      "ico": "lupa"
+     },
+     {
+      "word": "guion",
+      "txt": "Escribe el guion",
+      "ico": "doc"
+     },
+     {
+      "word": "voz",
+      "txt": "Pone la voz",
+      "ico": "mic"
+     },
+     {
+      "word": "anima",
+      "txt": "Anima cada escena",
+      "ico": "play"
+     },
+     {
+      "word": "entero",
+      "txt": "Subtítulos y sonido",
+      "ico": "onda"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "busca los datos, escribe el guion, pone la voz y lo anima entero.",
+   "tts": "busca los datos, escribe el guion, pone la voz y lo anima entero.",
+   "key": "lo anima entero"
+  },
+  {
+   "texto": "Algunos de los que ha hecho:",
+   "tts": "Algunos de los que ha hecho...",
+   "key": "ha hecho",
+   "escena": {
+    "tipo": "muro",
+    "surface": "estudio2",
+    "transicion": "whip",
+    "clips": [
+     {
+      "src": "clips/venganza.mp4",
+      "word": "venganza",
+      "txt": "DORMIR POR VENGANZA"
+     },
+     {
+      "src": "clips/mosquitos.mp4",
+      "word": "mosquitos",
+      "txt": "UN MUNDO SIN MOSQUITOS"
+     },
+     {
+      "src": "clips/antepasados.mp4",
+      "word": "antepasados",
+      "txt": "TUS ANTEPASADOS"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Dormir por venganza.",
+   "tts": "Dormir por venganza.",
+   "key": "venganza"
+  },
+  {
+   "texto": "Un mundo sin mosquitos.",
+   "tts": "Un mundo sin mosquitos.",
+   "key": "sin mosquitos"
+  },
+  {
+   "texto": "Y tus antepasados.",
+   "tts": "Y tus antepasados.",
+   "key": "antepasados"
+  },
+  {
+   "texto": "Yo no grabo nada, no edito nada y no sé animar.",
+   "tts": "Yo no grabo nada, no edito nada... y no sé animar.",
+   "key": "no sé animar",
+   "escena": {
+    "tipo": "ceros",
+    "surface": "estudio",
+    "transicion": "mask",
+    "items": [
+     {
+      "word": "grabo",
+      "txt": "GRABAR",
+      "ico": "cam"
+     },
+     {
+      "word": "edito",
+      "txt": "EDITAR",
+      "ico": "tijera"
+     },
+     {
+      "word": "animar",
+      "txt": "ANIMAR",
+      "ico": "pc"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Y aun así la gente los ve hasta el final.",
+   "tts": "Y aun así la gente los ve hasta el final.",
+   "key": "hasta el final",
+   "escena": {
+    "tipo": "viral",
+    "surface": "estudio2",
+    "transicion": "card",
+    "clip": "clips/dia.mp4",
+    "final_word": "final",
+    "gancho_word": "segundo",
+    "bucle_word": "empiezan"
+   }
+  },
+  {
+   "texto": "Enganchan en el primer segundo y acaban donde empiezan.",
+   "tts": "Enganchan en el primer segundo... y acaban donde empiezan.",
+   "key": "donde empiezan"
+  },
+  {
+   "texto": "Se llama Spyrex.",
+   "tts": "Se llama Spáirex.",
+   "key": "Spyrex",
+   "escena": {
+    "tipo": "producto",
+    "surface": "estudio",
+    "transicion": "zoom",
+    "logo_word": "Spyrex",
+    "kit_word": "kit",
+    "instala_word": "ordenador",
+    "msg_word": "mensaje"
+   }
+  },
+  {
+   "texto": "Es un kit que se instala en tu ordenador.",
+   "tts": "Es un kit que se instala en tu ordenador.",
+   "key": "tu ordenador"
+  },
+  {
+   "texto": "Si sabes mandar un mensaje, sabes usarlo.",
+   "tts": "Si sabes mandar un mensaje... sabes usarlo.",
+   "key": "sabes usarlo"
+  },
+  {
+   "texto": "Lo tienes en el enlace de mi perfil.",
+   "tts": "Lo tienes en el enlace de mi perfil.",
+   "key": "mi perfil",
+   "escena": {
+    "tipo": "perfil",
+    "surface": "estudio2",
+    "transicion": "whip",
+    "handle": "@telocuentobro",
+    "bio": [
+     "Curiosidades animadas en un minuto",
+     "Haz vídeos como estos con una frase"
+    ],
+    "link_txt": "spyrexvideos.netlify.app",
+    "enlace_word": "enlace",
+    "comparte_word": "Pásaselo",
+    "amigo_word": "amigo"
+   }
+  },
+  {
+   "texto": "Pásaselo a ese amigo que siempre quiere tener un canal.",
+   "tts": "Pásaselo a ese amigo que siempre quiere tener un canal.",
+   "key": "tener un canal"
+  },
+  {
+   "texto": "Y si te lo has perdido",
+   "tts": "Y si te lo has perdido...",
+   "key": "perdido",
+   "escena": {
+    "tipo": "prompt",
+    "surface": "estudio2",
+    "modo": "cierre",
+    "transicion": "mask",
+    "enviado_txt": "Hazme un anuncio de Spyrex",
+    "escribe_txt": "Hazme un vídeo sobre lo que quieras",
+    "temas": []
+   }
+  }
+ ]
+}

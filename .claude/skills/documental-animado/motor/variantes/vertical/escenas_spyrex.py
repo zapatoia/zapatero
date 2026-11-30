@@ -5,10 +5,11 @@ editor     sala de edición con la línea de tiempo REAL de este vídeo: monitor
            (sale de voz.wav) y palabras en su sitio, cabezal fijo. modo "gancho": cero_word → píldora «EDITADO A MANO · 0 CORTES».
            modo "cierre": misma composición; la tira y el monitor acaban exactamente como en el fotograma 0 (bucle).
            clips: ["clips/a.mp4", ...] (monitor y miniaturas).
-prompt     ventana de chat: enviado_txt (burbuja que sale en enviado_word), escribe_txt (se teclea en la caja entre escribe_word y
+prompt     ventana de chat (modo "gancho"/"cierre": visible desde el fotograma 0; el cierre no tiene eventos y acaba igual que el 0): enviado_txt (burbuja que sale en enviado_word), escribe_txt (se teclea en la caja entre escribe_word y
            fin_word, sincronizado con la voz), temas [...] (al acabar, «lo que quieras» va cambiando por temas reales).
 pasos      lista de pasos que se encienden: items [{word, txt, ico: lupa/doc/mic/play/onda}].
 muro       tres móviles con vídeos reales que entran en su palabra: clips [{src, word, txt}]. El último en entrar queda delante.
+           modo "gancho"/"cierre": los tres ya reproducen desde el fotograma 0 (word opcional = cuál pasa delante); el cierre acaba como el 0.
 ceros      contadores que caen a 0: items [{word, txt, ico: cam/pc/tijera}].
 viral      móvil con un vídeo y su barra de reproducción: final_word (la barra llega al final y salen personas alrededor),
            gancho_word (marca del primer segundo), bucle_word (flecha circular: vuelve a empezar). clip: "clips/x.mp4".
@@ -216,9 +217,11 @@ def instalar(V, G):
 
     # ---------------------------------------------------------------- 2 · la frase
     def e_prompt(self, c, e, t, S):
-        s = e["spec"]; fondo(c, t, "#161236", "#07061A", AZUL)
+        s = e["spec"]; fondo(c, t, "#161236", "#07061A", AZUL); modo = s.get("modo")
         te_, tf_, tenv = tw(self, e, s, "escribe_word"), tw(self, e, s, "fin_word"), tw(self, e, s, "enviado_word")
+        if modo == "cierre": te_ = tf_ = tenv = 1e9
         dt0 = t - e["t0"]; u0 = aparece(dt0, .25); k0 = resorte(dt0, 8, 11)
+        if modo in ("gancho", "cierre"): u0, k0 = 1.0, 1.0
         c.save(); c.translate(CX, 640); s_ = .92 + .08 * k0; c.scale(s_, s_); c.translate(-CX, -640)
         x0, x1, y0, y1 = 95, 945, 230, 1090
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0, y0 + 20, x1, y1 + 20), 34, 34), skia.Paint(AntiAlias=True, Color=color("#000000", .5 * u0), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 30)))
@@ -309,20 +312,22 @@ def instalar(V, G):
     # ---------------------------------------------------------------- 4 · el muro de vídeos
     def e_muro(self, c, e, t, S):
         s = e["spec"]; fondo(c, t, "#161236", "#07061A", AZUL)
-        cl = s.get("clips", []); xs = [CX - 250, CX + 250, CX]
-        ts_ = [self.ta(q["word"], e) for q in cl]
+        cl = s.get("clips", []); xs = [CX - 250, CX + 250, CX]; modo = s.get("modo")
+        ts_ = [self.ta(q["word"], e) if q.get("word") and modo != "cierre" else 1e9 for q in cl]
+        base_t = (t - self.fin_s) if modo == "cierre" else t
         orden = sorted(range(len(cl)), key=lambda j: (t > ts_[j], ts_[j]))   # el último que entró, delante
         for j in orden:
-            q = cl[j]; tj = ts_[j]; on = t > tj
-            u = aparece(t - e["t0"] - .1 * j, .3)
-            ult = on and all(not (t > ts_[i] and ts_[i] > tj) for i in range(len(cl)))
-            k = resorte(t - tj, 8, 11) if on else 0
+            q = cl[j]; tj = ts_[j]; on = t > tj or modo in ("gancho", "cierre")
+            u = 1.0 if modo in ("gancho", "cierre") else aparece(t - e["t0"] - .1 * j, .3)
+            ult = t > tj and all(not (t > ts_[i] and ts_[i] > tj) for i in range(len(cl)))
+            k = (resorte(t - tj, 8, 11) if t > tj else 0) if modo not in ("gancho", "cierre") or t > tj else 1.0
+            if modo in ("gancho", "cierre") and not ult: k = .9
             sc = (.78 + .22 * k * (1.0 if ult else .82))
             x = xs[j] if not ult else xs[j] + (CX - xs[j]) * io((t - tj) / .45) * (1 if j < 2 else 0)
             y = 680 + 40 * (1 - u)
             c.save(); c.translate(x, y); c.rotate((-7 if j == 0 else 7 if j == 1 else 0) * (1 - (io((t - tj) / .45) if ult else 0))); c.scale(sc, sc)
-            img = clip(self, q["src"]).frame(max(0.0, t - tj) + .2) if on else None
-            pantalla(c, img, 0, 0, 330, 586, 32, u, oscuro=0 if ult else (.55 if on else .0))
+            img = (clip(self, q["src"]).frame(base_t + .2 + 1.3 * j) if modo in ("gancho", "cierre") else clip(self, q["src"]).frame(max(0.0, t - tj) + .2)) if on else None
+            pantalla(c, img, 0, 0, 330, 586, 32, u, oscuro=0 if (ult or (modo in ("gancho", "cierre") and not any(t > x for x in ts_))) else (.55 if on else .0))
             if not on:
                 c.drawCircle(0, 0, 46, relleno("#FFFFFF", .12 * u)); c.drawPath(skia.Path.Polygon([(-14, -22), (-14, 22), (24, 0)], True), relleno("#FFFFFF", .5 * u))
             c.restore()
@@ -498,7 +503,8 @@ def instalar(V, G):
             else:
                 sf(e["t0"] + .05, "zum", .5)
         if tp == "prompt":
-            sf(e["t0"] + .05, "desliz", .5)
+            if s.get("modo") == "cierre": sf(e["t0"] + .05, "zum", .5); return
+            sf(e["t0"] + .05, "riser" if s.get("modo") == "gancho" else "desliz", .4)
             if g("enviado_word") is not None: sf(g("enviado_word") - .05, "mensaje", .7); sf(g("enviado_word") + .9, "correcto", .5)
             if g("escribe_word") is not None and g("fin_word") is not None:
                 t0, t1 = g("escribe_word"), g("fin_word") + .2; k = 0
@@ -507,8 +513,11 @@ def instalar(V, G):
         if tp == "pasos":
             for it in s.get("items", []): sf(self.ta(it["word"], e) - .02, "pop", .55); sf(self.ta(it["word"], e) + .12, "palomita", .4)
         if tp == "muro":
-            sf(e["t0"] + .1, "whoosh", .5)
-            for q in s.get("clips", []): sf(self.ta(q["word"], e) - .12, "desliz", .6); sf(self.ta(q["word"], e) + .05, "pop", .55)
+            if s.get("modo") == "gancho": sf(0.02, "riser", .35)
+            elif s.get("modo") == "cierre": sf(e["t0"] + .05, "zum", .5)
+            else: sf(e["t0"] + .1, "whoosh", .5)
+            for q in s.get("clips", []):
+                if q.get("word") and s.get("modo") != "cierre": sf(self.ta(q["word"], e) - .12, "desliz", .6); sf(self.ta(q["word"], e) + .05, "pop", .55)
         if tp == "ceros":
             for it in s.get("items", []): sf(self.ta(it["word"], e) - .3, "bajada", .4); sf(self.ta(it["word"], e), "clac", .6)
         if tp == "viral":
