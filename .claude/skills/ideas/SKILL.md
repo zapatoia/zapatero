@@ -126,7 +126,7 @@ si se elige, la parte 1 entra en este lote y las siguientes quedan reservadas co
 salgan en días seguidos); cada parte acaba con «parte 2 mañana» y su título lleva «(1/3)»; cada parte se entiende sola.
 **Orden de trabajo (30-nov): PRIMERO las propias atrevidas, ANTES de mirar competidores, para que no las contagien.** Pasada aparte de **≥ 20 ideas propias atrevidas**:
 partir de un objeto, hábito o cosa cotidiana y buscar un DATO VERIFICABLE que cambie cómo se ve («no tenía ni idea»), pasando cada una por el **test de la cena**
-(¿se lo contarías a alguien cenando?; si no, fuera). Entre las 20, **≥ 6 «pruébalo tú ahora»** (experimentos que el espectador puede hacer mientras ve el vídeo, SIN materiales —solo ojos, manos o la pantalla— y sin riesgo; si hace falta un objeto, no vale (votos 30-nov); el usuario las prefiere por su retención, 30-nov; fórmula F10). Luego: ~12 de competidores de Instagram/YouTube (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
+(¿se lo contarías a alguien cenando?; si no, fuera). Entre las 20, **≥ 4 de «¿Qué hacer si…?»** (emergencias tuyas con solución inesperada) y **≥ 4 de «Costumbres que haces sin saber por qué»** (1-dic: «Pruébalo tú ahora» retirado por el usuario; nada de ilusiones ópticas que «marean»). Luego: ~12 de competidores de Instagram/YouTube (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
 nuestro estilo y a España), ~8 de fuentes independientes (web, Reddit, TikTok, Shorts), y ~5 inspiradas en lo que mejor ha funcionado en el canal (menos si casi no hay datos).
 
 ## Fase 2b · Ángulo propio SIN estropear la idea (pedido del usuario, 28-nov)
@@ -170,7 +170,7 @@ Repuntuar con lo aprendido.
 ## Fase 5b · ABOGADO DEL DIABLO (1-dic, antes de elegir; lo hace el agente principal sobre los finalistas)
 Para cada finalista, escribir en 1–2 líneas **la razón más fuerte por la que fracasaría**, pasando esta lista: (1) ¿ya está muy visto en redes en español?
 (2) ¿lo contarías de verdad en una cena o es «vale, curioso»? (3) ¿el gancho se entiende a la primera sin contexto? (4) ¿hay una imagen potente en los
-3 primeros segundos o es solo texto? (5) si es «pruébalo», ¿funciona el efecto EN UNA PANTALLA de móvil y sin materiales? (6) ¿el giro recompensa la
+3 primeros segundos o es solo texto? (5) si es «costumbres» o «qué hacer si», ¿el origen o la solución están en una fuente fiable y no es la leyenda de siempre? (6) ¿el giro recompensa la
 espera o decepciona? (7) ¿choca con alguna regla o motivo «no» de `ideas/votos.json`? Si la crítica se sostiene (no se puede rebatir con un cambio
 concreto de gancho o escena), la idea **cae** aunque tenga la nota más alta; si se puede arreglar, se arregla y se apunta el cambio. Guardar la crítica
 y la respuesta en la ronda (`abogado`).

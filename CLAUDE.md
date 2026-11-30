@@ -9,7 +9,7 @@
   Duración 45 s – 1:30 según la idea. Estética: la del kit actual (kit 2.0 y «estilo premium» descartados; la franja oscura de subtítulos se queda).
 - **/loteN** (`/lote5 (títulos/hooks)…`, cualquier N): ejecutar TAL CUAL `.claude/skills/lote/SKILL.md`. Sin preguntar.
 - **«Haz N vídeos (y distribúyelos)»** sin títulos → `/ideas N` (`.claude/skills/ideas/SKILL.md`) → `/lote N` → `/distribuir`. Sin preguntar.
-  - Ideas (30-nov): rúbrica sobre 140 con «Cena» ×3 y «Tu gusto» ×3 (competidores ×1 desde el 1-dic), 5 pilares (`ideas/pilares.json`; «¿Qué hacer si…?» bien ejecutado desde el 1-dic), abogado del diablo, ~45 ideas, 5 finalistas del subagente y elección final por el agente principal. **`/votar`** (opcional): el usuario vota ideas y el generador aprende su gusto (`tools/votos.py`, `ideas/votos.json`); nunca bloquea el flujo automático.
+  - Ideas (30-nov): rúbrica sobre 140 con «Cena» ×3 y «Tu gusto» ×3 (competidores ×1 desde el 1-dic), 5 pilares (`ideas/pilares.json`; desde el 1-dic «¿Qué hacer si…?» y «Costumbres» sustituyen a «Pruébalo» y «Lo cotidiano»), abogado del diablo, ~45 ideas, 5 finalistas del subagente y elección final por el agente principal. **`/votar`** (opcional): el usuario vota ideas y el generador aprende su gusto (`tools/votos.py`, `ideas/votos.json`); nunca bloquea el flujo automático.
 - **Distribución:** Instagram Reels, YouTube Shorts y TikTok vía el conector de **Metricool** (`/distribuir`, `docs/DISTRIBUCION.md`). Huecos
   **14:30 y 19:30** Europe/Madrid, FIJADOS por el usuario. Textos «🤯 TÍTULO + emoji» + 5 hashtags y pregunta en el primer comentario (IG/YT):
   no necesitan OK; se programan y se informa después.

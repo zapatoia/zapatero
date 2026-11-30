@@ -330,7 +330,7 @@
    "senal": "temporada (publicar finales dic)",
    "estado": "reserva",
    "ronda": "2026-11-28-prueba",
-   "pilar": "explorar",
+   "pilar": "costumbres",
    "gancho_pantalla": "¿POR QUÉ 12 UVAS?",
    "voto_usuario": "voto usuario 1-dic: si (curiosidad; mucha gente no sabe por qué lo hace)",
    "gancho_elegido_usuario": "¿Por qué comemos 12 uvas en Nochevieja?"
@@ -467,7 +467,7 @@
    ],
    "ventana": "19–21 dic",
    "voto_usuario": "voto usuario 30-nov: meh (el hook engancha pero duda de que el giro recompense)",
-   "pilar": "pruebalo"
+   "pilar": "retirado:pruebalo"
   },
   {
    "titulo": "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
@@ -502,7 +502,7 @@
    "fuentes": [
     "por verificar (datos marcados en el giro)"
    ],
-   "pilar": "pruebalo"
+   "pilar": "retirado:pruebalo"
   },
   {
    "titulo": "Doblar un papel 42 veces llegaría a la Luna",
@@ -566,7 +566,7 @@
    "fuentes": [
     "por verificar (datos marcados en el giro)"
    ],
-   "pilar": "pruebalo"
+   "pilar": "retirado:pruebalo"
   },
   {
    "titulo": "El hotel infinito: lleno y aún te dan habitación",
@@ -630,7 +630,7 @@
    "fuentes": [
     "por verificar (datos marcados en el giro)"
    ],
-   "pilar": "pruebalo"
+   "pilar": "retirado:pruebalo"
   },
   {
    "titulo": "Mira esto 30 segundos y luego una pared blanca (imagen persistente)",
@@ -646,7 +646,7 @@
    "fuentes": [
     "por verificar (datos marcados en el giro)"
    ],
-   "pilar": "pruebalo"
+   "pilar": "retirado:pruebalo"
   },
   {
    "titulo": "¿Cuántos veranos te quedan?",
@@ -675,6 +675,103 @@
    "gancho_pantalla": "AÑOS MIRANDO EL MÓVIL",
    "voto_usuario": "voto usuario 1-dic: si (todo el que ve el vídeo está justo mirando el móvil)",
    "gancho_elegido_usuario": "¿Cuántos años de tu vida vas a pasar mirando el móvil?"
+  },
+  {
+   "titulo": "Tu coche cae al agua: tienes un minuto y no es para llamar al 112",
+   "categoria": "quehacer",
+   "pilar": "quehacer",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "Lo que hay que hacer es: cinturón, ventanilla y fuera en el primer minuto, antes de que el agua apriete; con el coche hundido, la puerta no abre (protocolo de supervivencia, por verificar).",
+   "gancho_pantalla": "¿TU COCHE SE HUNDE?",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: si (le gusta si se hace con un buen gancho visual)",
+   "gancho_elegido_usuario": "Tu coche se sale de la carretera y cae al agua… ¿y ahora qué?"
+  },
+  {
+   "titulo": "Te quedas encerrado en un ascensor: no se va a caer",
+   "categoria": "quehacer",
+   "pilar": "quehacer",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "Un ascensor cuelga de varios cables y cada uno aguanta él solo todo el peso, además de frenos de seguridad; lo que hay que hacer es pulsar la alarma y no forzar la puerta (por verificar).",
+   "gancho_pantalla": "¿ENCERRADO EN EL ASCENSOR?",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: si",
+   "gancho_elegido_usuario": "¿Qué haces si te quedas encerrado en un ascensor?"
+  },
+  {
+   "titulo": "¿Por qué se te duerme el pie?",
+   "categoria": "cuerpo",
+   "pilar": "cuerpo",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "No es que se corte la sangre: aprietas un nervio y deja de mandar señales; al soltarlo se reinicia y por eso pica (por verificar).",
+   "gancho_pantalla": "¿POR QUÉ SE TE DUERME EL PIE?",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: meh (buena pregunta pero no le ve mucho juego)"
+  },
+  {
+   "titulo": "¿Por qué te entra sueño después de comer?",
+   "categoria": "cuerpo",
+   "pilar": "cuerpo",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "No es (solo) la digestión: tu reloj interno tiene un bajón natural a primera hora de la tarde, comas o no comas (por verificar).",
+   "gancho_pantalla": "¿SUEÑO DESPUÉS DE COMER?",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: si (relatable, es un vídeo que vería)",
+   "gancho_elegido_usuario": "Terminas de comer y los ojos se te cierran solos."
+  },
+  {
+   "titulo": "¿Y si la Luna estuviera tan cerca como la Estación Espacial?",
+   "categoria": "escala",
+   "pilar": "escala",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "Taparía casi todo el cielo, y sus mareas arrasarían las costas (por verificar).",
+   "gancho_pantalla": "LA LUNA A 400 KM",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: si (puede tener un buen gancho visual)",
+   "gancho_elegido_usuario": "Sales a la calle y la Luna ocupa medio cielo."
+  },
+  {
+   "titulo": "¿Por qué decimos «¡salud!» cuando alguien estornuda?",
+   "categoria": "costumbres (posible pilar)",
+   "pilar": "costumbres",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "La costumbre viene de cuando un estornudo podía ser señal de una enfermedad grave; se deseaba salud o «Jesús» como protección (origen por verificar).",
+   "gancho_pantalla": "¿POR QUÉ DECIMOS «SALUD»?",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: si (muy interesante, le ha gustado mucho)",
+   "gancho_elegido_usuario": "¿Por qué decimos «salud» cuando alguien estornuda?"
+  },
+  {
+   "titulo": "¿Por qué chocamos las copas al brindar?",
+   "categoria": "costumbres (posible pilar)",
+   "pilar": "costumbres",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01c",
+   "concepto": "La versión más contada (veneno que salpica de una copa a otra) es probablemente un mito; la explicación real es más simple (por verificar).",
+   "gancho_pantalla": "¿POR QUÉ CHOCAMOS LAS COPAS?",
+   "fuentes": [
+    "por verificar"
+   ],
+   "voto_usuario": "voto usuario 1-dic: si (le interesa, se lo vería)",
+   "gancho_elegido_usuario": "¿Por qué chocamos las copas al brindar?"
   }
  ],
  "descartadas": [
@@ -872,6 +969,21 @@
    "titulo": "Tu ojo dominante: el dedo que salta",
    "motivo": "voto del usuario 1-dic: no (no le llama, sin motivo claro)",
    "ronda": "votacion-2026-12-01b"
+  },
+  {
+   "titulo": "¿Cuántos libros te quedan por leer en tu vida?",
+   "motivo": "voto del usuario 1-dic: no (su público objetivo no lee muchos libros, no les aplica)",
+   "ronda": "votacion-2026-12-01c"
+  },
+  {
+   "titulo": "Toda la humanidad cabe en un terrón de azúcar",
+   "motivo": "voto del usuario 1-dic: no (no le gusta ni la curiosidad ni el vocabulario (espacio vacío de los átomos))",
+   "ronda": "votacion-2026-12-01c"
+  },
+  {
+   "titulo": "Mira esta espiral 20 segundos y luego tu mano",
+   "motivo": "voto del usuario 1-dic: no (el típico experimento que marea la vista, súper visto)",
+   "ronda": "votacion-2026-12-01c"
   }
  ],
  "rendimiento": {

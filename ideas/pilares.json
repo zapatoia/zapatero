@@ -3,19 +3,19 @@
  "actualizado": "2026-12-01",
  "pilares": [
   {
-   "id": "pruebalo",
-   "nombre": "Pruébalo tú ahora",
-   "que_es": "Experimento que el espectador hace MIENTRAS ve el vídeo, SIN materiales (solo ojos, manos o la propia pantalla), con un efecto que funciona de verdad en pantalla; luego, la explicación.",
+   "id": "costumbres",
+   "nombre": "Costumbres que haces sin saber por qué",
+   "que_es": "Algo que TODOS hacemos sin pensar (decir «¡salud!», chocar las copas, comer 12 uvas) y su origen real, mejor si desmonta la versión que todo el mundo cuenta. Gancho de situación (el momento en que lo haces) o afirmación que desmiente el mito.",
    "si": [
-    "punto ciego (tapa un ojo y mira la cruz)",
-    "imagen persistente (mira esto 30 s)",
-    "cronostasis (el primer segundo dura más)",
-    "aprieta tu uña"
+    "¿por qué comemos 12 uvas en Nochevieja?",
+    "¿por qué decimos «¡salud!» cuando alguien estornuda?",
+    "¿por qué chocamos las copas al brindar?"
    ],
    "no": [
-    "necesita un objeto (tubo de papel, huevo)",
-    "trucos ya machacados (anular, Stroop)"
-   ]
+    "costumbres de nicho o de otros países que tu público no hace",
+    "orígenes sin fuente fiable contados como hecho: si hay varias versiones, decirlo"
+   ],
+   "nota": "Añadido por el usuario el 1-dic («muy buen pilar»), sustituye a «Pruébalo tú ahora». Ojo con los datos: los orígenes de costumbres tienen muchas leyendas; verificar y presentar la versión con fuente."
   },
   {
    "id": "escala",
@@ -83,6 +83,11 @@
    "id": "cotidiano",
    "nombre": "Lo cotidiano esconde algo",
    "motivo": "5 votos: 0 sí, 1 meh, 4 no (1-dic). Vídeos 25 y 26 eran de este pilar."
+  },
+  {
+   "id": "pruebalo",
+   "nombre": "Pruébalo tú ahora",
+   "motivo": "1-dic: al usuario le gustan cada vez menos los experimentos (38 % de gusto en 13 votos; la espiral, «el típico experimento que marea»). Sus «sí» (punto ciego, imagen persistente, cronostasis) quedan en la reserva pero ya no se eligen."
   }
  ]
 }

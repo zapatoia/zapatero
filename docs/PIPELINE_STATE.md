@@ -40,8 +40,8 @@
 | Clientes | `clientes/aura-espai/` | vídeo de muestra; no entra en el kit |
 
 ## 5. Generador de ideas (estado 1-dic)
-- **5 pilares** (`ideas/pilares.json`; el 5.º, **«¿Qué hacer si…?» bien ejecutado** —emergencias tuyas con solución inesperada, no plagas—, lo añadió el usuario el 1-dic tras el reel de la silla): **Pruébalo tú ahora** (sin materiales; gusto 38 %, vigilar), **Escala imposible**, **Tu cuerpo y tu cerebro
-  (lo que te pasa a ti)** (el favorito) y **Tu vida en números** (nuevo, sustituye a «Lo cotidiano», retirado por 0 «sí»). Fuera: mitos y «qué hacer si» de plagas o de casa sin giro.
+- **5 pilares** (`ideas/pilares.json`; cambios del usuario el 1-dic: entran **«¿Qué hacer si…?» bien ejecutado** —emergencias tuyas con solución inesperada, no plagas— y **«Costumbres que haces sin saber por qué»**; sale **«Pruébalo tú ahora»**): **Costumbres**, **Escala imposible**, **Tu cuerpo y tu cerebro
+  (lo que te pasa a ti)** (el favorito) y **Tu vida en números** (sustituye a «Lo cotidiano», retirado por 0 «sí») y **¿Qué hacer si…?**. Fuera: mitos y «qué hacer si» de plagas o de casa sin giro.
 - **Rúbrica /140:** «Cena» ×3 y **«Tu gusto» ×3** (estricto: 5 solo para «sí» votados de pilares con gusto ≥ 0,7); competidores, patrón y arbitraje ×1.
   Regla de chispa: `cena` ≤ 2 no pasa. La rúbrica aún no acierta con el gusto del usuario (media «sí» < «no»): por eso pesan votos y reglas.
 - **Ronda:** ~45 ideas dentro de pilares (los «sí» de la reserva entran siempre), filtro, top 10 verificado (**abriendo la fuente** en las webs
@@ -72,7 +72,6 @@
 - (30-nov) Precio de lanzamiento real de Spyrex y quitar el 29,99 € tachado; subir zip y textos a Gumroad y reembolso de 7 días; probar el kit en Mac/Windows.
 - (30-nov) Restricción de enlaces de Instagram: pedir revisión, quitar el enlace de la bio unos días. Search Console: mirar el sitemap.
 - (30-nov) Estilo 3.0 (en espera; pedir de nuevo los vídeos de referencia) y servicio de vídeos para negocios (Aura Espai: idioma y voz).
-- (1-dic) «Pruébalo» como pilar (38 % de gusto) y «costumbres que haces sin saber por qué» como posible pilar (12 uvas: «sí»): comprobar en la próxima votación.
 - **Recordar al usuario (`/resume-session` lo menciona):**
   00. **TANDA MENSUAL DE ANUNCIOS DE SPYREX:** cada mes, 4 versiones nuevas (gancho distinto, otros clips; nunca resubir el mismo MP4) cada 3–4 días
       a las 21:30. 1.ª tanda: 2, 5, 9 y 12-dic. La siguiente, después del 12-dic, con el gancho que mejor haya funcionado.
