@@ -1,6 +1,6 @@
 # PIPELINE_STATE — estado ACTUAL del proyecto
 
-> Última actualización: 2026-12-01 (sesión del 30-nov/1-dic, rama `claude/happy-hypatia-yjil94`, todo también en `main`).
+> Última actualización: 2026-12-01 (sesión `docs/sessions/2026-11-30-03.md`, rama `claude/happy-hypatia-yjil94`; todo lo de la sesión, salvo este guardado, también en `main`).
 > **Este documento solo guarda lo VIGENTE** (aligerado el 1-dic: pesaba 97 KB y cada sesión lo leía entero). Todo el historial hasta el
 > 1-dic, sin borrar nada, está en [`docs/archivo/PIPELINE_STATE-historial-hasta-2026-12-01.md`](archivo/PIPELINE_STATE-historial-hasta-2026-12-01.md);
 > el detalle de cada sesión, en `docs/sessions/`; lo de cada día de la tarea automática, en `docs/automatizacion/`.
@@ -96,3 +96,4 @@
 - 2026-11-30 07:47 (tarea automática): documental 25 «Tu calendario de 2026 volverá a servir en 2037» (escenas_calendario.py: calendario de pared reutilizable); programado IG/YT/TikTok 30-nov 14:30. Log: docs/automatizacion/2026-11-30.md
 - [2026-11-30-02](sessions/2026-11-30-02.md) — **rebranding a Por Eso.TV** (Instagram perdido): portada morada, @poreso.tv en web/kit/anuncios, anuncios re-renderizados y reprogramados en las cuentas nuevas, dominio spyrex.bio, imagen al compartir, cola a 0; restricción de enlaces en Instagram.
 - [2026-11-30-02](sessions/2026-11-30-02.md) (2.ª parte) — garantía 7 días, Search Console, enlace en YouTube, análisis del estilo 3.0 (en espera), skill de Instagram revisada y catálogo de ganchos aplicado (`gancho_formula`).
+- [2026-11-30-03](sessions/2026-11-30-03.md) — **votaciones (45 votos, 12 reglas, ganchos), generador con 4 pilares** («Tu vida en números» sustituye a «Lo cotidiano»), «Tu gusto» ×3, abogado del diablo, cola del usuario (padres → 1-dic 07:47); **análisis del sistema**: arreglo de métricas (anuncios/cancelados), fuentes de datos en la red, gancho visual obligatorio, PIPELINE_STATE aligerado.
