@@ -55,7 +55,7 @@
   }
  ],
  "activo": 0,
- "contador": 3,
+ "contador": 4,
  "asignaciones": {
   "23-cubo-rubik": {
    "id": "gancho_tipo",
@@ -71,6 +71,11 @@
    "id": "gancho_tipo",
    "brazo": "A",
    "valor": "pregunta directa («¿Por qué…?»)"
+  },
+  "26-lapiz-grafeno": {
+   "id": "gancho_tipo",
+   "brazo": "B",
+   "valor": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"
   }
  },
  "cerrados": []

@@ -1,0 +1,205 @@
+{
+ "titulo": "Cada vez que escribes con un lápiz, rompes capas de grafeno",
+ "formato": "vertical 1080x1920 (TikTok / Reels)",
+ "tope_caracteres": 1200,
+ "pausa": 0.42,
+ "sfx": true,
+ "bucle": true,
+ "gancho_pantalla": "TU LÁPIZ ESCONDE UN SUPERMATERIAL",
+ "experimento": {
+  "variable": "gancho_tipo",
+  "brazo": "B",
+  "nota": "situación en 2.ª persona («Escribes tu nombre con un lápiz…») con la pregunta después («¿Cómo es posible?»)"
+ },
+ "visual": {
+  "protagonista": "objeto sin personaje (lápiz gigante que escribe solo) + gato en la hamaca",
+  "paleta": "propia (grafito oscuro + papel crema + carbono en red hexagonal)",
+  "gancho": "transformación: el trazo se ve con lupa y es una pila de hojas de átomos",
+  "estructura": "zoom de lo cotidiano al átomo → por qué escribe → historia (cinta, Nobel) → dato wow → bucle",
+  "transiciones": "card / zoom / mask / whip"
+ },
+ "lineas": [
+  {
+   "texto": "Escribes tu nombre con un lápiz...",
+   "tts": "Escribes tu nombre con un lápiz...",
+   "key": "con un lápiz",
+   "escena": {
+    "tipo": "lapiz",
+    "surface": "grafito",
+    "modo": "gancho",
+    "capas_word": "capas",
+    "super_word": "supermaterial",
+    "preg_word": "posible",
+    "camara_fija": true,
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "y sin darte cuenta, vas arrancando capas de un supermaterial.",
+   "tts": "y sin darte cuenta, vas arrancando capas de un supermaterial.",
+   "key": "un supermaterial"
+  },
+  {
+   "texto": "¿Cómo es posible?",
+   "tts": "¿Cómo es posible?",
+   "key": "posible"
+  },
+  {
+   "texto": "La mina del lápiz no lleva plomo:",
+   "tts": "La mina del lápiz no lleva plomo:",
+   "key": "no lleva plomo",
+   "escena": {
+    "tipo": "mina",
+    "surface": "clay",
+    "plomo_word": "plomo",
+    "grafito_word": "grafito",
+    "arcilla_word": "arcilla",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "es grafito, mezclado con un poco de arcilla.",
+   "tts": "es grafito, mezclado con un poco de arcilla.",
+   "key": "un poco de arcilla"
+  },
+  {
+   "texto": "Y el grafito, visto muy de cerca, es como un libro:",
+   "tts": "Y el grafito, visto muy de cerca, es como un libro:",
+   "key": "como un libro",
+   "escena": {
+    "tipo": "libro",
+    "surface": "noche",
+    "libro_word": "libro",
+    "hojas_word": "hojas",
+    "atomo_word": "átomo",
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "hojas de carbono, una encima de otra.",
+   "tts": "hojas de carbono, una encima de otra.",
+   "key": "una encima de otra"
+  },
+  {
+   "texto": "Cada hoja tiene el grosor de un solo átomo.",
+   "tts": "Cada hoja tiene el grosor de un solo átomo.",
+   "key": "un solo átomo"
+  },
+  {
+   "texto": "Y están tan poco pegadas que, al rozar el papel, se sueltan y se quedan ahí.",
+   "tts": "Y están tan poco pegadas que, al rozar el papel, se sueltan y se quedan ahí.",
+   "key": "se quedan ahí",
+   "escena": {
+    "tipo": "desliz",
+    "surface": "pizarra",
+    "roza_word": "rozar",
+    "suelta_word": "sueltan",
+    "escribe_word": "escribe",
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Por eso el lápiz escribe.",
+   "tts": "Por eso el lápiz escribe.",
+   "key": "escribe"
+  },
+  {
+   "texto": "En un milímetro de mina caben unos 3 millones de hojas.",
+   "tts": "En un milímetro de mina caben unos tres millones de hojas.",
+   "key": "3 millones",
+   "escena": {
+    "tipo": "millones",
+    "surface": "dark",
+    "mm_word": "milímetro",
+    "cuenta_word": "caben",
+    "fin_word": "millones",
+    "transicion": "zoom"
+   }
+  },
+  {
+   "texto": "En 2004, dos científicos arrancaron una sola hoja... con cinta adhesiva.",
+   "tts": "En dos mil cuatro, dos científicos arrancaron una sola hoja... con cinta adhesiva.",
+   "key": "con cinta adhesiva",
+   "escena": {
+    "tipo": "cinta",
+    "surface": "clay",
+    "anio_word": "2004",
+    "cinta_word": "cinta",
+    "grafeno_word": "grafeno",
+    "nobel_word": "Nobel",
+    "transicion": "card"
+   }
+  },
+  {
+   "texto": "La llamaron grafeno, y en 2010 les dieron el Nobel de Física.",
+   "tts": "La llamaron grafeno, y en dos mil diez les dieron el Nobel de Física.",
+   "key": "el Nobel de Física"
+  },
+  {
+   "texto": "Es más fuerte que el acero:",
+   "tts": "Es más fuerte que el acero:",
+   "key": "más fuerte que el acero",
+   "escena": {
+    "tipo": "hamaca",
+    "surface": "blue",
+    "acero_word": "acero",
+    "hamaca_word": "hamaca",
+    "gato_word": "gato",
+    "bigote_word": "bigotes",
+    "transicion": "mask"
+   }
+  },
+  {
+   "texto": "una hamaca de grafeno de un metro cuadrado aguantaría a un gato de 4 kilos...",
+   "tts": "una hamaca de grafeno de un metro cuadrado aguantaría a un gato de cuatro kilos...",
+   "key": "un gato de 4 kilos"
+  },
+  {
+   "texto": "y pesaría lo que uno de sus bigotes.",
+   "tts": "y pesaría lo que uno de sus bigotes.",
+   "key": "uno de sus bigotes"
+  },
+  {
+   "texto": "Pásaselo al que muerde el lápiz.",
+   "tts": "Pásaselo al que muerde el lápiz.",
+   "key": "muerde el lápiz",
+   "escena": {
+    "tipo": "lapiz",
+    "surface": "grafito",
+    "modo": "cierre",
+    "camara_fija": true,
+    "transicion": "whip"
+   }
+  },
+  {
+   "texto": "Así que ojo, porque cada vez que",
+   "tts": "Así que ojo... porque cada vez que…",
+   "key": "cada vez que"
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "Geim y Novoselov, Nobel de Física 2010 por el grafeno; lo obtuvieron de grafito (como el de los lápices) con cinta adhesiva; capa de un átomo; el material más fino y más resistente; hamaca de 1 m² que aguantaría un gato de 4 kg y pesaría como uno de sus bigotes (0,77 mg)",
+   "url": "https://www.nobelprize.org/prizes/physics/2010/press-release/"
+  },
+  {
+   "dato": "Aislamiento del grafeno en 2004 (Novoselov, Geim et al., Science 306, 666)",
+   "url": "https://www.science.org/doi/10.1126/science.1102896"
+  },
+  {
+   "dato": "La mina del lápiz es grafito mezclado con arcilla; no lleva plomo",
+   "url": "https://en.wikipedia.org/wiki/Pencil"
+  },
+  {
+   "dato": "El grafito son capas de grafeno apiladas y poco unidas (fuerzas de van der Waals) que se deslizan: por eso deja marca en el papel; separación entre capas 0,335 nm → 1 mm ≈ 3 millones de capas (cálculo: 1e-3/0,335e-9 = 2,99 millones)",
+   "url": "https://en.wikipedia.org/wiki/Graphite"
+  },
+  {
+   "dato": "Las marcas de lápiz contienen grafito y posiblemente láminas de pocas capas de grafeno",
+   "url": "https://www.sciencenews.org/article/graphite-flatland-carbon-sheets-may-rival-nanotubes"
+  }
+ ],
+ "qa_aceptadas": {
+  "zona_segura": "medido en revision/derecha.jpg (recortes x 750–1080, y 700–1536 en 14 momentos del final) y en la hoja: a la derecha de x=950 solo hay fondos a sangre (mesa, degradados, bokeh, viñeta, papel de la escena «desliz» a sangre) y el borde del papel/regla (≤ 8 px); ningún texto, píldora ni objeto clave pasa de x=950. Arriba (1,4 %, 0,25 s) = la medalla y la cinta al entrar, transitorio."
+ }
+}

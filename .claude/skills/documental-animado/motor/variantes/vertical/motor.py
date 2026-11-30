@@ -1689,6 +1689,8 @@ from escenas_rubik import instalar as _inst_rubik          # noqa: E402
 _inst_rubik(Vertical, globals())
 from escenas_calendario import instalar as _inst_calendario          # noqa: E402
 _inst_calendario(Vertical, globals())
+from escenas_lapiz import instalar as _inst_lapiz          # noqa: E402
+_inst_lapiz(Vertical, globals())
 
 from escenas_spyrex import instalar as _inst_spyrex          # noqa: E402
 _inst_spyrex(Vertical, globals())

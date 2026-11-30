@@ -363,6 +363,15 @@ Corrige y vuelve a revisar hasta que todo pase.
 - Cambio de año sin mover nada: la cabecera hace un flip y la rejilla se queda quieta («no se mueve ni un día»).
 - Escenas en `escenas_calendario.py`: `pared` (gancho / cierre), `comparar`, `semanas`, `rueda`, `anios`, `pascua`; superficies nuevas `pared` y `mesa`.
 
+**Documental 26 (30 nov 2026, «Tu lápiz esconde un supermaterial»): tarea automática, gancho B (situación en 2.ª persona + pregunta)**
+- Piezas nuevas reutilizables en `escenas_lapiz.py`: `G["lapiz"]` (lápiz hexagonal con punta afilada, cualquier tamaño y ángulo), `G["red_hex"]`
+  (red de carbono / panal), `G["hoja_iso"]` (lámina de átomos en isométrico, apilable), `G["gato"]` (gato sentado, bigote resaltable).
+- `pildora()` recoloca x dentro de 40–950 en coordenadas ABSOLUTAS: no llamarla dentro de `c.translate()` (se desplaza); para escalar con
+  resorte, usar `pill_pop` (escala alrededor del centro real).
+- Escenas con papel/superficie clara abajo: `banda(c)` (degradado oscuro bajo y≈1060) para que el subtítulo se lea.
+- Gancho y cierre con `"camara_fija": true` y el estado en función de un único progreso (firma escrita p 0→1 / rebobinada 1→0): bucle 0,0.
+- Escenas en `escenas_lapiz.py`: `lapiz` (gancho / cierre), `mina`, `libro`, `desliz`, `millones`, `cinta`, `hamaca`; superficies nuevas `grafito` y `pizarra`.
+
 **VARIEDAD VISUAL VIGILADA (pedido del usuario, 28 nov 2026)**
 - Antes de diseñar las escenas, leer el `guion.json` de los **5 últimos documentales** y su campo `visual`. El nuevo vídeo debe cambiar respecto
   al anterior en al menos 3 de estos 5 y no repetir combinación exacta con ninguno de los 5: **protagonista** (cara_b / persona_t / mano / objeto
