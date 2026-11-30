@@ -1,0 +1,183 @@
+{
+ "video": "/home/user/zapatero/clientes/aura-espai/final/aura-espai.mp4",
+ "duracion_s": 24.85,
+ "nivel": {
+  "lufs": -14.0,
+  "dbtp": -2.0,
+  "ok": true
+ },
+ "zona_segura": {
+  "pct_muestras": {
+   "arriba": 19.2,
+   "abajo": 2.0,
+   "derecha": 15.2
+  },
+  "tramo_s": {
+   "arriba": 4.5,
+   "abajo": 0.5,
+   "derecha": 3.5
+  },
+  "ok": false,
+  "aceptada": "medido en la prueba: arriba y derecha = fondos a sangre (cielo, montañas del Pirineo, degradados arena) y la portada del fotograma 0; los avisos del gancho solo pasan por arriba mientras caen (≈0,2 s). Textos, píldoras, tarjeta y logo dentro de x ≤ 900 e y ≥ 240."
+ },
+ "contenido": {
+  "hallazgos": [],
+  "ok": true
+ },
+ "voz_cuadro_0": {
+  "onset_s": 0.3066,
+  "pico_cuadro0_db": -180.0,
+  "primera_palabra_s": 0.3,
+  "video_cuadro0_rms_db": -180.0,
+  "margen_s": 0.3,
+  "ok": true
+ },
+ "pausas": {
+  "pausa_max_s": 0.595,
+  "hueco_entre_marcas_s": 0.728,
+  "fin_voz_s": 24.735,
+  "cierre_s": 0.11,
+  "ok": true
+ },
+ "palabras_completas": {
+  "n": 11,
+  "peor": {
+   "w": "masajes.",
+   "t": 17.521,
+   "caida_db": 19.5,
+   "desde_db": -36.0
+  },
+  "malas": [],
+  "detalle": [
+   {
+    "w": "verdad?",
+    "t": 2.847,
+    "caida_db": 17.8,
+    "desde_db": -38.9
+   },
+   {
+    "w": "Vella",
+    "t": 5.034,
+    "caida_db": 4.5,
+    "desde_db": -10.2
+   },
+   {
+    "w": "parar.",
+    "t": 6.556,
+    "caida_db": 17.9,
+    "desde_db": -35.5
+   },
+   {
+    "w": "pilates.",
+    "t": 10.699,
+    "caida_db": 12.1,
+    "desde_db": -35.7
+   },
+   {
+    "w": "noche.",
+    "t": 13.383,
+    "caida_db": 17.8,
+    "desde_db": -16.2
+   },
+   {
+    "w": "cuidarte:",
+    "t": 15.024,
+    "caida_db": 15.5,
+    "desde_db": -22.4
+   },
+   {
+    "w": "masajes.",
+    "t": 17.521,
+    "caida_db": 19.5,
+    "desde_db": -36.0
+   },
+   {
+    "w": "Espai.",
+    "t": 18.647,
+    "caida_db": 18.8,
+    "desde_db": -16.8
+   },
+   {
+    "w": "cuerpo.",
+    "t": 21.234,
+    "caida_db": 16.8,
+    "desde_db": -33.2
+   },
+   {
+    "w": "clase...",
+    "t": 23.087,
+    "caida_db": 15.6,
+    "desde_db": -39.1
+   },
+   {
+    "w": "verdad.",
+    "t": 24.67,
+    "caida_db": 9.8,
+    "desde_db": -36.4
+   }
+  ],
+  "ok": true
+ },
+ "literal_final": {
+  "ok": false,
+  "fallas": [
+   "distinta «jata» por «hatha»",
+   "distinta «spy» por «espai»"
+  ],
+  "motivos": [],
+  "aceptadas": [
+   [
+    [
+     "bella"
+    ],
+    [
+     "vella"
+    ],
+    "homófonos"
+   ],
+   [
+    [
+     "¿Cuánto"
+    ],
+    [
+     "¿Cuánto"
+    ],
+    "marca de 1.02 s pero 0.32 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ],
+    "marca de 0.54 s pero 0.16 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "y"
+    ],
+    [
+     "y"
+    ],
+    "marca de 0.60 s pero 0.15 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "¿Cuánto"
+    ],
+    [
+     "¿Cuánto"
+    ],
+    "marca de 1.02 s pero 0.32 s de voz continua: es la pausa, no una vocal alargada"
+   ]
+  ],
+  "aceptada": "medido: «jata» es como se pronuncia «hatha» en español (Whisper lo escribe así); «Aura Espai» (17,9–18,7 s): Whisper en catalán transcribe el tramo como «AureSpai» y la energía muestra E-s (17,94–18,02 s) + cierre de /p/ + «ái»: la marca se oye entera, enlazada con «Aura»; «Bella» = «Vella» (homófonos)."
+ },
+ "transitorios": {
+  "n": 0,
+  "t": [],
+  "ok": true
+ },
+ "ok": true
+}

@@ -1,0 +1,16 @@
+{
+ "total": 0,
+ "llamadas": [],
+ "total_es": 351,
+ "llamadas_es": [
+  {
+   "linea": 1,
+   "who": "D",
+   "texto": "¿Cuánto hace que no respiras... de verdad? En pleno centro de Andorra la Vella hay un espacio para parar. Kundalini, hatha, yin, yoga aéreo y pilates. De siete de la mañana... a nueve de la noche. Y terapias para cuidarte: reiki, sonoterapia y masajes. Áura Espái. Calma tu mente, cuida tu cuerpo. Ven a probar tu primera clase... y respira de verdad.",
+   "caracteres": 351,
+   "modelo": "eleven_v4",
+   "seed": 771572729,
+   "fecha": "2026-11-30 11:48"
+  }
+ ]
+}

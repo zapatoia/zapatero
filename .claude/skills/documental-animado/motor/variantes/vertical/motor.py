@@ -241,13 +241,17 @@ class Vertical(ES.Estilo):
         r = rrc(x0, yc, w, h, 30)
         c.drawRRect(r, skia.Paint(AntiAlias=True, Color=color("#000000", .45 * a), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 22)))
         c.drawRRect(r, relleno("#0A0E1A", .86 * a))
-        c.drawRRect(r, trazo(ACENTO_PORTADA, 5, a))
+        acc_p = self.guion.get("portada_acento", ACENTO_PORTADA); tin_p = self.guion.get("portada_tinta", TINTA_ETIQUETA)   # vídeos de clientes
+        c.drawRRect(r, trazo(acc_p, 5, a))
         y = yc - dy * (len(lin) - 1) / 2
         for l in lin:
             texto(c, l, x0, y, fp, "#FFFFFF", alfa=a, sombra=(3, 10, .5)); y += dy
         tag = "POR ESO.TV"; ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2
-        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno(ACENTO_PORTADA, a))
-        texto(c, tag, x0, ty, ft, TINTA_ETIQUETA, alfa=a, tracking=.04)
+        if "portada_etiqueta" in self.guion:
+            tag = str(self.guion["portada_etiqueta"] or "").strip().upper(); tw = ancho(tag, ft) + 40
+            if not tag: return
+        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno(acc_p, a))
+        texto(c, tag, x0, ty, ft, tin_p, alfa=a, tracking=.04)
 
     def escena_completa(self, L, e, t, img=False):
         s = e["spec"]; sup = s.get("surface", "dark")
@@ -1688,6 +1692,11 @@ _inst_calendario(Vertical, globals())
 
 from escenas_spyrex import instalar as _inst_spyrex          # noqa: E402
 _inst_spyrex(Vertical, globals())
+try:                                                            # vídeos de clientes (no va en el kit Spyrex)
+    from escenas_aura import instalar as _inst_aura      # noqa: E402
+    _inst_aura(Vertical, globals())
+except ImportError:
+    pass
 
 
 def escenas(e):

@@ -1,0 +1,11 @@
+{
+ "ok": false,
+ "tts": "¿Cuánto hace que no respiras... de verdad? En pleno centro de Andorra la Vella hay un espacio para parar. Kundalini, hatha, yin, yoga aéreo y pilates. De siete de la mañana... a nueve de la noche. Y terapias para cuidarte: reiki, sonoterapia y masajes. Áura Espái. Calma tu mente, cuida tu cuerpo. Ven a probar tu primera clase... y respira de verdad.",
+ "modelo": "eleven_v4",
+ "n_motivos": 1,
+ "motivos": [
+  "texto: «cuanto hace que no respiras de verdad en pleno centro de andorra la bella hay un espacio para parar kundalini jata yin yoga aereo y pilates de siete de la manana a nueve de la noche y terapias para cuidarte reiki sonoterapia y masajes aura spy calma tu mente cuida tu cuerpo ven a probar tu primera clase y respira de verdad» ≠ «cuanto hace que no respiras de verdad en pleno centro de andorra la vella hay un espacio para parar kundalini hatha yin yoga aereo y pilates de siete de la manana a nueve de la noche y terapias para cuidarte reiki sonoterapia y masajes aura espai calma tu mente cuida tu cuerpo ven a probar tu primera clase y respira de verdad»"
+ ],
+ "literal": "¿Cuánto hace que no respiras? De verdad. En pleno centro de Andorra la Bella hay un espacio para parar. Kundalini, jata, yin, yoga aéreo y pilates. De 7 de la mañana a 9 de la noche. Y terapias para cuidarte. Reiki, sonoterapia y masajes. Aura Spy. Calma tu mente. Cuida tu cuerpo. Ven a probar tu primera clase y respira de verdad.",
+ "p_es": 0.9991
+}

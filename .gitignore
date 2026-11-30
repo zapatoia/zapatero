@@ -9,3 +9,8 @@ anuncios/*/final/*.mp4
 anuncios/*/clips/
 anuncios/*/revision/
 anuncios/*/.render/
+
+# Vídeos de clientes: MP4 finales y revisiones fuera del repo
+clientes/*/final/*.mp4
+clientes/*/revision/
+clientes/*/.render/

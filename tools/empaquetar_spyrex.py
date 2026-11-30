@@ -46,6 +46,7 @@ def main():
     copia("motor/nucleo"); copia("motor/herramientas"); copia("motor/sfx"); copia("motor/marca/LEEME.txt")
     copia("motor/variantes/vertical")
     (DST / "motor/variantes/vertical/outro.py").unlink()
+    (DST / "motor/variantes/vertical/escenas_aura.py").unlink(missing_ok=True)      # módulo de un cliente
     copia("motor/variantes/documental/vendor/countries-50m.json")
     for f in ("instalar.sh", "instalar.ps1", "instalar.py", "voz_ia.py"): copia(f"instalar/{f}")
     copia("env.ejemplo")

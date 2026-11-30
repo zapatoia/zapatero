@@ -1,0 +1,168 @@
+{
+ "titulo": "Aura Espai · ¿Cuánto hace que no respiras de verdad? (reel de prueba para el cliente)",
+ "formato": "vertical 1080x1920 (reel de cliente, ≤ 30 s)",
+ "cliente": "Aura Espai, centro de ioga y terapias, C/ Na Maria Pla 10, Andorra la Vella · auraespai.com · @auraespai",
+ "tope_caracteres": 500,
+ "pausa": 0.34,
+ "sfx": true,
+ "bucle": true,
+ "gancho_pantalla": "¿CUÁNTO HACE QUE NO RESPIRAS?",
+ "portada_etiqueta": "AURA ESPAI",
+ "portada_acento": "#09635C",
+ "portada_tinta": "#FFFFFF",
+ "fuentes": [
+  "https://www.auraespai.com/ (qui som, equip, adreça, horari 9:00-20:00 dl-dv, +376 846 141)",
+  "https://www.auraespai.com/ioga-andorra/ (Kundalini, Hatha, Chi Kung, Nidra...; 1 sola classe 15 €)",
+  "https://www.auraespai.com/activitats/ (horari: primera classe Kundalini 07:00, últimes fins a les 21:00, de dilluns a divendres)",
+  "https://www.auraespai.com/terapies/ (Reiki, sonoteràpia, massatges, reflexologia...)"
+ ],
+ "lineas": [
+  {
+   "texto": "¿Cuánto hace que no respiras de verdad?",
+   "tts": "¿Cuánto hace que no respiras... de verdad?",
+   "key": "de verdad",
+   "escena": {
+    "tipo": "respira",
+    "surface": "arena",
+    "modo": "gancho",
+    "transicion": "cut",
+    "calma_word": "verdad",
+    "avisos": [
+     "Reunión a las 9:00",
+     "37 mensajes nuevos",
+     "¿Llegas ya?",
+     "Factura pendiente",
+     "Batería al 5 %",
+     "Recordatorio: ¡no olvides!"
+    ]
+   }
+  },
+  {
+   "texto": "En pleno centro de Andorra la Vella",
+   "tts": "En pleno centro de Andorra la Vella",
+   "key": "Andorra la Vella",
+   "escena": {
+    "tipo": "valle",
+    "surface": "valle",
+    "transicion": "zoom",
+    "pin_word": "Andorra",
+    "puerta_word": "espacio"
+   }
+  },
+  {
+   "texto": "hay un espacio para parar.",
+   "tts": "hay un espacio para parar.",
+   "key": "para parar"
+  },
+  {
+   "texto": "Kundalini, hatha, yin, yoga aéreo y pilates.",
+   "tts": "Kundalini, hatha, yin, yoga aéreo y pilates.",
+   "key": "yoga aéreo",
+   "escena": {
+    "tipo": "clases",
+    "surface": "arena",
+    "transicion": "card",
+    "items": [
+     {
+      "word": "Kundalini",
+      "txt": "KUNDALINI",
+      "pose": "loto"
+     },
+     {
+      "word": "hatha",
+      "txt": "HATHA",
+      "pose": "arbol"
+     },
+     {
+      "word": "yin",
+      "txt": "YIN",
+      "pose": "pinza"
+     },
+     {
+      "word": "aéreo",
+      "txt": "AÉREO",
+      "pose": "aereo"
+     },
+     {
+      "word": "pilates",
+      "txt": "PILATES",
+      "pose": "plancha"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "De siete de la mañana a nueve de la noche.",
+   "tts": "De siete de la mañana... a nueve de la noche.",
+   "key": "nueve de la noche",
+   "escena": {
+    "tipo": "horario",
+    "surface": "valle",
+    "transicion": "mask",
+    "manana_word": "mañana",
+    "noche_word": "noche",
+    "etiqueta": "DE LUNES A VIERNES"
+   }
+  },
+  {
+   "texto": "Y terapias para cuidarte: reiki, sonoterapia y masajes.",
+   "tts": "Y terapias para cuidarte: reiki, sonoterapia y masajes.",
+   "key": "para cuidarte",
+   "escena": {
+    "tipo": "terapias",
+    "surface": "arena",
+    "transicion": "whip",
+    "items": [
+     {
+      "word": "reiki",
+      "txt": "REIKI",
+      "ico": "reiki"
+     },
+     {
+      "word": "sonoterapia",
+      "txt": "SONOTERAPIA",
+      "ico": "cuenco"
+     },
+     {
+      "word": "masajes",
+      "txt": "MASAJES",
+      "ico": "piedras"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Aura Espai. Calma tu mente, cuida tu cuerpo.",
+   "tts": "Áura Espái. Calma tu mente, cuida tu cuerpo.",
+   "key": "cuida tu cuerpo",
+   "escena": {
+    "tipo": "marca",
+    "surface": "arena",
+    "transicion": "zoom",
+    "logo": "marca/logo.png",
+    "l1_word": "Calma",
+    "l1_txt": "Calma tu mente,",
+    "l2_word": "cuida",
+    "l2_txt": "cuida tu cuerpo.",
+    "pie_txt": "auraespai.com"
+   }
+  },
+  {
+   "texto": "Ven a probar tu primera clase... y respira de verdad.",
+   "tts": "Ven a probar tu primera clase... y respira de verdad.",
+   "key": "respira de verdad",
+   "escena": {
+    "tipo": "respira",
+    "surface": "arena",
+    "modo": "cierre",
+    "transicion": "mask",
+    "rotulo_word": "respira",
+    "rotulo_txt": "RESPIRA"
+   }
+  }
+ ],
+ "qa_aceptadas": {
+  "literal_final": "medido: «jata» es como se pronuncia «hatha» en español (Whisper lo escribe así); «Aura Espai» (17,9–18,7 s): Whisper en catalán transcribe el tramo como «AureSpai» y la energía muestra E-s (17,94–18,02 s) + cierre de /p/ + «ái»: la marca se oye entera, enlazada con «Aura»; «Bella» = «Vella» (homófonos).",
+  "zona_segura": "medido en la prueba: arriba y derecha = fondos a sangre (cielo, montañas del Pirineo, degradados arena) y la portada del fotograma 0; los avisos del gancho solo pasan por arriba mientras caen (≈0,2 s). Textos, píldoras, tarjeta y logo dentro de x ≤ 900 e y ≥ 240."
+ }
+}
