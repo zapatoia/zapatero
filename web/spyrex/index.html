@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spyrex</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Spyrex: el kit para Claude que convierte una frase en un documental animado vertical, con voz y subtítulos. 9,99 €, pago único.">
+<meta property="og:title" content="Spyrex · Escribe una frase. Recibe un documental animado.">
+<meta property="og:description" content="Vídeos verticales animados con voz y subtítulos para TikTok, Reels y Shorts. 9,99 €, pago único.">
+<meta property="og:image" content="media/parpado.jpg">
+<meta name="theme-color" content="#0B1024">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: landing oscura con el color de los propios vídeos (azul tinta + oro de subtítulo). Héroe = frase escrita → móvil reproduciendo;
+   después: galería de móviles reales, contraste «a mano / con Spyrex», 3 pasos, anatomía de un vídeo, para quién, precio, FAQ. */
+:root{
+  --ink:#0B1024;        /* fondo: el azul noche de los vídeos */
+  --ink-2:#121935;      /* superficies */
+  --ink-3:#1A2348;      /* superficies elevadas */
+  --line:#28335F;
+  --paper:#F4F1E8;      /* texto principal, blanco cálido */
+  --mist:#A3ABCF;       /* texto secundario */
+  --gold:#FFB83D;       /* el oro de los subtítulos: acento y compra */
+  --gold-ink:#2A1A00;
+  --sky:#74AEFF;        /* el azul de las palabras resaltadas */
+  --ok:#4FD69C;
+  --f-display:"Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --f-body:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r-phone:34px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:800;line-height:1.02;margin:0;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
+.eyebrow{font:600 .78rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.sec{padding-block:clamp(64px,9vw,120px)}
+.sec-head{display:grid;gap:14px;max-width:720px;margin-bottom:clamp(32px,5vw,56px)}
+.sec-head h2{font-size:clamp(2rem,5vw,3.4rem)}
+.sec-head p{color:var(--mist);font-size:1.08rem;max-width:58ch}
+.hl{color:var(--gold)}
+.hl-sky{color:var(--sky)}
+
+/* ---------- botón de compra ---------- */
+.buy{display:inline-flex;align-items:center;gap:.7em;background:var(--gold);color:var(--gold-ink);text-decoration:none;
+  font:800 1.08rem/1 var(--f-display);letter-spacing:-.01em;padding:1.05em 1.5em;border-radius:999px;
+  box-shadow:0 10px 30px -8px rgba(255,184,61,.55), inset 0 -3px 0 rgba(0,0,0,.18)}
+.buy svg{width:1.1em;height:1.1em}
+.buy:focus-visible,.snd:focus-visible,summary:focus-visible,.ghost:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media (prefers-reduced-motion: no-preference){.buy{transition:transform .15s, box-shadow .15s}.buy:hover{transform:translateY(-2px);box-shadow:0 16px 36px -8px rgba(255,184,61,.7), inset 0 -3px 0 rgba(0,0,0,.18)}}
+.ghost{color:var(--paper);font-weight:600;text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:2px}
+.ghost:hover{border-color:var(--gold)}
+.trust{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mist);font-size:.9rem}
+.trust span{display:inline-flex;align-items:center;gap:6px}
+.trust svg{width:16px;height:16px;color:var(--ok);flex:none}
+
+/* ---------- barra superior ---------- */
+.top{position:relative;z-index:2}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
+.logo{font:800 1.5rem/1 var(--f-display);letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--gold);display:grid;place-items:center;font-style:normal}
+.logo i svg{width:16px;height:16px}
+.top .price-mini{font:600 .92rem var(--f-body);color:var(--mist)}
+.top .price-mini b{color:var(--paper)}
+
+/* ---------- héroe ---------- */
+.hero{position:relative;padding-block:clamp(20px,4vw,48px) clamp(56px,8vw,100px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;
+  background:radial-gradient(closest-side, rgba(116,174,255,.18), transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative}
+.hero h1{font-size:clamp(2.6rem,6.6vw,5.2rem);margin-top:18px}
+.hero h1 .line2{display:block;color:var(--gold)}
+.hero .lead{margin-top:22px;font-size:clamp(1.05rem,1.6vw,1.22rem);color:#D5D9EE;max-width:50ch}
+.hero .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:30px}
+.price-tag{display:flex;flex-direction:column;gap:2px}
+.price-tag b{font:800 1.9rem/1 var(--f-display)}
+.price-tag span{color:var(--mist);font-size:.85rem}
+.hero .trust{margin-top:22px}
+
+/* terminal: la frase que escribes */
+.term{margin-top:30px;background:var(--ink-2);border:1px solid var(--line);border-radius:18px;overflow:hidden;max-width:560px;
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.term-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);font:500 .74rem var(--f-mono);color:var(--mist)}
+.term-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.term-bar span{margin-left:8px}
+.term-body{padding:16px 18px 18px;font:400 .9rem/1.7 var(--f-mono);min-height:13.2em}
+.term .you{color:var(--paper)}
+.term .you::before{content:"› ";color:var(--gold);font-weight:600}
+.term .caret{display:inline-block;width:.55em;height:1.1em;background:var(--gold);vertical-align:-.18em;margin-left:2px}
+@media (prefers-reduced-motion: no-preference){.term .caret{animation:blink 1s steps(1) infinite}}
+@keyframes blink{50%{opacity:0}}
+.term ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:2px;color:var(--mist)}
+.term li{display:flex;gap:10px}
+.term li::before{content:"✓";color:var(--ok);font-weight:600}
+.term li.done{color:var(--paper)}
+.term li.done::before{content:"▶";color:var(--gold)}
+.term li.wait{opacity:.0}
+
+/* móvil */
+.phone{position:relative;aspect-ratio:9/16;border-radius:var(--r-phone);background:#000;padding:9px;max-width:100%;
+  box-shadow:0 0 0 1.5px #3A4578, 0 40px 80px -30px rgba(0,0,0,.85), 0 0 120px -40px rgba(255,184,61,.35)}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:calc(var(--r-phone) - 9px);background:var(--ink-3)}
+.phone::after{content:"";position:absolute;top:17px;left:50%;transform:translateX(-50%);width:28%;height:20px;border-radius:99px;background:#000;opacity:.9}
+.hero .phone{width:min(360px,100%);margin-inline:auto}
+.snd{position:absolute;right:18px;bottom:18px;z-index:2;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+  background:rgba(11,16,36,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--paper);
+  font:600 .8rem var(--f-body);padding:9px 13px;border-radius:99px}
+.snd svg{width:16px;height:16px}
+.snd[aria-pressed="true"]{background:var(--gold);color:var(--gold-ink)}
+.hero-phone{position:relative}
+.sticker{position:absolute;z-index:3;font:800 .82rem/1.15 var(--f-display);padding:10px 14px;border-radius:14px;background:var(--paper);color:var(--ink);
+  box-shadow:0 14px 30px -12px rgba(0,0,0,.6);max-width:170px}
+.sticker small{display:block;font:500 .72rem var(--f-body);color:#4B5277;margin-top:2px}
+.sticker.s1{left:-6%;top:12%;transform:rotate(-5deg)}
+.sticker.s2{right:-4%;bottom:22%;transform:rotate(4deg);background:var(--gold);color:var(--gold-ink)}
+.sticker.s2 small{color:#5A3D00}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:0}
+  .hero .copy{display:contents}
+  .hero .copy > *{order:2}
+  .hero .copy > .eyebrow,.hero .copy > h1,.hero .copy > .lead{order:0}
+  .hero-phone{order:1;margin-top:28px}
+  .hero .phone{width:min(250px,64vw)}
+  .sticker{font-size:.72rem;padding:8px 11px;max-width:140px}
+  .sticker.s1{left:0;top:8%}.sticker.s2{right:0;bottom:18%}
+}
+
+/* ---------- galería ---------- */
+.gallery{background:linear-gradient(180deg,var(--ink) 0%,#0E1530 100%);border-block:1px solid var(--line)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+.clip{display:grid;gap:12px;margin:0}
+.clip .phone{--r-phone:26px;padding:6px}
+.clip .phone video,.clip .phone img{border-radius:20px}
+.clip .phone::after{top:11px;height:14px}
+.clip .snd{right:12px;bottom:12px;padding:7px 10px;font-size:.74rem}
+.clip figcaption{font:600 .95rem/1.3 var(--f-body)}
+.clip figcaption span{display:block;color:var(--mist);font-weight:500;font-size:.84rem;margin-top:2px}
+.strip-note{margin-top:28px;color:var(--mist);font-size:.95rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.strip-note svg{width:18px;height:18px;color:var(--gold)}
+@media (max-width:900px){
+  .strip-scroll{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+  .strip-scroll::-webkit-scrollbar{display:none}
+  .strip{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(56vw,240px)}
+  .clip{scroll-snap-align:start}
+}
+
+/* ---------- contraste ---------- */
+.versus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.5vw,28px)}
+.side{border-radius:24px;padding:clamp(24px,3.5vw,40px);display:grid;gap:22px;align-content:start}
+.side h3{font-size:1.5rem}
+.side.manual{background:var(--ink-2);border:1px solid var(--line)}
+.side.manual ol{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:m}
+.side.manual li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;color:#C9CEE6;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.side.manual li::before{counter-increment:m;content:counter(m);font:600 .78rem var(--f-mono);color:var(--mist);width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.side.manual li em{font-style:normal;font:500 .78rem var(--f-mono);color:#FF8A73;white-space:nowrap}
+.side.manual .sum{color:var(--mist);font-size:.95rem}
+.side.spyrex{background:var(--gold);color:var(--gold-ink);position:relative;overflow:hidden}
+.side.spyrex::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:28px solid rgba(255,255,255,.22)}
+.side.spyrex .big{font:800 clamp(2rem,4.4vw,3.2rem)/1 var(--f-display);letter-spacing:-.03em}
+.side.spyrex .cmd{background:var(--gold-ink);color:var(--paper);border-radius:14px;padding:16px 18px;font:400 .95rem/1.5 var(--f-mono);position:relative;z-index:1}
+.side.spyrex .cmd b{color:var(--gold);font-weight:600}
+.side.spyrex p{font-weight:600;max-width:36ch;position:relative;z-index:1}
+@media (max-width:820px){.versus{grid-template-columns:1fr}}
+
+/* ---------- pasos ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);counter-reset:s}
+.step{background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:12px;align-content:start}
+.step .n{font:800 3.4rem/1 var(--f-display);color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+.step h3{font-size:1.3rem}
+.step p{color:var(--mist)}
+.step code{font:500 .86rem var(--f-mono);color:var(--paper);background:var(--ink-3);padding:2px 7px;border-radius:6px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* ---------- anatomía ---------- */
+.anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
+.anat .phone{--r-phone:30px;padding:7px}
+.anat .col{display:grid;gap:clamp(20px,3vw,34px)}
+.feat{display:grid;gap:6px}
+.feat h3{font:700 1.12rem/1.2 var(--f-display);letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.feat h3 i{width:34px;height:34px;flex:none;border-radius:10px;background:var(--ink-3);border:1px solid var(--line);display:grid;place-items:center;color:var(--gold)}
+.feat h3 i svg{width:18px;height:18px}
+.feat p{color:var(--mist);font-size:.96rem}
+.anat .col.l .feat{text-align:right}
+.anat .col.l .feat h3{flex-direction:row-reverse}
+@media (max-width:900px){
+  .anat{grid-template-columns:1fr}
+  .anat .phone-wrap{order:-1;width:min(260px,70vw);margin-inline:auto}
+  .anat .col.l .feat{text-align:left}.anat .col.l .feat h3{flex-direction:row}
+}
+
+/* ---------- para quién ---------- */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.who div{border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:grid;gap:6px;background:linear-gradient(160deg,var(--ink-2),var(--ink))}
+.who b{font:700 1.05rem var(--f-display)}
+.who span{color:var(--mist);font-size:.94rem}
+
+/* ---------- precio ---------- */
+.pricing{background:radial-gradient(ellipse at 50% 0%, rgba(255,184,61,.14), transparent 60%)}
+.price-card{max-width:760px;margin:0 auto;background:var(--paper);color:var(--ink);border-radius:30px;padding:clamp(28px,5vw,56px);
+  display:grid;gap:26px;box-shadow:0 50px 100px -40px rgba(0,0,0,.8)}
+.price-card .eyebrow{color:#9A5A00}
+.price-card h2{font-size:clamp(2rem,5vw,3rem)}
+.price-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 20px}
+.price-row .amount{font:800 clamp(4rem,12vw,6.4rem)/.85 var(--f-display);letter-spacing:-.05em}
+.price-row .amount small{font-size:.42em;letter-spacing:-.02em}
+.price-row .terms{display:grid;gap:4px;padding-bottom:8px;font-weight:600}
+.price-row .terms span{color:#5A6185;font-weight:500;font-size:.92rem}
+.anchor{background:#EAE5D6;border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;font-size:.98rem}
+.anchor svg{width:26px;height:26px;color:#9A5A00}
+.incl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.incl li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.incl svg{flex:none;width:20px;height:20px;color:#1E9E62;margin-top:3px}
+@media (max-width:640px){.incl{grid-template-columns:1fr}}
+.price-card .buy{justify-self:start;font-size:1.2rem}
+.price-card .trust{color:#5A6185}
+.price-card .trust svg{color:#1E9E62}
+.need{border-top:1px dashed #C9C2AE;padding-top:22px;display:grid;gap:10px}
+.need h3{font:700 1rem var(--f-display);letter-spacing:0}
+.need ul{margin:0;padding-left:1.1em;display:grid;gap:4px;color:#3D4366;font-size:.95rem}
+.pending{font:500 .8rem var(--f-mono);color:#9A5A00}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;display:grid;gap:12px}
+.faq details{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font:700 1.08rem/1.3 var(--f-display);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 1.6rem/1 var(--f-body);color:var(--gold);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:#C9CEE6;padding-bottom:20px;max-width:65ch}
+
+/* ---------- cierre ---------- */
+.final{text-align:center}
+.final h2{font-size:clamp(2.4rem,7vw,5rem);max-width:16ch;margin:0 auto}
+.final p{color:var(--mist);margin:20px auto 0;max-width:48ch;font-size:1.08rem}
+.final .buy{margin-top:32px}
+.final .trust{justify-content:center;margin-top:20px}
+footer{border-top:1px solid var(--line);color:var(--mist);font-size:.86rem}
+footer .wrap{display:grid;gap:10px;padding-block:32px 110px}
+footer a{color:var(--paper)}
+
+/* ---------- barra de compra fija (móvil) ---------- */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(11,16,36,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);padding:12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%)}
+.dock.on{transform:none}
+@media (prefers-reduced-motion: no-preference){.dock{transition:transform .3s ease}}
+.dock b{font:800 1.05rem var(--f-display)}
+.dock span{display:block;color:var(--mist);font-size:.78rem}
+.dock .buy{padding:.8em 1.2em;font-size:.98rem}
+@media (min-width:901px){.dock{display:none}}
+
+/* entrada suave (el estado de reposo es visible) */
+@media (prefers-reduced-motion: no-preference){
+  .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
+  @keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Spyrex, inicio"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#2A1A00"><path d="M8 5.5v13l10.5-6.5z"/></svg></i>Spyrex</a>
+    <a class="ghost price-mini" href="#precio"><b>9,99 €</b> · pago único</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="copy">
+      <div class="eyebrow rise">Kit para Claude · Animación + voz</div>
+      <h1 class="rise d1">Escribe una frase.<span class="line2">Recibe un documental animado.</span></h1>
+      <p class="lead rise d2">Spyrex convierte cualquier tema en un vídeo vertical animado, con voz natural, subtítulos palabra a palabra y efectos de sonido. Listo para subir a TikTok, Reels y Shorts.</p>
+
+      <div class="term rise d3" aria-label="Ejemplo de uso: escribes una frase y Spyrex hace el vídeo">
+        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>Claude · Spyrex</span></div>
+        <div class="term-body">
+          <div class="you" id="prompt">Hazme un vídeo sobre por qué nos tiembla el párpado</div>
+          <ul id="log">
+            <li>Guion con datos y fuentes reales</li>
+            <li>Voz grabada y comprobada palabra a palabra</li>
+            <li>Escenas animadas a medida del tema</li>
+            <li>Subtítulos sincronizados y efectos</li>
+            <li class="done" id="out">parpado.mp4 listo · 1080×1920 · 1:21</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="buy js-buy" href="#precio">Quiero Spyrex
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="price-tag"><b>9,99 €</b><span>Pago único · sin suscripción</span></div>
+      </div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga al momento</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Vídeos ilimitados</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Sin saber editar</span>
+      </div>
+    </div>
+
+    <div class="hero-phone">
+      <div class="phone">
+        <video src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ejemplo de vídeo hecho con Spyrex: un viaje al centro de la Tierra"></video>
+        <button class="snd" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Oír la voz</span></button>
+      </div>
+      <div class="sticker s1" aria-hidden="true">Hecho con una frase<small>«…un agujero hasta el centro de la Tierra»</small></div>
+      <div class="sticker s2" aria-hidden="true">Sin editar nada<small>Ni un solo fotograma a mano</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery sec" id="ejemplos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Hechos con Spyrex</div>
+      <h2>Mira lo que sale de <span class="hl">una sola frase</span></h2>
+      <p>Vídeos reales, tal y como salieron del kit. Toca cualquiera para oír la voz.</p>
+    </div>
+    <div class="strip-scroll">
+      <div class="strip">
+        <figure class="clip"><div class="phone"><video data-src="media/parpado.mp4" poster="media/parpado.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: el párpado que tiembla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>¿Por qué te tiembla el párpado?<span>Cuerpo humano</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/rubik.mp4" poster="media/rubik.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: el cubo de Rubik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>43 trillones de posiciones<span>Cifras que ruedan</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/venganza.mp4" poster="media/venganza.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: dormir por venganza"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>Dormir tarde por venganza<span>Psicología</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/mapa.mp4" poster="media/mapa.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: el centro del mapa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>¿Quién es el centro del mapa?<span>Mapas animados</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/antepasados.mp4" poster="media/antepasados.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: tus antepasados"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>Tus antepasados se duplican<span>Historia</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/mosquitos.mp4" poster="media/mosquitos.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: un mundo sin mosquitos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>¿Y si no hubiera mosquitos?<span>«¿Qué pasaría si…?»</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/barba.mp4" poster="media/barba.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: afeitarse la barba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>¿Afeitarse la hace más fuerte?<span>Mitos desmontados</span></figcaption></figure>
+        <figure class="clip"><div class="phone"><video data-src="media/dia.mp4" poster="media/dia.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Oír: siempre de día"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><span>Voz</span></button></div>
+          <figcaption>¿Y si siempre fuera de día?<span>Naturaleza</span></figcaption></figure>
+      </div>
+    </div>
+    <p class="strip-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7z"/></svg>Cada vídeo es distinto: Spyrex dibuja las escenas que pide tu tema, no rellena una plantilla.</p>
+  </div>
+</section>
+
+<section class="sec" id="diferencia">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">La diferencia</div>
+      <h2>Lo que antes era una tarde entera, ahora es <span class="hl">una frase</span></h2>
+    </div>
+    <div class="versus">
+      <div class="side manual">
+        <h3>Hacerlo a mano</h3>
+        <ol>
+          <li>Investigar y escribir el guion<em>horas</em></li>
+          <li>Grabar la voz y repetir tomas<em>horas</em></li>
+          <li>Animar cada escena<em>muchas horas</em></li>
+          <li>Sincronizar los subtítulos<em>horas</em></li>
+          <li>Buscar y colocar los sonidos<em>horas</em></li>
+        </ol>
+        <p class="sum">Y saber usar programas de animación y edición que cuestan meses de aprender.</p>
+      </div>
+      <div class="side spyrex">
+        <h3>Con Spyrex</h3>
+        <div class="big">Escribes. Esperas.<br>Lo subes.</div>
+        <div class="cmd"><b>›</b> Hazme un vídeo sobre <b>lo que tú quieras</b></div>
+        <p>Claude hace el guion, la voz, la animación, los subtítulos y el sonido. Tú recibes el MP4 terminado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="como" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Cómo funciona</div>
+      <h2>Tres pasos. El primero solo lo haces una vez.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n" aria-hidden="true">1</div><h3>Instálalo</h3><p>Descargas Spyrex y le dices a Claude que lo instale. Él se encarga de todo; tarda unos minutos.</p></div>
+      <div class="step"><div class="n" aria-hidden="true">2</div><h3>Pide tu vídeo</h3><p>Escribe <code>Hazme un vídeo sobre…</code> y el tema que quieras: historia, ciencia, tu negocio, lo que se te ocurra.</p></div>
+      <div class="step"><div class="n" aria-hidden="true">3</div><h3>Súbelo</h3><p>Recibes un MP4 vertical de 45 segundos a minuto y medio, listo para TikTok, Instagram Reels y YouTube Shorts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec gallery" id="dentro">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Por dentro</div>
+      <h2>Cada vídeo trae todo lo que hace que <span class="hl-sky">la gente no deslice</span></h2>
+      <p>No es solo animación bonita. Spyrex sigue las reglas de los vídeos que retienen: se aprendieron vídeo a vídeo, corrigiendo lo que fallaba.</p>
+    </div>
+    <div class="anat">
+      <div class="col l">
+        <div class="feat"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></i>Gancho en el primer segundo</h3><p>La voz arranca casi al instante con una pregunta o un dato que obliga a quedarse.</p></div>
+        <div class="feat"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Escenas a medida</h3><p>Mapas con vuelo de cámara, cifras que ruedan, gráficos, personajes y dibujos que ilustran cada frase.</p></div>
+        <div class="feat"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h13"/></svg></i>Guion con fuentes</h3><p>Datos comprobados y fuentes guardadas. Lo dudoso no se cuenta como si fuera cierto.</p></div>
+      </div>
+      <div class="phone-wrap"><div class="phone"><img src="media/parpado.jpg" alt="Fotograma de un vídeo de Spyrex: un personaje con el ojo tembloroso y subtítulos grandes" loading="lazy"></div></div>
+      <div class="col">
+        <div class="feat"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></i>Voz natural y revisada</h3><p>Voz de ElevenLabs en una sola toma. Se escucha de nuevo y se comprueba palabra a palabra que dice lo que pone el guion.</p></div>
+        <div class="feat"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 17h4"/></svg></i>Subtítulos palabra a palabra</h3><p>Grandes, legibles y sincronizados con la voz. La palabra clave se resalta en color.</p></div>
+        <div class="feat"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></i>Final en bucle + 101 sonidos</h3><p>La última frase enlaza con la primera, así el vídeo se vuelve a ver solo. Y efectos de sonido reales en cada cambio de escena.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="para-quien">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Para quién es</div>
+      <h2>Si quieres publicar sin salir en cámara, es para ti</h2>
+    </div>
+    <div class="who">
+      <div><b>Creadores sin cara</b><span>Canales de curiosidades, historia o ciencia que necesitan publicar a diario.</span></div>
+      <div><b>Negocios</b><span>Explica tu producto o tu sector con vídeos que se ven hasta el final.</span></div>
+      <div><b>Profes y divulgadores</b><span>Convierte una lección en un minuto que tus alumnos sí ven.</span></div>
+      <div><b>Gestores de redes</b><span>Contenido animado para tus clientes sin contratar a un animador.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pricing" id="precio">
+  <div class="wrap">
+    <div class="price-card">
+      <div class="eyebrow">Spyrex · kit completo</div>
+      <h2>Un pago. Todos los vídeos que quieras.</h2>
+      <div class="price-row">
+        <div class="amount">9,99<small> €</small></div>
+        <div class="terms">Pago único<span>Sin suscripción ni cuotas. Es tuyo para siempre.</span></div>
+      </div>
+      <div class="anchor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M5 11V7a7 7 0 0 1 14 0v4M6 11l1 9h10l1-9"/></svg>
+        <span>Cuesta menos que un menú del día, y lo amortizas con tu primer vídeo.</span></div>
+      <ul class="incl">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>El kit de animación y voz para Claude</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>El comando «Hazme un vídeo sobre…»</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Mapas, cifras, gráficos y escenas a medida</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Biblioteca de 101 efectos de sonido</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Subtítulos y final en bucle automáticos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Guía de instalación paso a paso</li>
+      </ul>
+      <a class="buy js-buy" id="buy-main" href="#precio">Comprar Spyrex · 9,99 €
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="pending" id="pending" hidden>Enlace de compra pendiente: se activa al poner el de Gumroad.</div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Pago seguro con tarjeta</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga inmediata por email</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Precio fijo, sin ofertas que caducan</span>
+      </div>
+      <div class="need">
+        <h3>Lo que necesitas aparte (para que no haya sorpresas)</h3>
+        <ul>
+          <li>Un ordenador con Mac, Windows o Linux.</li>
+          <li>Claude con plan de pago (Pro o superior) para usar Claude Code.</li>
+          <li>Una cuenta de ElevenLabs para la voz. Tiene plan gratuito para probar; la voz se paga allí, no aquí.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preguntas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Preguntas</div>
+      <h2>Lo que todo el mundo pregunta antes de comprar</h2>
+    </div>
+    <div class="faq">
+      <details><summary>¿Necesito saber programar o editar vídeo?</summary><p>No. Hablas con Claude en español, como en un chat. Él instala el kit, escribe el guion, genera la voz, anima y te entrega el MP4.</p></details>
+      <details><summary>¿Cuánto tarda en hacer un vídeo?</summary><p>Depende de tu ordenador y de lo largo que sea el vídeo. Tú solo escribes la frase; mientras se hace, puedes dedicarte a otra cosa.</p></details>
+      <details><summary>¿Puedo usar mi propia voz?</summary><p>Sí. Puedes elegir cualquier voz de ElevenLabs o clonar la tuya en tu cuenta de ElevenLabs y usarla en todos tus vídeos.</p></details>
+      <details><summary>¿Los vídeos son míos? ¿Puedo monetizarlos?</summary><p>Los vídeos que haces con Spyrex son tuyos. Para usarlos en canales que ganan dinero, revisa que tu plan de ElevenLabs permite el uso comercial de la voz.</p></details>
+      <details><summary>¿Es una suscripción?</summary><p>No. Pagas 9,99 € una vez y haces todos los vídeos que quieras. Los únicos costes aparte son los de Claude y ElevenLabs, que pagas directamente a ellos.</p></details>
+      <details><summary>¿Sobre qué temas puedo hacer vídeos?</summary><p>Sobre casi cualquier cosa que se pueda explicar en un minuto: historia, ciencia, geografía, salud, curiosidades, tu negocio. Spyrex busca los datos y dibuja las escenas que pide cada tema.</p></details>
+      <details><summary>¿En qué idioma salen?</summary><p>Spyrex está pensado y probado en español: guion, voz y subtítulos.</p></details>
+      <details><summary>¿Y si tengo un problema al instalarlo?</summary><p>La guía te lleva paso a paso, y Claude resuelve casi todo solo. Si te atascas, escríbeme por Instagram a <a href="https://ig.me/m/telocuentobro" target="_blank" rel="noopener">@telocuentobro</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec final">
+  <div class="wrap">
+    <h2>Tu próximo vídeo está a <span class="hl">una frase</span> de distancia</h2>
+    <p>Deja de pasar tardes editando. Escribe el tema, deja que Spyrex lo anime y dedica tu tiempo a publicar.</p>
+    <a class="buy js-buy" href="#precio">Quiero Spyrex · 9,99 €
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="trust">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Pago único</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Vídeos ilimitados</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga inmediata</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--paper)">Spyrex</b> · Hecho por <a href="https://www.instagram.com/telocuentobro/" target="_blank" rel="noopener">@telocuentobro</a>. Todos los vídeos de esta página están hechos con Spyrex.</div>
+    <div>Claude es una marca de Anthropic y ElevenLabs es una marca de ElevenLabs. Spyrex es un producto independiente y no está afiliado a ninguna de las dos.</div>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <div><b>Spyrex · 9,99 €</b><span>Pago único · vídeos ilimitados</span></div>
+  <a class="buy js-buy" href="#precio" tabindex="-1">Comprar</a>
+</div>
+
+<script>
+/* ---- Enlace de compra: pega aquí el de Gumroad cuando lo tengas ---- */
+const ENLACE_COMPRA = "";   // p. ej. "https://tuusuario.gumroad.com/l/spyrex"
+
+(function(){
+  // Botones de compra
+  const buys = document.querySelectorAll(".js-buy");
+  if (ENLACE_COMPRA) {
+    buys.forEach(a => { a.href = ENLACE_COMPRA; a.target = "_blank"; a.rel = "noopener"; });
+  } else {
+    const main = document.getElementById("buy-main");
+    main.addEventListener("click", e => { e.preventDefault(); document.getElementById("pending").hidden = false; });
+  }
+
+  // Sonido: solo un vídeo con voz a la vez
+  const all = [];
+  function setSound(btn, on){
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    const s = btn.querySelector("span"); if (s && s.dataset.off === undefined) s.dataset.off = s.textContent;
+    if (s) s.textContent = on ? "Silenciar" : s.dataset.off;
+  }
+  document.querySelectorAll(".phone").forEach(ph => {
+    const v = ph.querySelector("video"), b = ph.querySelector(".snd");
+    if (!v || !b) return;
+    all.push({v, b});
+    b.addEventListener("click", () => {
+      const turnOn = v.muted;
+      all.forEach(o => { o.v.muted = true; setSound(o.b, false); });
+      if (turnOn) {
+        if (!v.src && v.dataset.src) v.src = v.dataset.src;
+        v.muted = false; v.currentTime = 0;
+        const p = v.play(); if (p && p.catch) p.catch(() => {});
+        setSound(b, true);
+      }
+    });
+  });
+
+  // Galería: cargar y reproducir solo lo que se ve
+  const lazy = document.querySelectorAll("video[data-src]");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(ents => {
+      ents.forEach(en => {
+        const v = en.target;
+        if (en.isIntersecting) {
+          if (!v.src) v.src = v.dataset.src;
+          const p = v.play(); if (p && p.catch) p.catch(() => {});
+        } else { v.pause(); }
+      });
+    }, {rootMargin: "120px", threshold: 0.35});
+    lazy.forEach(v => io.observe(v));
+  } else {
+    lazy.forEach(v => { v.src = v.dataset.src; v.autoplay = true; });
+  }
+
+  // Barra de compra fija en móvil: aparece al pasar el héroe y se esconde en el precio
+  const dock = document.getElementById("dock");
+  const hero = document.querySelector(".hero"), price = document.getElementById("precio");
+  if ("IntersectionObserver" in window) {
+    let pastHero = false, inPrice = false;
+    const upd = () => { const on = pastHero && !inPrice; dock.classList.toggle("on", on); dock.setAttribute("aria-hidden", on ? "false" : "true"); };
+    new IntersectionObserver(e => { pastHero = !e[0].isIntersecting; upd(); }).observe(hero);
+    new IntersectionObserver(e => { inPrice = e[0].isIntersecting; upd(); }, {threshold: 0.15}).observe(price);
+  }
+
+  // La frase que se escribe sola (en reposo ya se ve completa)
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const temas = [
+    ["por qué nos tiembla el párpado", "parpado.mp4 listo · 1080×1920 · 1:21"],
+    ["qué pasaría si cavaras hasta el centro de la Tierra", "agujero.mp4 listo · 1080×1920 · 2:33"],
+    ["cuántas posiciones tiene un cubo de Rubik", "rubik.mp4 listo · 1080×1920 · 1:04"],
+    ["por qué el mapa pone a Europa en el centro", "mapa.mp4 listo · 1080×1920 · 0:35"]
+  ];
+  const prompt = document.getElementById("prompt"), log = document.getElementById("log"), out = document.getElementById("out");
+  if (reduce || !prompt) return;
+  const items = [...log.querySelectorAll("li")];
+  let i = 0;
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  async function ciclo(){
+    await wait(4200);
+    while (true) {
+      i = (i + 1) % temas.length;
+      const [tema, fin] = temas[i];
+      items.forEach(li => li.classList.add("wait"));
+      const base = "Hazme un vídeo sobre ";
+      prompt.textContent = "";
+      const caret = document.createElement("span"); caret.className = "caret";
+      for (let k = 0; k <= base.length + tema.length; k++) {
+        prompt.textContent = (base + tema).slice(0, k); prompt.appendChild(caret);
+        await wait(k < base.length ? 22 : 38);
+      }
+      await wait(500); caret.remove();
+      out.textContent = fin;
+      for (const li of items) { await wait(520); li.classList.remove("wait"); }
+      await wait(3800);
+    }
+  }
+  ciclo();
+})();
+</script>
+</body>
+</html>
