@@ -3,7 +3,7 @@
 > Creada el 2026-11-28 a petición del usuario; **rehecha el 2026-11-29** tras la prueba (ver «Prueba del 29-nov»). La lanza una **tarea
 > programada de Claude en la nube** a las **07:47 y a las 12:47 (Europe/Madrid)**, cada una en una sesión nueva y con **1 solo vídeo**
 > (las dos horas caen en ventanas de 5 h distintas del límite de sesión). **Nadie supervisa en directo**: sigue esto al pie de la letra y
-> **no preguntes nada**. Objetivo de gasto por ejecución: **≤ 25 % de la sesión y ≤ 4 % de la semana** (subido el 1-dic: el usuario casi solo usa Claude
+> **no preguntes nada**. Objetivo de gasto por ejecución: **≤ 35 % de la sesión y ≤ 5 % de la semana** (subido dos veces el 1-dic: el usuario casi solo usa Claude
 > para esta tarea y pidió gastar más uso donde mejore la calidad; ver «Uso extra para calidad» abajo). Lo que NO se relaja: no leer skills enteros
 > sin necesidad, no meter webs ni las ~45 ideas en el contexto principal, render en segundo plano.
 
@@ -71,6 +71,8 @@
    `aprendizaje/crudo/AAAA-MM-DD-<red>.json` y `python3 tools/aprendizaje.py cargar <red> <archivo>`. Después
    `python3 tools/aprendizaje.py diagnosticar` (éxito, motivo del fallo, multiplicadores, calibración de ideas, experimento).
    **Los lunes:** `python3 tools/aprendizaje.py informe` → `docs/aprendizaje/semana-*.md` y su resumen de 2 líneas en el mensaje final.
+   **Además los lunes (1-dic, uso extra):** mirar la hoja de contactos del MEJOR y del PEOR vídeo medido de la semana junto a sus métricas (salto en 3 s,
+   retención) y escribir en el informe 3 diferencias concretas de gancho, ritmo o imagen que expliquen el resultado, y 1 cambio para la semana.
    **Experimentos nuevos (usuario, 29-nov):** si el informe dice «QUEDA ≤ 1 EXPERIMENTO», proponer UNO con
    `python3 tools/aprendizaje.py proponer id=… area=… desc=… A=… B=… objetivo=…`, inspirado en las fichas de competidores
    (`ideas/biblioteca_exito.json`) y en lo aprendido (`ideas/aprendizaje.json`). Solo áreas permitidas (gancho, ritmo_visual, duracion,
@@ -103,6 +105,16 @@
      «escala»), en vez de 8 escenas sueltas sin relación.
    - **12:47:** antes de producir la `"siguiente"`, volver a pasarle el ABOGADO DEL DIABLO con ojos nuevos y verificar otra vez su dato central;
      si cae, usar un «sí» votado de la reserva (como si no hubiera `"siguiente"`).
+   - **3 versiones del arranque (1-dic, 2.ª subida):** antes del render final, preparar 3 variantes de los primeros 3 s (imagen y acción distintas, mismo
+     texto de voz) con `prueba 0 1 2.5` de cada una, y quedarse con la que mejor cumpla el gancho visual (grande, acción antes de 1 s, se entiende sin leer).
+   - **Verificación independiente de datos:** con el guion ya cerrado y ANTES de pagar la voz, un subagente nuevo (mismo modelo, sin el contexto de la
+     sesión) recibe SOLO el texto del guion y las fuentes, comprueba cada cifra y cada afirmación abriendo las fuentes permitidas y devuelve
+     «OK» o la lista de frases a corregir (máx. 10 líneas). Se corrige lo que diga antes de grabar.
+   - **Espectador de prueba:** con el vídeo renderizado, otro subagente nuevo recibe SOLO la hoja de contactos, los 3 fotogramas del gancho y el
+     texto de la voz con tiempos, y responde como un espectador de 15–35 años: ¿en qué segundo dejaría de verlo y por qué?, ¿qué no se entiende?,
+     ¿se lo mandaría a alguien? (máx. 8 líneas). Si señala un problema arreglable (escena vacía, imagen que no se entiende, tramo lento), se
+     corrige y se re-renderiza (dentro del máximo de 3 renders). Apuntar su respuesta en el log.
+   - **Textos de publicación:** escribir 3 títulos «🤯 TÍTULO + emoji» distintos y elegir el que mejor abre la pregunta (sin cambiar el estilo del usuario).
 2a. **Verificar los datos ABRIENDO la fuente (1-dic):** antes de escribir el guion, cada cifra que se diga en voz se comprueba en el texto de la fuente,
    no en el extracto del buscador. Webs permitidas en la red: es/en.wikipedia.org, www.ine.es (con «www.»), pubmed.ncbi.nlm.nih.gov, www.nasa.gov,
    www.who.int (`curl -sL <url> | python3 -c …` para buscar la cifra). Si la cifra no aparece o no coincide, se corrige o se dice como aproximación.

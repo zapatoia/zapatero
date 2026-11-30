@@ -23,7 +23,8 @@
   y TikTok (Metricool, marca `8415557`, huecos fijos **14:30 y 19:30**) → registrar para aprender → push a `main`. Guía: `docs/AUTOMATIZACION.md`.
 - Últimos vídeos: **25** calendario 2037 y **26** lápiz/grafeno (publicados el 30-nov en las 3 redes, verificado). El 21 y el 23 se cancelaron al
   cambiar de cuentas; el 24 salió en las cuentas antiguas (solo se mide en YouTube).
-- **Uso extra para calidad (1-dic, pedido del usuario):** presupuesto por ejecución ≤ 25 % de la sesión y ≤ 4 % de la semana; ronda de ideas con el
+- **Uso extra para calidad (1-dic, pedido del usuario):** presupuesto por ejecución ≤ 35 % de la sesión y ≤ 5 % de la semana (2.ª subida: 3 versiones del arranque, verificación independiente de datos,
+  espectador de prueba, 3 títulos, análisis visual del mejor/peor vídeo los lunes); ronda de ideas con el
   mismo modelo que la sesión (no Sonnet), 2 borradores de guion, revisión visual a fondo (hasta 3 renders), abogado del diablo también a las 12:47
   (`docs/AUTOMATIZACION.md` 2-extra; orden de la tarea actualizada).
 - **Mañana 1-dic 07:47:** sale de la **cola del usuario** «¿Cuántas veces más vas a ver a tus padres?» (`ideas/banco.json → cola_usuario`).
