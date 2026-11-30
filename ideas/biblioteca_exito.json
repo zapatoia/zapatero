@@ -421,6 +421,30 @@
    "motivo": "universal + paradoja + utilidad inmediata + metáfora visual clara (montaña rusa) + analogía cotidiana (móvil encendiéndose)",
    "patron": "paradoja de dos casos tuyos opuestos resuelta con una metáfora visual continua",
    "aplicable": "(1) gancho de PARADOJA con dos casos opuestos («8 horas destruido, 6 como nuevo»); (2) objeto del problema a pantalla completa en el fotograma 0 y zoom out (como el reel de la silla); (3) metáfora visual continua (onda/montaña rusa) con el protagonista montado en ella; (4) analogía con el móvil. SEÑAL: es el 2.º reel analizado sobre ciclos de sueño y alarma (con la siesta de chococlis) y el usuario votó «sí» a «¿por qué te despiertas justo antes de la alarma?» → tema del pilar cuerpo con señal fuerte. No copiamos: personaje, montaña rusa literal, subtítulos arriba."
+  },
+  {
+   "fuente": "reel analizado",
+   "fecha_analisis": "2026-11-30",
+   "aportado_por": "usuario",
+   "cuenta": "learn.by.diego4 (TikTok)",
+   "interacciones": null,
+   "tema": "eres matemáticamente casi imposible: dos loterías (tus padres y tus antepasados; el origen de la primera célula)",
+   "gancho": "Matemáticamente eres casi imposible. Para que existas tuvieron que salir bien dos loterías.",
+   "gancho_visual": "fotograma 0: un óvulo GIGANTE (más grande que la pantalla) con espermatozoides nadando; la cámara se aleja, UNO entra (~1,5 s) y el óvulo se convierte en una persona —«tú»— justo en «imposible» (~2,5 s): transformación sincronizada con la palabra clave",
+   "gancho_texto_pantalla": "subtítulo palabra a palabra arriba (dicho en gris, actual en blanco; la clave en píldora azul: «imposible», «universo»); contador que rueda (34.430.653 espermatozoides), «× 10.000.000»",
+   "gancho_voz": "Matemáticamente eres casi imposible. Para",
+   "palabras_3s": 5,
+   "t_primer_corte": 8.27,
+   "cortes_por_min": 4.7,
+   "palabras_por_s": 2.76,
+   "duracion_s": 102.3,
+   "estructura": "afirmación que te toca a ti («eres casi imposible») + PROMESA NUMERADA («dos loterías… y la segunda da vértigo»: bucle abierto que retiene hasta la mitad) → lotería 1 con cifras que ruedan (óvulos, espermatozoides, «si entra el de al lado, aquí habría otra persona», 70 billones de hijos posibles, tus abuelos, 1.000 antepasados hace 10 generaciones) → «pero esa era la fácil» → lotería 2 (la primera célula: autoridad «un biofísico de Londres», pizarra con la cuenta, 10 millones de veces la edad del universo) → matiz honesto («no dice que fuera imposible; nadie sabe aún qué») → cadena de 3.000 millones de años que nunca se rompió → «y la lleva cada persona que te cruzas hoy» → compartir EMOCIONAL",
+   "cierre": "«Envíaselo a quien hoy necesite oír que es casi imposible» y vuelve el letrero «casi imposible» con dos personas: casi bucle verbal (no visual)",
+   "sonido": "voz desde 0,0 s; efectos suaves; ritmo pausado (2,76 pal/s) y vídeo LARGO (1:42) que aun así retiene",
+   "por_que_engancha": "habla de TI (existes de milagro) con una promesa numerada que abre un bucle («la segunda da vértigo»); la imagen hace la tesis en 2,5 s (de óvulo a ti)",
+   "motivo": "escala + vida personal + emoción + promesa numerada + compartir emocional (no de broma)",
+   "patron": "promesa numerada que abre un bucle («dos razones… y la segunda da vértigo») y escala de lo personal a lo cósmico",
+   "aplicable": "(1) PROMESA NUMERADA en el gancho que guarda lo mejor para el final («hay dos… y la segunda es peor»); (2) transformación sincronizada con la palabra clave del gancho (óvulo → tú); (3) escalar de ti → tus padres → tus antepasados → el origen de la vida; (4) compartir EMOCIONAL («a quien hoy necesite oír…») como alternativa al compartir de broma; (5) matiz honesto cuando el dato es una estimación (encaja con nuestra regla de datos dudosos). OJO datos: «70 billones de hijos», «100 libros», «10 millones de veces la edad del universo» son estimaciones discutibles: si se usa algo así, verificar y decir «una estimación». Se solapa en parte con nuestro 08 (antepasados). Pilares: escala + vida en números. No copiamos: personajes, píldora azul, subtítulos arriba."
   }
  ],
  "patrones": [
@@ -505,6 +529,12 @@
   },
   {
    "patron": "paradoja de dos casos tuyos opuestos resuelta con una metáfora visual continua",
+   "fichas": 1,
+   "veces_media": null,
+   "fuente": "reel analizado (usuario)"
+  },
+  {
+   "patron": "promesa numerada que abre un bucle («dos razones… y la segunda da vértigo») y escala de lo personal a lo cósmico",
    "fichas": 1,
    "veces_media": null,
    "fuente": "reel analizado (usuario)"
