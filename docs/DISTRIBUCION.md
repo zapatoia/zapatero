@@ -28,7 +28,7 @@
 - Conector **«Metricool Social Media Management»** conectado por el usuario en claude.ai/customize/connectors. Tools en la sesión:
   `mcp__Metricool_Social_Media_Management__*` (si una sesión nueva no las ve, buscarlas con ToolSearch «metricool»).
 - `getBrandSettings` → **marca `blogId` = `8415557`**, zona horaria **`Europe/Madrid`**, redes (desde el 30-nov, rebranding a Por Eso.TV tras perder la cuenta antigua): Instagram `poreso.tv`,
-  TikTok `poreso.tv` (antes `telocuentobroo`), YouTube canal `UCw097QIiqRhLlX5ZycZ5RTw`.
+  TikTok «Por Eso TV» (cuenta nueva; antes `telocuentobroo`), Facebook página nueva `1516411118213887`, YouTube canal `UCw097QIiqRhLlX5ZycZ5RTw`.
 - `getScheduledPosts` (28-11-2026 → 28-02-2027): **vacío** (ninguna publicación programada todavía).
 - Desde el contenedor NO hay red a metricool.com (DNS bloqueado), pero da igual: el conector lo llama la infraestructura de Claude.
 
