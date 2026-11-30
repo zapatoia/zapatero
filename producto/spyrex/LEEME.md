@@ -52,4 +52,4 @@ Tus vídeos se guardan en una carpeta llamada **Spyrex** dentro de tu usuario.
 - No hace falta que entiendas lo que Claude escribe mientras trabaja: espera a que te entregue el vídeo.
 
 ## ¿Te atascas?
-Escríbeme por Instagram: **@telocuentobro** y te ayudo.
+Escríbeme por Instagram: **@poreso.tv** y te ayudo.

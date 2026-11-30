@@ -102,6 +102,10 @@ def path_de(rings, cerrar=True):
     return p
 
 
+
+# Marca del canal (30-nov, rebranding a «Por Eso.TV»): morado del logo, texto blanco en la etiqueta de la portada
+ACENTO_PORTADA, TINTA_ETIQUETA = "#A855F7", "#FFFFFF"
+
 class Vertical(ES.Estilo):
     NOMBRE = "documental-vertical"
     COLA = .40
@@ -214,7 +218,7 @@ class Vertical(ES.Estilo):
 
     def portada(self, c, gp, a):
         """PORTADA FIJA del canal (usuario, 29-nov): el fotograma 0 es la portada en Instagram y TikTok, igual en todos los vídeos nuevos:
-        etiqueta amarilla «TE LO CUENTO BRO» + título en 1–2 líneas, blanco, muy grueso, sobre placa oscura con borde amarillo, centrado en
+        etiqueta morada «POR ESO.TV» + título en 1–2 líneas, blanco, muy grueso, sobre placa oscura con borde morado, centrado en
         y≈330–520 (dentro del recorte 3:4 de la cuadrícula del perfil). Solo cambian el título y el dibujo de debajo. Se va a los ~2,6 s."""
         txt = gp["txt"].upper()
         if "portada" not in self.F:
@@ -237,13 +241,13 @@ class Vertical(ES.Estilo):
         r = rrc(x0, yc, w, h, 30)
         c.drawRRect(r, skia.Paint(AntiAlias=True, Color=color("#000000", .45 * a), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 22)))
         c.drawRRect(r, relleno("#0A0E1A", .86 * a))
-        c.drawRRect(r, trazo("#FFD23F", 5, a))
+        c.drawRRect(r, trazo(ACENTO_PORTADA, 5, a))
         y = yc - dy * (len(lin) - 1) / 2
         for l in lin:
             texto(c, l, x0, y, fp, "#FFFFFF", alfa=a, sombra=(3, 10, .5)); y += dy
-        tag = "TE LO CUENTO BRO"; ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2
-        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno("#FFD23F", a))
-        texto(c, tag, x0, ty, ft, "#0A0E1A", alfa=a, tracking=.04)
+        tag = "POR ESO.TV"; ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2
+        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno(ACENTO_PORTADA, a))
+        texto(c, tag, x0, ty, ft, TINTA_ETIQUETA, alfa=a, tracking=.04)
 
     def escena_completa(self, L, e, t, img=False):
         s = e["spec"]; sup = s.get("surface", "dark")

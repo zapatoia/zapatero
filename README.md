@@ -1,4 +1,4 @@
-# Te lo cuento bro · documentales animados verticales
+# Por Eso.TV · documentales animados verticales
 
 Fábrica de **documentales animados en vertical (9:16)** para **TikTok, Instagram Reels y YouTube Shorts**. Cada vídeo dura entre 45 s y 1:30,
 está animado al 100 % por código (mapas con vuelo de cámara, cifras que ruedan, barras, listas, flujos…) y lleva la voz del canal sincronizada

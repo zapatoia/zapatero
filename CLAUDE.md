@@ -24,7 +24,7 @@
 - **Voz:** ElevenLabs, voice_id `851ejYcv2BoNPjrkw93G`, modelo **`eleven_v4` SIN etiquetas**, una toma corrida, verificada con Whisper.
   `ELEVENLABS_API_KEY` solo del entorno: **no guardarla ni imprimirla nunca**. No cambiar de voz por cuenta propia.
 - **Final en bucle + compartir dentro de la voz, sin outro**; la última frase se regraba para enlazar con el gancho; voz a 0,30 s del inicio.
-- **Portada del canal** en el fotograma 0 («TE LO CUENTO BRO» + título). Efectos: biblioteca real `motor/sfx/` al volumen de siempre (sfx_db 8).
+- **Portada del canal** en el fotograma 0 («POR ESO.TV» + título, en morado). Efectos: biblioteca real `motor/sfx/` al volumen de siempre (sfx_db 8).
 - Datos dudosos nunca como hechos; fuentes en cada `guion.json`.
 
 ## Git y archivos

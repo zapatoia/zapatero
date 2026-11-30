@@ -5,7 +5,7 @@
 
 Toma el motor VIVO de .claude/skills/documental-animado (así cada mejora del kit entra en la siguiente versión) y le pone encima los
 archivos propios del producto (producto/spyrex/: SKILL.md, LEEME.md, LICENCIA.txt, kit.json, perfil.ejemplo.json, requirements.txt).
-Fuera: distribución, automatización, ideas, aprendizaje, lotes, la portada «TE LO CUENTO BRO» (pasa a perfil.json → etiqueta_portada,
+Fuera: distribución, automatización, ideas, aprendizaje, lotes, la portada «POR ESO.TV» (pasa a perfil.json → etiqueta_portada,
 vacía por defecto), la voz del canal, los motores horizontal / premium / kit2 y el outro antiguo.
 """
 import json, re, shutil, sys, zipfile
@@ -60,15 +60,16 @@ def main():
         ('from nucleo.compositor import tramar, hex_rgb                     # noqa: E402\n',
          'from nucleo.compositor import tramar, hex_rgb                     # noqa: E402\n'
          'from nucleo.rutas import perfil as _perfil_kit                     # noqa: E402\n'),
-        ('etiqueta amarilla «TE LO CUENTO BRO» + título', 'etiqueta amarilla (perfil.json → etiqueta_portada; vacía = sin etiqueta) + título'),
-        ('        tag = "TE LO CUENTO BRO"; ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2\n'
-         '        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno("#FFD23F", a))\n'
-         '        texto(c, tag, x0, ty, ft, "#0A0E1A", alfa=a, tracking=.04)\n',
+        ('etiqueta morada «POR ESO.TV» + título en 1–2 líneas, blanco, muy grueso, sobre placa oscura con borde morado',
+         'etiqueta amarilla (perfil.json → etiqueta_portada; vacía = sin etiqueta) + título en 1–2 líneas, blanco, muy grueso, sobre placa oscura con borde amarillo'),
+        ('# Marca del canal (30-nov, rebranding a «Por Eso.TV»): morado del logo, texto blanco en la etiqueta de la portada\n'
+         'ACENTO_PORTADA, TINTA_ETIQUETA = "#A855F7", "#FFFFFF"\n',
+         '# Colores de la portada: acento (borde y etiqueta) y texto de la etiqueta\n'
+         'ACENTO_PORTADA, TINTA_ETIQUETA = "#FFD23F", "#0A0E1A"\n'),
+        ('        tag = "POR ESO.TV"; ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2\n',
          '        tag = str(_perfil_kit().get("etiqueta_portada") or "").strip().upper()\n'
          '        if not tag: return\n'
-         '        ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2\n'
-         '        c.drawRRect(rrc(x0, ty, tw, 52, 26), relleno("#FFD23F", a))\n'
-         '        texto(c, tag, x0, ty, ft, "#0A0E1A", alfa=a, tracking=.04)\n'),
+         '        ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2\n'),
         ('PORTADA FIJA del canal (usuario, 29-nov)', 'PORTADA FIJA'),
     ])
     parchea("motor/nucleo/audio.py", [(": tools/sfx_eleven.py", "")], obligatorio=False)
@@ -105,11 +106,11 @@ def main():
         f.write_text(f.read_text(encoding="utf-8").replace("851ejYcv2BoNPjrkw93G", "voz-del-ejemplo"), encoding="utf-8")
 
     # 6 · comprobaciones: nada personal dentro
-    malas = re.compile(r"TE LO CUENTO|telocuentobro|851ejYcv2BoNPjrkw93G|zapatero|zapatoia|Metricool|ppgoncar", re.I)
+    malas = re.compile(r"TE LO CUENTO|telocuentobro|POR ESO\.TV|851ejYcv2BoNPjrkw93G|zapatero|zapatoia|Metricool|ppgoncar", re.I)
     for p in DST.rglob("*"):
         if p.is_file() and p.suffix in (".py", ".md", ".json", ".txt", ".sh", ".ps1"):
             for i, ln in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
-                if malas.search(ln) and not (p.name == "LEEME.md" and "telocuentobro" in ln):
+                if malas.search(ln) and not (p.name == "LEEME.md" and "poreso.tv" in ln.lower()):
                     sys.exit(f"empaquetar: dato personal en {p.relative_to(DST)}:{i}: {ln.strip()[:90]}")
 
     # 7 · zip

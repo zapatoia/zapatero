@@ -186,7 +186,7 @@ Corrige y vuelve a revisar hasta que todo pase.
   4. `guion.json → "bucle": true`: el vídeo corta 0,12 s después de la última palabra (`"cola_bucle"` lo cambia). Comprobar SIEMPRE con
      `PY motor.py <proy> bucle` → diferencia media primer/último fotograma ≤ 18 (OK) y mirar `revision/bucle.jpg`; si no, corregir el cierre.
   5. **PORTADA DEL CANAL (usuario, 29-nov):** con `"bucle": true` el `gancho_pantalla` se dibuja como la portada fija del canal (etiqueta
-     amarilla «TE LO CUENTO BRO» + título en MAYÚSCULAS en 1–2 líneas sobre placa oscura con borde amarillo, centrada en y≈420; el
+     morada «POR ESO.TV» + título en MAYÚSCULAS en 1–2 líneas sobre placa oscura con borde morado (`ACENTO_PORTADA` #A855F7 en `motor.py`; rebranding del 30-nov), centrada en y≈420; el
      fotograma 0 va sin subtítulo). Es igual en todos los vídeos: solo cambian el título y el dibujo. Título ≤ 6 palabras con gancho
      («¿POR QUÉ TE TIEMBLA EL OJO?»). **La primera escena deja su objeto o personaje principal por debajo de y≈560** (la placa ocupa
      y≈330–520) y bien visible en el recorte 3:4 del perfil (y 240–1680). Al distribuir, `portada_ms: 0`. Comprobar con `prueba 0`.

@@ -5,7 +5,7 @@ Lo único que está en la cuenta de Claude y hay que rehacer es lo de esta lista
 
 ## 1 · En la cuenta nueva (lo hace el usuario en claude.ai)
 1. **GitHub**: conectar la MISMA cuenta de GitHub (claude.ai/code → conectar GitHub). La app de Claude ya está instalada en el repo.
-2. **Conector de Metricool**: Ajustes → Conectores → añadir Metricool e iniciar sesión con la MISMA cuenta de Metricool (marca `telocuentobro`).
+2. **Conector de Metricool**: Ajustes → Conectores → añadir Metricool e iniciar sesión con la MISMA cuenta de Metricool (marca `8415557`, canal Por Eso.TV).
 3. **Entorno de la nube** (claude.ai/code → entornos → el entorno por defecto, o uno nuevo):
    - Acceso de red: **limitado**, con **gestores de paquetes: sí** y **servidores MCP: sí**.
    - Hosts permitidos (copiar tal cual):
