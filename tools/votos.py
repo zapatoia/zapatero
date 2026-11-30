@@ -6,6 +6,7 @@ del usuario cuando éste quiere votar unas cuantas ideas (opcional, nunca bloque
                                              de nota baja para comprobar si la rúbrica acierta), las numera y guarda qué se propuso.
   python3 tools/votos.py votar 1=si 2=no:«motivo» 3=meh …
                                              registra los votos de las ideas propuestas (si / meh / no; el motivo es opcional pero vale mucho).
+  python3 tools/votos.py regla "texto"       guarda una REGLA de gusto escrita (la deduce Claude de los motivos tras cada votación; máx. 3 por votación). Lo lee /ideas.
   python3 tools/votos.py resumen             calcula el «gusto del usuario»: multiplicadores por categoría, fórmula y tipo de fuente
                                              (solo con ≥ 3 votos por grupo; 0,7–1,3) y qué tal acierta la rúbrica. Lo lee /ideas (Fase 1d).
 
@@ -89,6 +90,11 @@ def votar(tokens):
         print(f"  {num}. {titulo} → {v}{' · ' + motivo if motivo else ''}")
     escribir(VOTOS, d); print(f"{hechos} voto(s) guardado(s). Total: {len(d['votos'])}."); resumen(silencio=True)
 
+def regla(texto):
+    d = leer(VOTOS, estado_inicial()); R = d.setdefault("reglas", [])
+    if any(r["texto"].strip().lower() == texto.strip().lower() for r in R): print("esa regla ya existe"); return
+    R.append(dict(fecha=datetime.now().strftime("%Y-%m-%d"), texto=texto.strip(), votos=len(d["votos"]))); escribir(VOTOS, d); print(f"regla guardada ({len(R)} en total)")
+
 def media(vs): return sum(VALOR[v["voto"]] for v in vs) / len(vs)
 
 def resumen(silencio=False):
@@ -106,7 +112,9 @@ def resumen(silencio=False):
     if silencio: return
     print(f"{len(V)} votos. Multiplicadores (solo grupos con ≥ {MIN_GRUPO} votos):")
     for k in ("por_categoria", "por_formula", "por_fuente"): print(f"  {k}: {g[k] or 'aún sin grupos con votos suficientes'}")
-    print(f"  rúbrica: {g['rubrica']}"); [print(f"  NO · {m['titulo']} → {m['motivo']}") for m in g["motivos_no"]]
+    print(f"  rúbrica: {g['rubrica']}")
+    for r in d.get("reglas", []): print(f"  REGLA · {r['texto']}")
+    [print(f"  NO · {m['titulo']} → {m['motivo']}") for m in g["motivos_no"]]
 
 
 if __name__ == "__main__":
@@ -114,5 +122,6 @@ if __name__ == "__main__":
     if not a or a[0] in ("-h", "--help"): print(__doc__)
     elif a[0] == "proponer": proponer(int(a[1]) if len(a) > 1 else 5)
     elif a[0] == "votar": votar(a[1:])
+    elif a[0] == "regla": regla(" ".join(a[1:]))
     elif a[0] == "resumen": resumen()
     else: sys.exit(__doc__)

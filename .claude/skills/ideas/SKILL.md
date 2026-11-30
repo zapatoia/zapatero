@@ -89,7 +89,7 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
 ## Fase 1d · Gusto del usuario (votos, OPCIONAL; pedido del usuario 30-nov)
 El generador es AUTOMÁTICO y no espera a nadie. Pero si existe `ideas/votos.json → gusto` (lo calcula `python3 tools/votos.py resumen` cuando el usuario
 vota ideas con `/votar`): (1) multiplicar el criterio «Encaje» y la nota por `por_categoria`, `por_formula` y `por_fuente` (0,7–1,3, ya solo con ≥ 3 votos por
-grupo); (2) leer `motivos_no` como VETOS SUAVES (no repetir ese tipo de idea); (3) mirar `rubrica`: si la nota media de los «sí» no supera a la de los «no»,
+grupo); (2) leer `motivos_no` como VETOS SUAVES (no repetir ese tipo de idea) y **`ideas/votos.json → reglas`** como reglas de gusto escritas (aplicarlas al generar y al elegir); (3) mirar `rubrica`: si la nota media de los «sí» no supera a la de los «no»,
 escribirlo en el informe («la rúbrica no acierta con tu gusto») y priorizar el criterio «Cena» y la originalidad sobre la señal de competidores. Sin votos, todo vale 1,0.
 
 ## Fase 1c · Fichas de éxito → biblioteca (`ideas/biblioteca_exito.json`) (pedido del usuario, 28-nov)

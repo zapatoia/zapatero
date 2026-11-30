@@ -122,5 +122,22 @@
    }
   ],
   "actualizado": "2026-11-30"
- }
+ },
+ "reglas": [
+  {
+   "fecha": "2026-11-30",
+   "texto": "Preferir ideas que el espectador pueda probar él mismo mientras ve el vídeo (experimentos en vivo con cosas de casa): retienen y le gustan.",
+   "votos": 5
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "El gancho debe abrir una pregunta o una situación reconocible (p. ej. «otra mañana posponiendo alarmas…», «te caes de un avión»); evitar afirmaciones planas sin curiosidad («tu móvil no está roto»).",
+   "votos": 5
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "Evitar temas básicos o escolares sin sorpresa (tabla del 7, trucos que ya conoce todo el mundo), aunque un competidor los haya petado.",
+   "votos": 5
+  }
+ ]
 }

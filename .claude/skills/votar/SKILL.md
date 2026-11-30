@@ -9,6 +9,8 @@ description: Muestra unas cuantas ideas de vídeo para que el usuario las vote (
    No decir de cuál es la nota ni de dónde viene cada una (es parte de la prueba: una es «de contraste»).
 2. Esperar su respuesta en lenguaje natural («1 sí, 2 no porque es muy típica, 3 meh…»). Convertirla en
    `python3 tools/votos.py votar "1=si" "2=no:muy típica" "3=meh" …` (el motivo es opcional pero muy valioso: pedirlo con una sola pregunta corta solo si falta en los «no»).
+2b. **Deducir reglas (obligatorio tras cada votación):** de los motivos (y de lo que se repite entre los «sí» y los «no») escribir 1–3 reglas CORTAS y accionables con
+   `python3 tools/votos.py regla "…"` (p. ej. «preferir ideas que el espectador pueda probar mientras ve el vídeo»; «evitar ganchos que afirman sin abrir una pregunta»). No inventar: solo lo que sus motivos respaldan; no duplicar.
 3. Tras guardar, decirle en 2–3 líneas qué ha aprendido el sistema (`python3 tools/votos.py resumen`): qué categorías/fuentes le gustan más y si la rúbrica acierta con su gusto.
 4. Commit + push de `ideas/votos.json` en la rama de la sesión (a `main` solo si el usuario lo pide; la tarea diaria lo leerá cuando esté en `main`).
 
