@@ -1,6 +1,6 @@
 {
  "_doc": "Biblioteca de POR QUÉ funcionan los Reels en tu nicho (skill /ideas, Fase 1c). fichas = análisis de los Reels de competidores con más «veces su media» (texto e interacciones reales; estructura y formato deducidos). patrones = generalizaciones reutilizables con su respaldo. Acumulativa.",
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "fichas": [
   {
    "cuenta": "ahora_lo_pillo",
@@ -155,18 +155,183 @@
    "motivo": "provocación con doble sentido + salud útil + compartible con un destinatario claro",
    "patron": "gancho provocador/doble sentido que gira a algo útil o serio",
    "aplicable": "RECURSO OCASIONAL (decisión del usuario): solo cuando el tema lo permita de forma natural y quede gracioso, no gratuito; personajes-objeto con cara (huevos) para suavizar"
+  },
+  {
+   "cuenta": "proyecto_atom",
+   "fecha": "2026-11-26",
+   "interacciones": 118488,
+   "veces_media": 614,
+   "tema": "estacionar en cuesta: solo la P",
+   "gancho": "¿Estacionas en una cuesta y solo pones la P?",
+   "por_que_engancha": "te toca a ti + acusación suave + objeto diminuto que carga todo",
+   "estructura": "pregunta-acusación → pestillo del tamaño de un dedo → orden correcto → «envíaselo al amigo que nunca usa el freno de mano»",
+   "formato": "explicación corta con cierre de compartir (deducido)",
+   "motivo": "universal + culpable inesperado + destinatario claro",
+   "patron": "«¿haces X mal?» con culpable inesperado",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "haceclick.oficial",
+   "fecha": "2026-11-13",
+   "interacciones": 80493,
+   "veces_media": 347,
+   "tema": "tabla del 7 con los dedos",
+   "gancho": "4,8 millones aprendieron la tabla del 9 con los dedos. Ahora va la del 7",
+   "por_que_engancha": "prueba social + truco que pruebas ya + serie",
+   "estructura": "prueba social → regla simple con ejemplo (7×8=56) → reto en comentarios",
+   "formato": "tutorial-truco (deducido)",
+   "motivo": "participación + utilidad + sorpresa",
+   "patron": "truco que el espectador prueba con su cuerpo en el momento",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "haceclick.oficial",
+   "fecha": "2026-11-21",
+   "interacciones": 71967,
+   "veces_media": 310,
+   "tema": "Cómo NO ir a la tienda de la esquina",
+   "gancho": "Cómo NO ir a la tienda de la esquina (ni mudarte, ni cruzar Atitlán)",
+   "por_que_engancha": "humor + escala absurda",
+   "estructura": "tres vehículos gigantes con cifras → «¿cuál probarías?» → parte 3",
+   "formato": "escala + humor, serie (deducido)",
+   "motivo": "humor + guau + serie",
+   "patron": "escala absurda con humor",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "haceclick.oficial",
+   "fecha": "2026-11-28",
+   "interacciones": 44278,
+   "veces_media": 191,
+   "tema": "encuentra la N entre las M en 10 s",
+   "gancho": "¿Encuentras la N entre todas las M en 10 segundos?",
+   "por_que_engancha": "reto inmediato con cronómetro real",
+   "estructura": "reto → segundo reto más difícil → «comenta tu tiempo»",
+   "formato": "reto visual (deducido)",
+   "motivo": "participación + competir con amigos",
+   "patron": "reto visual de 10 s",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "quee_hacer_si",
+   "fecha": "2026-11-13",
+   "interacciones": 847487,
+   "veces_media": 136,
+   "tema": "cucarachas en casa",
+   "gancho": "¿Qué hacer si tu casa se llena de cucarachas?",
+   "por_que_engancha": "situación doméstica que da asco y miedo y necesita solución",
+   "estructura": "pregunta de una línea → pasos (deducido)",
+   "formato": "tutorial corto (deducido)",
+   "motivo": "utilidad + asco + guardable",
+   "patron": "«¿qué hacer si…?» plaga o situación doméstica",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "haceclick.oficial",
+   "fecha": "2026-11-25",
+   "interacciones": 23907,
+   "veces_media": 103,
+   "tema": "tabla del 8 en 5 segundos con un lápiz",
+   "gancho": "La tabla del 8 en 5 segundos, con un lápiz",
+   "por_que_engancha": "promesa de rapidez + objeto en la mano",
+   "estructura": "promesa → escribir columnas → ya tienes la tabla → «¿cómo sigue después del 80?»",
+   "formato": "truco de cálculo (deducido)",
+   "motivo": "utilidad + participación",
+   "patron": "truco que el espectador prueba con su cuerpo en el momento",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "quee_hacer_si",
+   "fecha": "2026-11-21",
+   "interacciones": 516095,
+   "veces_media": 83,
+   "tema": "chinches en la cama",
+   "gancho": "¿Qué hacer si encuentras chinches en tu cama?",
+   "por_que_engancha": "miedo doméstico + solución",
+   "estructura": "pregunta → pasos (deducido)",
+   "formato": "tutorial corto (deducido)",
+   "motivo": "utilidad + asco",
+   "patron": "«¿qué hacer si…?» plaga o situación doméstica",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "haceclick.oficial",
+   "fecha": "2026-11-25",
+   "interacciones": 16646,
+   "veces_media": 72,
+   "tema": "pi con una lata y un hilo",
+   "gancho": "¿Qué es pi? Mide cualquier lata con un hilo y lo encuentras",
+   "por_que_engancha": "pregunta que nadie respondió bien + objeto del hogar",
+   "estructura": "pregunta → medir lata con hilo → vuelta ÷ ancho = 3,14 → «mide algo redondo y comenta tu número»",
+   "formato": "experimento casero (deducido)",
+   "motivo": "participación + comprensión inmediata",
+   "patron": "truco que el espectador prueba con su cuerpo en el momento",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "nuncateloexplicaron",
+   "fecha": "2026-11-25",
+   "interacciones": 94475,
+   "veces_media": 48,
+   "tema": "alarma: cuántas veces la apagas",
+   "gancho": "¿Y tú cuántas veces apagas la alarma?",
+   "por_que_engancha": "pregunta de hábito diario, sin explicación en el texto, invita a comentar",
+   "estructura": "pregunta de participación (el texto no cuenta el contenido; deducido)",
+   "formato": "explicación corta (deducido)",
+   "motivo": "universal + identificación + comentarios",
+   "patron": "pregunta de hábito diario que invita a comentar",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
+  },
+  {
+   "cuenta": "nuncateloexplicaron",
+   "fecha": "2026-11-21",
+   "interacciones": 85570,
+   "veces_media": 44,
+   "tema": "por qué el móvil deja de cargar",
+   "gancho": "¿Por qué tu iPhone deja de cargar?",
+   "por_que_engancha": "objeto que usas a diario y falla",
+   "estructura": "pregunta → causa inesperada → arreglo (deducido)",
+   "formato": "explicación corta (deducido)",
+   "motivo": "utilidad + universal + compartible",
+   "patron": "objeto cotidiano que falla / cuyo funcionamiento desconoces",
+   "deducido": [
+    "estructura",
+    "formato"
+   ]
   }
  ],
  "patrones": [
   {
-   "patron": "situación cotidiana frustrante con culpable inesperado",
-   "fichas": 1,
-   "veces_media": 870
-  },
-  {
-   "patron": "lo que todos hacemos está al revés (y la física lo explica)",
-   "fichas": 1,
-   "veces_media": 300
+   "patron": "truco que el espectador prueba con su cuerpo en el momento",
+   "fichas": 4,
+   "veces_media": 1380
   },
   {
    "patron": "una cuenta con TU tiempo que da un número que duele",
@@ -174,14 +339,49 @@
    "veces_media": 1300
   },
   {
-   "patron": "truco que el espectador prueba con su cuerpo en el momento",
+   "patron": "situación cotidiana frustrante con culpable inesperado",
    "fichas": 1,
-   "veces_media": 5000
+   "veces_media": 870
+  },
+  {
+   "patron": "«¿haces X mal?» con culpable inesperado",
+   "fichas": 1,
+   "veces_media": 614
+  },
+  {
+   "patron": "escala absurda con humor",
+   "fichas": 1,
+   "veces_media": 310
+  },
+  {
+   "patron": "lo que todos hacemos está al revés (y la física lo explica)",
+   "fichas": 1,
+   "veces_media": 300
+  },
+  {
+   "patron": "reto visual de 10 s",
+   "fichas": 1,
+   "veces_media": 191
+  },
+  {
+   "patron": "«¿qué hacer si…?» plaga o situación doméstica",
+   "fichas": 2,
+   "veces_media": 110
   },
   {
    "patron": "experiencia rara que mucha gente ha vivido y nadie explica",
    "fichas": 1,
    "veces_media": 80
+  },
+  {
+   "patron": "pregunta de hábito diario que invita a comentar",
+   "fichas": 1,
+   "veces_media": 48
+  },
+  {
+   "patron": "objeto cotidiano que falla / cuyo funcionamiento desconoces",
+   "fichas": 1,
+   "veces_media": 44
   },
   {
    "patron": "gancho provocador/doble sentido que gira a algo útil o serio",
