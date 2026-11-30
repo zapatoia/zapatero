@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spyrex.bio/sitemap.xml
