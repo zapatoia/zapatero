@@ -135,6 +135,7 @@ def registrar(proy, pubs_extra):
     banco = leer(RAIZ / "ideas" / "banco.json", {})
     idea = next((h for h in reversed(banco.get("hechas", [])) if proy in json.dumps(h, ensure_ascii=False)
                  or g.get("titulo", "#") in json.dumps(h, ensure_ascii=False)), {})
+    fic = g.get("idea_ficha") or {}                                # 1-dic: nota, desglose y pilar guardados en el guion
     cal = leer(CAL, {})
     pubs = {x["red"]: x["fecha"] for x in cal.get("publicaciones", []) if x.get("video") == proy}
     for s in pubs_extra:
@@ -148,8 +149,9 @@ def registrar(proy, pubs_extra):
              gancho_texto=lineas[0]["texto"] if lineas else "", gancho_tipo=tipo_gancho(lineas[0]["texto"]) if lineas else None,
              gancho_pantalla=g.get("gancho_pantalla"),
              formula_gancho=g.get("formula_gancho"),
-             idea=dict(nota=idea.get("nota") or idea.get("puntuacion"), categoria=idea.get("categoria"), formula=idea.get("formula"),
-                       desglose=idea.get("desglose")),
+             idea=dict(nota=fic.get("nota") or idea.get("nota") or idea.get("puntuacion"), categoria=fic.get("categoria") or idea.get("categoria"),
+                       formula=fic.get("formula") or idea.get("formula"), desglose=fic.get("desglose") or idea.get("desglose"),
+                       pilar=fic.get("pilar") or idea.get("pilar")),
              visual=dict(kit=vis.get("kit", "kit1"), protagonista=vis.get("protagonista"), estructura=vis.get("estructura"),
                          n_escenas=len(esc), escenas=esc, seg_por_escena=round(dur / max(1, len(esc)), 1) if dur else None),
              experimento=asign, publicaciones=pubs, metricas={}, exito=None, diagnostico=None)
@@ -264,6 +266,7 @@ def _cubo(x, cortes, resto):
 def multiplicadores(V):
     a = leer(APR_IDEAS, {})
     grupos = dict(por_categoria=lambda v: (v.get("idea") or {}).get("categoria"), por_formula=lambda v: (v.get("idea") or {}).get("formula"),
+                  por_pilar=lambda v: (v.get("idea") or {}).get("pilar"),
                   por_gancho=lambda v: v.get("gancho_tipo"), duracion=lambda v: v.get("tramo"),
                   por_protagonista=lambda v: (v.get("visual") or {}).get("protagonista"),
                   por_ritmo=lambda v: None if not (v.get("visual") or {}).get("seg_por_escena") else
@@ -404,7 +407,7 @@ def informe(forzar=False):
     reg = leer(REGLAS, {"_doc": "Reglas aprendidas (las aplican /ideas, el guion y la producción). Máx. 2 nuevas por semana.", "reglas": []})
     semana = [v for v in vids if v.get("exito") is not None]
     aprend, cambios = [], []
-    for campo, nombre in (("por_gancho", "tipo de gancho"), ("duracion", "duración"), ("por_categoria", "categoría"),
+    for campo, nombre in (("por_pilar", "pilar"), ("por_gancho", "tipo de gancho"), ("duracion", "duración"), ("por_categoria", "categoría"),
                           ("por_protagonista", "protagonista (visual)"), ("por_ritmo", "ritmo de escenas (visual)"), ("por_formula", "fórmula"),
                           ("por_primer_corte", "primer cambio de escena"), ("por_ritmo_cortes", "cortes por minuto"),
                           ("por_velocidad_voz", "velocidad de la voz"), ("por_palabras_3s", "palabras en los 3 primeros segundos"),
@@ -427,6 +430,12 @@ def informe(forzar=False):
     cal = a.get("calibracion", {})
     if cal.get("rho_nota_exito") is not None:
         aprend.append(f"el generador de ideas acierta con ρ={cal['rho_nota_exito']} (n={cal['n']}); pesos de la rúbrica: {a.get('pesos_rubrica', {}) or 'sin cambios'}")
+    rc = (cal.get("correlacion_por_criterio") or {}).get("cena")      # 1-dic: ¿el criterio «Cena» predice el éxito real?
+    if rc is not None:
+        aprend.append(f"criterio «Cena»: ρ={rc} con el éxito real " + ("→ predice bien, se mantiene ×3" if rc >= .3 else
+                      "→ predice poco: la calibración semanal le baja el peso" if rc < .1 else "→ señal débil, seguir midiendo"))
+    elif hoy >= datetime(2026, 12, 28):
+        aprend.append("REVISIÓN «Cena» (prevista para el 28-dic): aún no hay ≥ 6 vídeos medidos con `desglose`; revisar que /ideas guarda `idea_ficha` en cada guion")
     act = e["catalogo"][e["activo"]] if e["activo"] < len(e["catalogo"]) else None
     pendientes = len(e["catalogo"]) - e["activo"] + len(e.get("propuestos", []))
     if pendientes <= 1:

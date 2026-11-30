@@ -5,7 +5,7 @@ del usuario cuando éste quiere votar unas cuantas ideas (opcional, nunca bloque
   python3 tools/votos.py proponer [N]        elige N ideas (por defecto 5) de la reserva y de la última ronda, mezcladas (una «de contraste»
                                              de nota baja para comprobar si la rúbrica acierta), las numera y guarda qué se propuso.
   python3 tools/votos.py cargar ideas.json   carga una lista de ideas ELEGIDAS A MANO (JSON: titulo, categoria, formula, fuente, puntos?, gancho, gancho_pantalla, escena, giro, pasalo) como votación pendiente.
-  python3 tools/votos.py votar 1=si 2=no:«motivo» 3=meh …
+  python3 tools/votos.py votar 1=si 2=no:«motivo» 3=meh/B …   (/B = el gancho que prefiere de los propuestos; «4/A» vota solo el gancho)
                                              registra los votos de las ideas propuestas (si / meh / no; el motivo es opcional pero vale mucho).
   python3 tools/votos.py regla "texto"       guarda una REGLA de gusto escrita (la deduce Claude de los motivos tras cada votación; máx. 3 por votación). Lo lee /ideas.
   python3 tools/votos.py resumen             calcula el «gusto del usuario»: multiplicadores por categoría, fórmula y tipo de fuente
@@ -73,22 +73,35 @@ def proponer(n=5):
     for i, x in enumerate(elegidas, 1):
         d["pendientes"][str(i)] = x["titulo"]
         d["propuestas"][x["titulo"]] = dict(categoria=x.get("categoria", "?"), formula=x.get("formula", "?"), fuente=x["fuente"], puntos=x["puntos"],
-                                             gancho_pantalla=x.get("gancho_pantalla"))
+                                             gancho_pantalla=x.get("gancho_pantalla"), pilar=x.get("pilar"), ganchos=x.get("ganchos"))
         concepto = (x.get("concepto") or "")[:230].rstrip()
-        print(f"{i}. {x['titulo']}\n   gancho en pantalla: {x.get('gancho_pantalla', '—')} · {x.get('categoria', '?')}\n   {concepto}{'…' if len(x.get('concepto') or '') > 230 else ''}\n")
+        print(f"{i}. {x['titulo']}\n   gancho en pantalla: {x.get('gancho_pantalla', '—')} · {x.get('categoria', '?')}\n   {concepto}{'…' if len(x.get('concepto') or '') > 230 else ''}")
+        for j, gch in enumerate(x.get("ganchos") or []): print(f"   {LETRAS[j]}) [{gch.get('tipo', '?')}] {gch.get('texto', '')}")
+        print()
     escribir(VOTOS, d)
 
+LETRAS = "ABCDE"
+
 def votar(tokens):
-    d = leer(VOTOS, estado_inicial()); hechos = 0
+    d = leer(VOTOS, estado_inicial()); hechos = 0; hoy = datetime.now().strftime("%Y-%m-%d")
     for t in tokens:
-        m = re.match(r"^(\d+)\s*=\s*(si|sí|no|meh)\s*(?::\s*(.*))?$", t.strip(), re.I)
-        if not m: print(f"no entiendo «{t}» (formato: 2=no:motivo)"); continue
-        num, v, motivo = m.group(1), m.group(2).lower().replace("í", "i"), (m.group(3) or "").strip()
+        m = re.match(r"^(\d+)\s*(?:=\s*(si|sí|no|meh))?\s*(?:/\s*([a-e]))?\s*(?::\s*(.*))?$", t.strip(), re.I)
+        if not m or not (m.group(2) or m.group(3)): print(f"no entiendo «{t}» (formato: 2=no:motivo · 3=si/B · 4/A)"); continue
+        num, v, letra, motivo = m.group(1), (m.group(2) or "").lower().replace("í", "i"), (m.group(3) or "").upper(), (m.group(4) or "").strip()
         titulo = d["pendientes"].get(num)
-        if not titulo: print(f"la idea {num} no está pendiente (usa 'proponer' primero)"); continue
-        p = d["propuestas"].get(titulo, {})
-        d["votos"].append(dict(fecha=datetime.now().strftime("%Y-%m-%d"), titulo=titulo, voto=v, motivo=motivo, **p)); d["pendientes"].pop(num); hechos += 1
-        print(f"  {num}. {titulo} → {v}{' · ' + motivo if motivo else ''}")
+        if not titulo: print(f"la idea {num} no está pendiente (usa 'proponer' o 'cargar' primero)"); continue
+        p = d["propuestas"].get(titulo, {}); gs = p.get("ganchos") or []
+        if letra:
+            i = LETRAS.index(letra)
+            if i >= len(gs): print(f"  {num}: no hay gancho {letra}"); continue
+            d.setdefault("votos_ganchos", []).append(dict(fecha=hoy, titulo=titulo, elegido=gs[i].get("tipo"), texto=gs[i].get("texto"),
+                                                         mostrados=[x.get("tipo") for x in gs]))
+            print(f"  {num}. gancho {letra} [{gs[i].get('tipo')}] elegido")
+        if v:
+            p = {k: val for k, val in p.items() if k != "ganchos"}
+            d["votos"].append(dict(fecha=hoy, titulo=titulo, voto=v, motivo=motivo, **p)); hechos += 1
+            print(f"  {num}. {titulo} → {v}{' · ' + motivo if motivo else ''}")
+        d["pendientes"].pop(num)
     escribir(VOTOS, d); print(f"{hechos} voto(s) guardado(s). Total: {len(d['votos'])}."); resumen(silencio=True)
 
 def cargar(archivo):
@@ -96,7 +109,7 @@ def cargar(archivo):
     d["pendientes"] = {}; d.setdefault("propuestas", {})
     for i, x in enumerate(L, 1):
         d["pendientes"][str(i)] = x["titulo"]
-        d["propuestas"][x["titulo"]] = {k: x.get(k) for k in ("categoria", "formula", "fuente", "puntos", "gancho", "gancho_pantalla", "escena", "giro", "pasalo")}
+        d["propuestas"][x["titulo"]] = {k: x.get(k) for k in ("categoria", "formula", "fuente", "puntos", "gancho", "gancho_pantalla", "escena", "giro", "pasalo", "pilar", "ganchos")}
         d["propuestas"][x["titulo"]]["categoria"] = x.get("categoria", "?"); d["propuestas"][x["titulo"]]["fuente"] = x.get("fuente", "propia")
     escribir(VOTOS, d); print(f"{len(L)} ideas cargadas para votar")
 
@@ -109,7 +122,7 @@ def media(vs): return sum(VALOR[v["voto"]] for v in vs) / len(vs)
 
 def resumen(silencio=False):
     d = leer(VOTOS, estado_inicial()); V = d["votos"]; g = {}
-    for campo, clave in (("categoria", "por_categoria"), ("formula", "por_formula"), ("fuente", "por_fuente")):
+    for campo, clave in (("categoria", "por_categoria"), ("formula", "por_formula"), ("fuente", "por_fuente"), ("pilar", "por_pilar")):
         grupos = {}
         for v in V: grupos.setdefault(v.get(campo, "?"), []).append(v)
         g[clave] = {k: dict(n=len(vs), gusto=round(media(vs), 2), mult=round(max(MULT_MIN, min(MULT_MAX, .7 + .6 * media(vs))), 2))
@@ -117,12 +130,20 @@ def resumen(silencio=False):
     si = [v["puntos"] for v in V if v["voto"] == "si" and v.get("puntos")]; no = [v["puntos"] for v in V if v["voto"] == "no" and v.get("puntos")]
     g["rubrica"] = dict(n=len(V), media_puntos_si=round(st.mean(si), 1) if si else None, media_puntos_no=round(st.mean(no), 1) if no else None,
                         nota="si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto" if si and no else "faltan votos")
+    G = d.get("votos_ganchos", []); tipos = {}
+    for x in G:
+        for tp in x.get("mostrados") or []: tipos.setdefault(tp, [0, 0]); tipos[tp][0] += 1
+        if x.get("elegido"): tipos.setdefault(x["elegido"], [0, 0]); tipos[x["elegido"]][1] += 1
+    g["ganchos"] = {tp: dict(mostrado=a, elegido=b, tasa=round(b / a, 2)) for tp, (a, b) in tipos.items() if a}
+    con = {tp: x for tp, x in g["ganchos"].items() if x["mostrado"] >= MIN_GRUPO}
+    g["gancho_preferido"] = max(con, key=lambda tp: con[tp]["tasa"]) if con else None
     g["motivos_no"] = [dict(titulo=v["titulo"], motivo=v["motivo"]) for v in V if v["voto"] == "no" and v.get("motivo")][-12:]
     g["actualizado"] = datetime.now().strftime("%Y-%m-%d"); d["gusto"] = g; escribir(VOTOS, d)
     if silencio: return
     print(f"{len(V)} votos. Multiplicadores (solo grupos con ≥ {MIN_GRUPO} votos):")
-    for k in ("por_categoria", "por_formula", "por_fuente"): print(f"  {k}: {g[k] or 'aún sin grupos con votos suficientes'}")
+    for k in ("por_categoria", "por_formula", "por_fuente", "por_pilar"): print(f"  {k}: {g[k] or 'aún sin grupos con votos suficientes'}")
     print(f"  rúbrica: {g['rubrica']}")
+    print(f"  ganchos: {g['ganchos'] or 'aún sin votos de ganchos'} · preferido: {g['gancho_preferido'] or '—'}")
     for r in d.get("reglas", []): print(f"  REGLA · {r['texto']}")
     [print(f"  NO · {m['titulo']} → {m['motivo']}") for m in g["motivos_no"]]
 

@@ -183,66 +183,6 @@
    "diagnostico": null
   },
   {
-   "id": "25-calendario-2037",
-   "titulo": "Tu calendario de 2026 volverá a servir en 2037",
-   "registrado": "2026-11-30",
-   "duracion_s": 54.2,
-   "estructura": {
-    "t_primera_palabra": 0.3,
-    "palabras_3s": 10,
-    "palabras_gancho": 10,
-    "t_primer_cambio": 7.3,
-    "n_cambios": 7,
-    "cambios_por_min": 7.8,
-    "palabras_por_s": 2.75,
-    "frase_media": 10.6,
-    "cifra_en_gancho": false,
-    "gancho_escrito_palabras": 6,
-    "bucle": true,
-    "final_abierto": true
-   },
-   "tramo": "<55s",
-   "gancho_texto": "¿Por qué no deberías tirar el calendario de este año?",
-   "gancho_tipo": "pregunta",
-   "gancho_pantalla": "¿POR QUÉ NO TIRAR TU CALENDARIO?",
-   "idea": {
-    "nota": 100,
-    "categoria": "matemáticas/tiempo cotidiano",
-    "formula": "dato sorprendente + por qué",
-    "desglose": null
-   },
-   "visual": {
-    "kit": "kit1",
-    "protagonista": "mano + objeto (calendario de pared)",
-    "estructura": "dato sorprendente → por qué (365 = 52×7+1) → cadena de años → bonus (Pascua, 2021→2027) → bucle",
-    "n_escenas": 8,
-    "escenas": [
-     "pared",
-     "comparar",
-     "semanas",
-     "rueda",
-     "anios",
-     "pascua",
-     "comparar",
-     "pared"
-    ],
-    "seg_por_escena": 6.8
-   },
-   "experimento": {
-    "id": "gancho_tipo",
-    "brazo": "A",
-    "valor": "pregunta directa («¿Por qué…?»)"
-   },
-   "publicaciones": {
-    "instagram": "2026-11-30T14:30",
-    "youtube": "2026-11-30T14:30",
-    "tiktok": "2026-11-30T14:30"
-   },
-   "metricas": {},
-   "exito": null,
-   "diagnostico": null
-  },
-  {
    "id": "26-lapiz-grafeno",
    "titulo": "Cada vez que escribes con un lápiz, rompes capas de grafeno",
    "registrado": "2026-11-30",
@@ -265,11 +205,13 @@
    "gancho_texto": "Escribes tu nombre con un lápiz...",
    "gancho_tipo": "situacion",
    "gancho_pantalla": "TU LÁPIZ ESCONDE UN SUPERMATERIAL",
+   "formula_gancho": null,
    "idea": {
-    "nota": null,
-    "categoria": null,
-    "formula": null,
-    "desglose": null
+    "nota": 97,
+    "categoria": "ciencia/objeto cotidiano",
+    "formula": "dato sorprendente + situación 2.ª persona",
+    "desglose": null,
+    "pilar": "cotidiano"
    },
    "visual": {
     "kit": "kit1",
@@ -297,6 +239,68 @@
     "instagram": "2026-11-30T19:30",
     "youtube": "2026-11-30T19:30",
     "tiktok": "2026-11-30T19:30"
+   },
+   "metricas": {},
+   "exito": null,
+   "diagnostico": null
+  },
+  {
+   "id": "25-calendario-2037",
+   "titulo": "Tu calendario de 2026 volverá a servir en 2037",
+   "registrado": "2026-11-30",
+   "duracion_s": 54.2,
+   "estructura": {
+    "t_primera_palabra": 0.3,
+    "palabras_3s": 10,
+    "palabras_gancho": 10,
+    "t_primer_cambio": 7.3,
+    "n_cambios": 7,
+    "cambios_por_min": 7.8,
+    "palabras_por_s": 2.75,
+    "frase_media": 10.6,
+    "cifra_en_gancho": false,
+    "gancho_escrito_palabras": 6,
+    "bucle": true,
+    "final_abierto": true
+   },
+   "tramo": "<55s",
+   "gancho_texto": "¿Por qué no deberías tirar el calendario de este año?",
+   "gancho_tipo": "pregunta",
+   "gancho_pantalla": "¿POR QUÉ NO TIRAR TU CALENDARIO?",
+   "formula_gancho": null,
+   "idea": {
+    "nota": 100,
+    "categoria": "matemáticas/tiempo cotidiano",
+    "formula": "dato sorprendente + por qué",
+    "desglose": null,
+    "pilar": "cotidiano"
+   },
+   "visual": {
+    "kit": "kit1",
+    "protagonista": "mano + objeto (calendario de pared)",
+    "estructura": "dato sorprendente → por qué (365 = 52×7+1) → cadena de años → bonus (Pascua, 2021→2027) → bucle",
+    "n_escenas": 8,
+    "escenas": [
+     "pared",
+     "comparar",
+     "semanas",
+     "rueda",
+     "anios",
+     "pascua",
+     "comparar",
+     "pared"
+    ],
+    "seg_por_escena": 6.8
+   },
+   "experimento": {
+    "id": "gancho_tipo",
+    "brazo": "A",
+    "valor": "pregunta directa («¿Por qué…?»)"
+   },
+   "publicaciones": {
+    "instagram": "2026-11-30T14:30",
+    "youtube": "2026-11-30T14:30",
+    "tiktok": "2026-11-30T14:30"
    },
    "metricas": {},
    "exito": null,

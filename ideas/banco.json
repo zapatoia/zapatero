@@ -195,7 +195,8 @@
    "ruta": "documentales/25-calendario-2037",
    "nota": 100,
    "ronda": "2026-11-30-auto",
-   "publicado": "2026-11-30 14:30 (IG, YT, TikTok)"
+   "publicado": "2026-11-30 14:30 (IG, YT, TikTok)",
+   "pilar": "cotidiano"
   },
   {
    "n": 26,
@@ -204,7 +205,10 @@
    "formula": "dato sorprendente + situación 2.ª persona",
    "ruta": "documentales/26-lapiz-grafeno",
    "ronda": "2026-11-30-auto",
-   "publicado": "2026-11-30 19:30 (IG, YT, TikTok; programado)"
+   "publicado": "2026-11-30 19:30 (IG, YT, TikTok; programado)",
+   "nota": 97,
+   "nota_escala": "sobre 130 (rúbrica anterior al 30-nov)",
+   "pilar": "cotidiano"
   }
  ],
  "reserva": [
@@ -396,7 +400,8 @@
    "senal": "Google «por qué» 2025",
    "estado": "reserva",
    "ronda": "2026-11-28-prueba",
-   "voto_usuario": "voto usuario 30-nov: si (si el gancho es visual: persona con la barriga sonando y transicion entrando dentro de la barriga)"
+   "voto_usuario": "voto usuario 30-nov: si (si el gancho es visual: persona con la barriga sonando y transicion entrando dentro de la barriga)",
+   "pilar": "cuerpo"
   },
   {
    "titulo": "¿Por qué hace frío en invierno si estamos más cerca del Sol?",
@@ -556,7 +561,8 @@
     "cálculo propio verificado con Python"
    ],
    "ventana": "19–21 dic",
-   "voto_usuario": "voto usuario 30-nov: meh (el hook engancha pero duda de que el giro recompense)"
+   "voto_usuario": "voto usuario 30-nov: meh (el hook engancha pero duda de que el giro recompense)",
+   "pilar": "pruebalo"
   },
   {
    "titulo": "La cremallera fracasó y su nombre vino de unas botas",
@@ -617,7 +623,8 @@
    "voto_usuario": "voto usuario 30-nov: si (taparse un ojo es facilisimo; si el efecto visual funciona se queda a la explicacion)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "pruebalo"
   },
   {
    "titulo": "Doblar un papel 42 veces llegaría a la Luna",
@@ -632,7 +639,8 @@
    "voto_usuario": "voto usuario 30-nov: si (solo con un buen hook visual, el dato en si es tipico)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "escala"
   },
   {
    "titulo": "¿Gira el agua al revés en Australia?",
@@ -647,7 +655,8 @@
    "voto_usuario": "voto usuario 30-nov: meh (tipico de mito verdad/mentira, no es lo que mas le llama)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "fuera"
   },
   {
    "titulo": "El Everest no asomaría en la fosa de las Marianas",
@@ -662,7 +671,8 @@
    "voto_usuario": "voto usuario 30-nov: si (hook y giro solidos)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "escala"
   },
   {
    "titulo": "El brazo que sube solo (efecto Kohnstamm)",
@@ -677,7 +687,8 @@
    "voto_usuario": "voto usuario 30-nov: meh (esta bien)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "pruebalo"
   },
   {
    "titulo": "El hotel infinito: lleno y aún te dan habitación",
@@ -692,7 +703,8 @@
    "voto_usuario": "voto usuario 30-nov: si",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "escala"
   },
   {
    "titulo": "¿Y si saltáramos los 8.000 millones a la vez?",
@@ -707,7 +719,8 @@
    "voto_usuario": "voto usuario 30-nov: si (muy visto pero siempre hay gente que no lo conoce)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "escala"
   },
   {
    "titulo": "¿Cuántos cuadrados hay en una cuadrícula de 4×4?",
@@ -722,7 +735,8 @@
    "voto_usuario": "voto usuario 30-nov: si (cuando dices que faltan 14 se queda intrigado)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "escala"
   },
   {
    "titulo": "El primer segundo del reloj dura más (cronostasis)",
@@ -737,7 +751,8 @@
    "voto_usuario": "voto usuario 30-nov: si",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "pruebalo"
   },
   {
    "titulo": "Mira esto 30 segundos y luego una pared blanca (imagen persistente)",
@@ -752,7 +767,8 @@
    "voto_usuario": "voto usuario 30-nov: si (experimento facil sin materiales, se queda por curiosidad)",
    "fuentes": [
     "por verificar (datos marcados en el giro)"
-   ]
+   ],
+   "pilar": "pruebalo"
   }
  ],
  "descartadas": [

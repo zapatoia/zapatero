@@ -13,6 +13,7 @@ Si solo pide ideas («dame ideas», «/ideas 10»), se entrega la lista de elegi
 Archivos:
 - `ideas/banco.json` — hechas (no repetir), reserva (ideas buenas sin usar), descartadas, **rendimiento** real por vídeo, **vetos**, historial de rondas.
 - `ideas/rondas/AAAA-MM-DD-HHMM.md` — la ronda completa: señales, las ~80 ideas, filtro, puntuaciones, top 15 investigado, elegidas y por qué.
+- `ideas/pilares.json` — los 4 PILARES del canal (línea editorial sacada de los votos del usuario, 30-nov): se genera y se elige SOLO dentro de ellos.
 - `ideas/fuentes/` — instantáneas con fecha de cada ronda: `competidores-AAAA-MM-DD.md` (top de competidores) y `canal-AAAA-MM-DD.md` (tus vídeos).
 
 ## Fase 0 · Contexto SIEMPRE ACTUALIZADO (pedido del usuario: nada de datos estáticos)
@@ -20,6 +21,7 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
 - **Vídeos hechos**: volver a listar `documentales/[0-9]*/guion.json` (título) y añadir a `banco.json → hechas` los que falten (nº, título,
   categoría, fórmula, ruta). Así cuentan también los vídeos hechos fuera del flujo de ideas.
 - **Publicados**: leer `publicaciones/calendario.json → publicaciones` y casar cada vídeo con sus fechas por red.
+- Leer `ideas/pilares.json` (pilares con ejemplos de «sí» y «no») y `ideas/votos.json → reglas` y `gusto` ANTES de generar nada.
 - Leer `ideas/banco.json` (reserva, descartadas, vetos) y `documental-animado/SKILL.md` §7 (tono: pocas cifras, conceptos animados, gancho
   con acción, nada político salvo petición, explicaciones para un niño de 12 años).
 - Fecha de publicación prevista (siguientes huecos en `calendario.json`): efemérides y temporada de ESA semana.
@@ -42,14 +44,17 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
      (a) **Cuentas apagadas:** si una cuenta tiene < 6 Reels en los últimos 30 días o su mediana reciente es muy baja (< 500 interacciones), marcarla
      «apagada» en el archivo de fuentes: no aporta señal de la semana (sí patrones). (b) **Suelo ABSOLUTO (2.ª versión, usuario 30-nov):** solo cuenta como Reel viral el que tiene **≥ 10.000 interacciones** (≥ 5.000 si su cuenta tiene mediana > 1.000).
      Un «veces su media» alto sobre una mediana < 500 NO es señal por sí solo (la mediana baja lo infla): manda el número absoluto. Al puntuar, limitar «veces su media» a 50×. (c) **Un Reel suelto vale como máximo señal 3.** Sube a 4–5 solo si el TEMA o el PATRÓN lo respaldan ≥ 2 Reels de
-     ≥ 2 cuentas distintas, o está EN RACHA con ≥ 10× y la cuenta tiene ≥ 6 Reels en 30 días. (d) **Pasada C, evergreen:** además de los últimos 30 días,
+     ≥ 2 cuentas distintas, o está EN RACHA con ≥ 10× y la cuenta tiene ≥ 6 Reels en 30 días. (d) **Pasada C, evergreen (SOLO LOS LUNES, para ahorrar uso — 1-dic):** además de los últimos 30 días,
      mirar los últimos 90 (solo `IGCR01, IGCR05, IGCR09`, tramos de 7 días) y quedarse con lo que sigue funcionando semana tras semana: los temas
      atemporales pesan igual que los de la semana. (e) **Fuentes independientes de Instagram** (ver 2b y 3): web, Reddit, Shorts. (f) En el informe, pedir
      al usuario que añada MÁS competidores en Metricool si hay < 15 cuentas activas. (g) **Fuente general de virales de IA (usuario 30-nov):** Metricool solo ve las cuentas que se le añaden (no hay forma legal de descubrir Reels virales en general: el scraping está prohibido). La mejor fuente general es el FEED del usuario: cuando vea un Reel viral de IA, que lo mande con `/analizar-reel` o añada su cuenta en Metricool → Competidores. Las fichas `reel analizado` valen 4 en la rúbrica. Pedirle en el informe 3–5 cuentas virales de IA nuevas al mes y retirar las que lleven 30 días apagadas.
    - Guardar el top 30 en `ideas/fuentes/competidores-AAAA-MM-DD.md` (tabla cuenta · fecha · interacciones · veces su media · tema · patrón).
    - Si un tema ganador ya es un vídeo nuestro (p. ej. la barba del 17 hizo 48 k en un competidor), es una confirmación: subir el peso de esa
      categoría y fórmula, no repetir el tema.
-   - Competidores de YouTube (`YTCV03,YTCV04,YTCV06,YTCV07`): solo si el usuario los añade en Metricool; hoy no hay.
+   - **Competidores de YouTube (1-dic):** el conector `competitor videos` de YouTube existe (`YTCV01` fecha, `YTCV03` canal, `YTCV04` url, `YTCV06` título,
+     `YTCV07` vistas, `YTCV09` likes). Si `getAnalyticsDataByMetrics` devuelve datos, tratarlos como los de Instagram (mediana por canal, «veces su media»,
+     suelo de 50.000 vistas para contar como viral, robustez igual). Si viene vacío, pedir en el informe al usuario que añada 3–5 canales de Shorts de
+     curiosidades en Metricool → Competidores → YouTube. **TikTok no tiene competidores en Metricool** (solo web: ver 3).
 2. **Tu canal (Metricool, últimos 90 días, SIEMPRE de nuevo):**
    - TikTok: `TKPO02` fecha, `TKPO05` texto, `TKPO07` vistas, `TKPO08` likes, `TKPO10` compartidos, `TKPO13` % vídeo completo, `TKPO15` tiempo medio.
    - Instagram Reels: `IGRE02`, `IGRE03`, `IGRE23` vistas, `IGRE12` guardados, `IGRE21` compartidos, `IGRE27` retención, `IGRE30` % que salta en 3 s.
@@ -69,6 +74,9 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
    buscadas, noticias curiosas recientes de ciencia/espacio/naturaleza (no tragedias). **Fuentes independientes (30-nov):** además, 2 búsquedas de temas
    curiosos MUY compartidos fuera de Instagram (r/todayilearned y r/explainlikeimfive top del mes/año, Shorts de ciencia y curiosidades más vistos) para
    tener ideas que no dependan de lo que hagan unos pocos competidores.
+   **TikTok y YouTube (1-dic, sin scraping):** 2 búsquedas más en paralelo: «TikTok Creative Center trending hashtags Spain education/science» (temas y
+   hashtags en subida esta semana en España) y «most viewed YouTube Shorts curiosidades/science <mes año>». Solo se toma el TEMA; cuenta como señal
+   externa (×1) salvo que el mismo tema también lo respalde Instagram o YouTube de Metricool (entonces suma a la robustez como fuente independiente).
 
 ## Fase 1b · Aprender de TUS resultados (`ideas/aprendizaje.json`)
 - Con la tabla del canal de la Fase 1, para cada vídeo con ≥ 72 h publicado: puntuación de éxito = media normalizada (frente a la mediana de tus
@@ -104,7 +112,8 @@ Para los **10 Reels de competidores con más «veces su media»** (sin promocion
   cuántas fichas lo respaldan y su «veces su media» medio, **SUMANDO `patrones_historico`** (lo que dejaron las fichas archivadas por
   `tools/mantenimiento.py`: n y suma de «veces su media»), para que la memoria de qué funciona no se pierda nunca. La biblioteca crece ronda a ronda: es la memoria de **por qué** funciona en tu nicho.
 
-## Fase 2 · Generar MUCHAS ideas (≥ 80)
+## Fase 2 · Generar ~45 ideas DENTRO DE LOS PILARES (simplificado el 1-dic: menos cantidad, más crítica, menos uso)
+**Cada idea lleva `pilar` (id de `ideas/pilares.json`).** Una idea que no encaja en ningún pilar NO se genera (excepción: como mucho 1 por ronda marcada `pilar: "explorar"`, que solo puede ir a la reserva o a una votación, nunca a las elegidas). Repartir las ideas entre los 4 pilares (≥ 8 por pilar) para que haya variedad.
 Mezclar señales con fórmulas probadas. **Cada idea nace como MINI CONCEPTO** (no solo título): `gancho · situación · estructura (3–5 pasos)
 · giro final · patrón de éxito de la biblioteca en el que se apoya · categoría · señal`. Inspirarse en los **patrones** (el porqué), no en el tema
 del Reel: de «situación cotidiana frustrante con culpable inesperado» pueden salir ideas nuevas propias (la cola del súper más lenta…).
@@ -115,20 +124,20 @@ Fórmulas: «¿Qué pasaría si…?» · «¿Por qué…?» (cuerpo, cosas cotid
 p. ej. «Tu cuerpo mientras duermes · parte 1/3: los primeros 10 minutos»). Reglas: como mucho UNA serie activa (`banco.json → series`);
 si se elige, la parte 1 entra en este lote y las siguientes quedan reservadas como prioridad de las próximas rondas (una por ronda, para que
 salgan en días seguidos); cada parte acaba con «parte 2 mañana» y su título lleva «(1/3)»; cada parte se entiende sola.
-**Orden de trabajo (30-nov): PRIMERO las propias atrevidas, ANTES de mirar competidores, para que no las contagien.** Pasada aparte de **≥ 30 ideas propias atrevidas**:
+**Orden de trabajo (30-nov): PRIMERO las propias atrevidas, ANTES de mirar competidores, para que no las contagien.** Pasada aparte de **≥ 20 ideas propias atrevidas**:
 partir de un objeto, hábito o cosa cotidiana y buscar un DATO VERIFICABLE que cambie cómo se ve («no tenía ni idea»), pasando cada una por el **test de la cena**
-(¿se lo contarías a alguien cenando?; si no, fuera). Entre las 30, **≥ 6 «pruébalo tú ahora»** (experimentos que el espectador puede hacer mientras ve el vídeo, con material de casa y sin riesgo; el usuario las prefiere por su retención, 30-nov; fórmula F10). Luego: ≥ 20 de competidores de Instagram (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
-nuestro estilo y a España), ≥ 15 de fuentes independientes (web, Reddit, Shorts), y ≥ 10 inspiradas en lo que mejor ha funcionado en el canal (menos si casi no hay datos).
+(¿se lo contarías a alguien cenando?; si no, fuera). Entre las 20, **≥ 6 «pruébalo tú ahora»** (experimentos que el espectador puede hacer mientras ve el vídeo, SIN materiales —solo ojos, manos o la pantalla— y sin riesgo; si hace falta un objeto, no vale (votos 30-nov); el usuario las prefiere por su retención, 30-nov; fórmula F10). Luego: ~12 de competidores de Instagram/YouTube (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
+nuestro estilo y a España), ~8 de fuentes independientes (web, Reddit, TikTok, Shorts), y ~5 inspiradas en lo que mejor ha funcionado en el canal (menos si casi no hay datos).
 
 ## Fase 2b · Ángulo propio SIN estropear la idea (pedido del usuario, 28-nov)
-Para cada idea que viene de un Reel de competidor: escribir **dos versiones del concepto**, (A) la del ángulo/gancho más cercano a lo que
+Solo para las ideas de competidor que lleguen al top 10 (no para todas; ahorro de uso, 1-dic): escribir **dos versiones del concepto**, (A) la del ángulo/gancho más cercano a lo que
 funcionó y (B) un ángulo propio distinto (otra perspectiva, otro protagonista, otro gancho, otra estructura), y puntuar AMBAS con la rúbrica
 completa de la Fase 4. **Se queda la de más nota; si empatan o B baja aunque sea 1 punto, se queda A.** Nunca se cambia el dato central ni se
 debilita el gancho por diferenciarse. Aun quedándose A, el guion, el texto del gancho y el dibujo se escriben de cero (nunca la frase literal del
 competidor). Apuntar en la ronda qué versión ganó y por qué.
 
 ## Fase 3 · Filtro duro (fuera sin puntuar)
-Fuera si: choca con un **veto** de `banco.json`; repite tema o ángulo de una **hecha** (o de otra idea de la misma ronda); no se puede
+Fuera si: **no encaja en ningún pilar** (salvo la única de «explorar»); choca con un «no» de `pilares.json` o con una regla de `votos.json`; choca con un **veto** de `banco.json`; repite tema o ángulo de una **hecha** (o de otra idea de la misma ronda); no se puede
 verificar con fuentes fiables; necesita fotos/vídeo reales, logos o personas reales para entenderse; es demasiado nicho (no le importa a
 alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se puede decir en ≤ 8 palabras. Apuntar cada descarte con su motivo.
 
@@ -149,19 +158,27 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | Datos sólidos y fáciles (2–3 cifras con fuente) | ×1 |
 | **Compartible**: ¿a QUIÉN se lo mandarías? («pásaselo al que siempre va pegado»): destinatario claro y gracioso = 5 (los compartidos son lo que más alcance da; 29-nov) | **×3** |
 | **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×2** |
-Máximo 140. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 15**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
+Máximo 140. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 10**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
 
-## Fase 5 · Investigación del top 15
+## Fase 5 · Investigación del top 10
 Por cada una: 1–2 WebSearch para confirmar que el dato central es cierto y tiene fuente (si no, fuera); 3 ganchos alternativos (pregunta,
 afirmación, acción) y elegir el mejor; esqueleto en 5 tiempos (gancho → contexto → 2–3 «razones»/pasos → giro → cierre que vuelve al gancho);
 escena de gancho con acción concreta («la mano estampa…», «el mundo se da la vuelta…»); destinatario del «Pásaselo a…»; riesgos; **duración propuesta** (45–60 / 60–75 / 75–90 s según lo que dé la idea, sin rellenar).
 Repuntuar con lo aprendido.
 
+## Fase 5b · ABOGADO DEL DIABLO (1-dic, antes de elegir; lo hace el agente principal sobre los finalistas)
+Para cada finalista, escribir en 1–2 líneas **la razón más fuerte por la que fracasaría**, pasando esta lista: (1) ¿ya está muy visto en redes en español?
+(2) ¿lo contarías de verdad en una cena o es «vale, curioso»? (3) ¿el gancho se entiende a la primera sin contexto? (4) ¿hay una imagen potente en los
+3 primeros segundos o es solo texto? (5) si es «pruébalo», ¿funciona el efecto EN UNA PANTALLA de móvil y sin materiales? (6) ¿el giro recompensa la
+espera o decepciona? (7) ¿choca con alguna regla o motivo «no» de `ideas/votos.json`? Si la crítica se sostiene (no se puede rebatir con un cambio
+concreto de gancho o escena), la idea **cae** aunque tenga la nota más alta; si se puede arreglar, se arregla y se apunta el cambio. Guardar la crítica
+y la respuesta en la ronda (`abogado`).
+
 ## Fase 6 · Elegir N con variedad
 **Elección final con el modelo principal (usuario, 30-nov).** Si la ronda la hace un subagente (tarea diaria), el subagente devuelve las **5 mejores** (no las 2), cada una con ficha,
 desglose y fuentes; **las N finales las decide el agente principal** (el modelo más potente), releyendo las fichas con el test de la cena, la variedad, los vetos y el
 `gusto`. Es la fase que decide la calidad y cuesta poco uso (5 fichas). Si no hay margen de uso, se toman las 2 mejores del subagente que pasen la regla de chispa.
-Las N de más puntuación, con estas condiciones: nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; al menos la
+Las N de más puntuación que sobrevivan al abogado del diablo, con estas condiciones: **todas dentro de un pilar** y nunca dos del mismo pilar seguidas; nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; al menos la
 mitad respaldadas por competidores de Instagram y 1 por lo que mejor funciona en el canal; alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
 Orden del lote = orden de publicación: la más fuerte primero.
 **GANCHO PROVOCADOR / DOBLE SENTIDO (usuario, 29-nov; RECURSO OCASIONAL, NO REGLA):** una frase que parece vulgar, políticamente incorrecta
@@ -172,9 +189,12 @@ candidatos, y como mucho en ~1 de cada 6–8 vídeos (mirar los `gancho` de los 
 **VARIOS GANCHOS POR IDEA (29-nov):** para cada elegida, escribir **5 ganchos de tipos distintos** (pregunta, situación en 2.ª persona, cifra
 que choca, reto «mira/prueba esto», afirmación que contradice lo que crees) y elegir UNO: (1) si `python3 tools/aprendizaje.py experimento`
 asigna un brazo de `gancho_tipo` o `gancho_escrito`, mandar ese tipo; (2) si no, el tipo con MENOR `salto_3s_por_gancho` en
-`ideas/aprendizaje.json` (con n ≥ 3); (3) si no hay datos, el mejor según la rúbrica. Guardar los 5 en la ficha (`ganchos`) y el elegido en
+`ideas/aprendizaje.json` (con n ≥ 3); (3) si no hay datos, el tipo que más gana en los votos de ganchos del usuario (`ideas/votos.json → gusto → ganchos`,
+con ≥ 3 votos); (4) si tampoco, el mejor según la rúbrica. Guardar los 5 en la ficha (`ganchos`) y el elegido en
 `gancho`, con su `gancho_pantalla` (≤ 6 palabras, será la PORTADA).
-Guardar: `ideas/rondas/…md` completo; en `banco.json` → `rondas` (fecha, N, elegidas), `reserva` (las del top 15 no elegidas, con su ficha y
+**Nota y desglose SIEMPRE (1-dic; sin esto no se puede calibrar el generador):** cada elegida y cada «siguiente» del banco llevan `nota` (sobre 140), `desglose`
+({criterio: 1–5}, con `cena` obligatoria) y `pilar`; al producirla, copiar los tres a `guion.json → idea_ficha` y a `banco.json → hechas`.
+Guardar: `ideas/rondas/…md` completo; en `banco.json` → `rondas` (fecha, N, elegidas), `reserva` (las del top 10 no elegidas, con su ficha y
 puntuación: se reaprovechan en la siguiente ronda tras recomprobar), `descartadas` (resumen). Commit + push.
 
 ## Fase 7 · Pasar al lote

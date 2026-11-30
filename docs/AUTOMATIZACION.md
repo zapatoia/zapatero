@@ -79,10 +79,13 @@
    saca `registrar` sola del guion y los tiempos, y entra en los grupos del aprendizaje.
 2. **Idea (barata):**
    - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
-     señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES** (título,
-     gancho, concepto, fuentes verificadas, nota, desglose con `cena`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**
-     (30-nov, usuario): relee las 5 fichas con el test de la cena y la variedad, y descarta las de `cena` ≤ 2. La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como
-     `"siguiente"` para las 12:47. Así las webs y las ~80 ideas no entran en el contexto principal.
+     señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json` (título,
+     gancho, concepto, fuentes verificadas, nota, desglose con `cena`, `pilar`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**
+     (30-nov, usuario): relee las 5 fichas con el test de la cena y la variedad, descarta las de `cena` ≤ 2 y pasa el **ABOGADO DEL DIABLO** (`.claude/skills/ideas/SKILL.md`
+     Fase 5b: la razón más fuerte por la que fracasaría cada una; si no se puede rebatir, cae). La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como
+     `"siguiente"` para las 12:47, **con su `nota`, `desglose` y `pilar`**. Así las webs y las ~45 ideas no entran en el contexto principal.
+   - **Al producir (las dos ejecuciones):** copiar `nota`, `desglose` (con `cena`), `pilar`, `categoria` y `formula` de la idea a `guion.json → "idea_ficha"`
+     y a `banco.json → hechas`. Sin eso no se puede comprobar si el generador acierta (revisión de «Cena» prevista el 28-dic).
    - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
 2b. **Experimento y reglas (cada ejecución):** `python3 tools/aprendizaje.py experimento <proyecto>` asigna al vídeo su brazo: si es **B**,

@@ -1,0 +1,36 @@
+{
+ "_doc": "Pilares (línea editorial) del canal, sacados de los votos del usuario (30-nov: 25 votos). /ideas genera y elige SOLO dentro de ellos (Fase 2 y 6); cada idea lleva el campo \"pilar\". Lo lee también tools/aprendizaje.py (por_pilar) para medir qué pilar rinde. Revisar con datos reales en ~4 semanas (28-dic).",
+ "actualizado": "2026-11-30",
+ "pilares": [
+  {
+   "id": "pruebalo",
+   "nombre": "Pruébalo tú ahora",
+   "que_es": "Experimento que el espectador hace MIENTRAS ve el vídeo, SIN materiales (solo ojos, manos o la propia pantalla), con un efecto que funciona de verdad en pantalla; luego, la explicación.",
+   "si": ["punto ciego (tapa un ojo y mira la cruz)", "imagen persistente (mira esto 30 s)", "cronostasis (el primer segundo dura más)", "aprieta tu uña"],
+   "no": ["necesita un objeto (tubo de papel, huevo)", "trucos ya machacados (anular, Stroop)"]
+  },
+  {
+   "id": "escala",
+   "nombre": "Escala imposible / ¿qué pasaría si…?",
+   "que_es": "Una pregunta o una escala que nadie se imagina, con una imagen potente que la hace visible (pilas que crecen, cosas que no caben).",
+   "si": ["doblar un papel 42 veces", "el Everest en la fosa de las Marianas", "el hotel infinito", "¿cuántos cuadrados hay en un 4×4?", "si saltáramos todos a la vez", "caerse de un avión"],
+   "no": ["cuentas difíciles de entender a la primera (Julio César y las moléculas)"]
+  },
+  {
+   "id": "cuerpo",
+   "nombre": "Tu cuerpo y tu cerebro",
+   "que_es": "Algo que te pasa a ti (sonidos, sueño, hábitos) explicado con un gancho VISUAL claro (p. ej. barriga que suena y la cámara entra dentro).",
+   "si": ["¿por qué te suenan las tripas?", "¿es malo posponer la alarma?", "parálisis del sueño"],
+   "no": ["ganchos que no se entienden («te cambias el estómago»)"]
+  },
+  {
+   "id": "cotidiano",
+   "nombre": "Lo cotidiano esconde algo",
+   "que_es": "Un objeto o costumbre de todos los días con un dato verificable que cambia cómo lo ves y que contarías en una cena.",
+   "si": ["lápiz y grafeno", "el calendario que vuelve a servir"],
+   "no": ["datos que no contarías en una cena (atardecer más temprano, huevo crudo o cocido)", "básico o escolar (tabla del 7)"],
+   "nota": "Pilar con menos votos detrás: vigilarlo en el informe y retirarlo si rinde poco."
+  }
+ ],
+ "fuera_de_pilar": "Mitos de verdad/mentira (votos «meh») y «qué hacer si…» (voto «no»): no se eligen. Como mucho 1 idea por votación fuera de pilar, para explorar."
+}

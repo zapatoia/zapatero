@@ -7,35 +7,40 @@
    "formula": "?",
    "fuente": "propia",
    "puntos": 92,
-   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA"
+   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA",
+   "pilar": "pruebalo"
   },
   "¿Sabes multiplicar 7 por 8 con las manos?": {
    "categoria": "?",
    "formula": "?",
    "fuente": "competidor",
    "puntos": 108,
-   "gancho_pantalla": "¿7×8 CON LOS DEDOS?"
+   "gancho_pantalla": "¿7×8 CON LOS DEDOS?",
+   "pilar": "cotidiano"
   },
   "¿Es malo posponer la alarma? Lo que midieron en un laboratorio": {
    "categoria": "?",
    "formula": "?",
    "fuente": "competidor",
    "puntos": 106,
-   "gancho_pantalla": "¿POSPONER LA ALARMA ES MALO?"
+   "gancho_pantalla": "¿POSPONER LA ALARMA ES MALO?",
+   "pilar": "cuerpo"
   },
   "Tu móvil no está roto: está lleno de pelusa": {
    "categoria": "tecnología cotidiana",
    "formula": "?",
    "fuente": "competidor",
    "puntos": 100,
-   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO"
+   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO",
+   "pilar": "cotidiano"
   },
   "Te caes de un avión sin paracaídas: ¿qué haces?": {
    "categoria": "qué pasaría si",
    "formula": "qué pasaría si",
    "fuente": "propia",
    "puntos": 72,
-   "gancho_pantalla": null
+   "gancho_pantalla": null,
+   "pilar": "escala"
   },
   "Haz desaparecer un círculo con tu propio ojo (punto ciego)": {
    "categoria": "pruebalo_tu_ahora",
@@ -46,7 +51,8 @@
    "gancho_pantalla": "TAPA UN OJO Y MIRA LA CRUZ",
    "escena": "Cruz a la izquierda y círculo a la derecha sobre fondo liso; una flecha indica acercar y alejar la pantalla.",
    "giro": "Todos tenemos un agujero sin visión donde el nervio sale del ojo, y el cerebro lo rellena con lo que hay alrededor.",
-   "pasalo": "al que dice que lo ve todo"
+   "pasalo": "al que dice que lo ve todo",
+   "pilar": "pruebalo"
   },
   "Doblar un papel 42 veces llegaría a la Luna": {
    "categoria": "escala_imposible",
@@ -57,7 +63,8 @@
    "gancho_pantalla": "DOBLA UN PAPEL 42 VECES",
    "escena": "Un papel que se pliega y la pila crece por la pantalla (2, 4, 8, 16…) hasta salirse del encuadre.",
    "giro": "En la vida real nadie pasa de 12 pliegues (récord con un papel de más de un kilómetro). Cuenta: 0,1 mm × 2^42 ≈ 440.000 km (dato por verificar).",
-   "pasalo": "al que dice que 'solo es un papel'"
+   "pasalo": "al que dice que 'solo es un papel'",
+   "pilar": "escala"
   },
   "¿Gira el agua al revés en Australia?": {
    "categoria": "mito_giro",
@@ -68,7 +75,8 @@
    "gancho_pantalla": "¿GIRA AL REVÉS EN AUSTRALIA?",
    "escena": "Dos lavabos, uno en cada hemisferio, con flechas de giro opuestas.",
    "giro": "El efecto Coriolis existe, pero a esa escala es minúsculo: el giro depende de cómo cae el agua y de la forma del lavabo.",
-   "pasalo": "al que lo contó en una cena"
+   "pasalo": "al que lo contó en una cena",
+   "pilar": "fuera"
   },
   "El 21 de diciembre tu sombra mide el doble que tú": {
    "categoria": "pruebalo_tu_ahora",
@@ -79,7 +87,8 @@
    "gancho_pantalla": "TU SOMBRA MIDE EL DOBLE",
    "escena": "Una persona con una sombra larguísima y un Sol muy bajo; en verano, la sombra casi desaparece.",
    "giro": "Es el día en que el Sol está más bajo del año; en Madrid la altura del Sol al mediodía hace la sombra ≈ 2 veces tu altura. (Ventana: publicar el 19–21 dic.)",
-   "pasalo": "al que lleva el metro a todas partes"
+   "pasalo": "al que lleva el metro a todas partes",
+   "pilar": "pruebalo"
   },
   "Te cambias el estómago por dentro cada pocos días": {
    "categoria": "cuerpo_cerebro",
@@ -90,7 +99,8 @@
    "gancho_pantalla": "TE CAMBIAS EL ESTÓMAGO",
    "escena": "Corte del estómago: capa de moco, ácido y células que mueren y se sustituyen.",
    "giro": "Si no lo hiciera, el ácido te digeriría las paredes. (Intervalo de 3–5 días por verificar.)",
-   "pasalo": "al que se queja de la acidez"
+   "pasalo": "al que se queja de la acidez",
+   "pilar": "cuerpo"
   },
   "El Everest no asomaría en la fosa de las Marianas": {
    "categoria": "escala_imposible",
@@ -101,7 +111,8 @@
    "gancho_pantalla": "EL EVEREST NO ASOMARÍA",
    "escena": "Una montaña hundiéndose por una columna de agua que se oscurece.",
    "giro": "El Everest mide 8.849 m y el fondo del Challenger Deep ronda los 10.935 m: sobran unos 2 km de agua por encima.",
-   "pasalo": "al que presume de haber subido una montaña"
+   "pasalo": "al que presume de haber subido una montaña",
+   "pilar": "escala"
   },
   "El dedo que no puedes levantar": {
    "categoria": "pruebalo_tu_ahora",
@@ -112,7 +123,8 @@
    "gancho_pantalla": "PRUEBA A LEVANTAR EL ANULAR",
    "escena": "Dos manos dibujadas con los corazones doblados y juntos; el anular se queda pegado.",
    "giro": "Los tendones de esos dedos están conectados entre sí. (Anatomía por verificar.)",
-   "pasalo": "al que cree que controla sus manos"
+   "pasalo": "al que cree que controla sus manos",
+   "pilar": "pruebalo"
   },
   "Cucarachas: qué hacer si tu casa se llena": {
    "categoria": "que_hacer_si",
@@ -123,7 +135,8 @@
    "gancho_pantalla": "¿QUÉ HACER SI ENTRAN CUCARACHAS?",
    "escena": "Cocina de noche; una sombra cruza el suelo y se apaga la luz.",
    "giro": "Aguantan semanas sin comer, pero solo unos días sin agua.",
-   "pasalo": "al que vive en un piso viejo"
+   "pasalo": "al que vive en un piso viejo",
+   "pilar": "fuera"
   },
   "El brazo que sube solo (efecto Kohnstamm)": {
    "categoria": "pruebalo_tu_ahora",
@@ -134,7 +147,8 @@
    "gancho_pantalla": "EMPUJA LA PARED 40 SEGUNDOS",
    "escena": "Contador de 40 a 0 con un personaje empujando una pared, visto de lado; el espectador lo hace a la vez.",
    "giro": "Al soltar, el brazo se levanta solo sin que lo ordenes: el cerebro sigue mandando la orden de empujar. (Tiempo y explicación por verificar.)",
-   "pasalo": "al que no cree que su cerebro le engañe"
+   "pasalo": "al que no cree que su cerebro le engañe",
+   "pilar": "pruebalo"
   },
   "El hotel infinito: lleno y aún te dan habitación": {
    "categoria": "escala_imposible",
@@ -145,7 +159,8 @@
    "gancho_pantalla": "LLENO Y AÚN CABE UNO",
    "escena": "Un pasillo infinito de puertas; todos los huéspedes se mueven una puerta a la derecha.",
    "giro": "Y caben infinitos más: cada huésped pasa al doble de su número y quedan libres todas las impares.",
-   "pasalo": "al que odia las matemáticas"
+   "pasalo": "al que odia las matemáticas",
+   "pilar": "escala"
   },
   "¿Por qué te suenan las tripas?": {
    "categoria": "cuerpo_cerebro",
@@ -156,7 +171,8 @@
    "gancho_pantalla": "¿POR QUÉ SUENAN TUS TRIPAS?",
    "escena": "Corte del abdomen con burbujas de aire moviéndose por un tubo.",
    "giro": "No es solo hambre: gases y líquidos empujados por los músculos del intestino.",
-   "pasalo": "al que le suenan en las reuniones"
+   "pasalo": "al que le suenan en las reuniones",
+   "pilar": "cuerpo"
   },
   "¿Huevo crudo o cocido? Sin romperlo": {
    "categoria": "pruebalo_tu_ahora",
@@ -167,7 +183,8 @@
    "gancho_pantalla": "¿CRUDO O COCIDO? GÍRALO",
    "escena": "Dos huevos girando sobre una mesa: uno firme y otro tambaleante; un dedo frena uno y lo suelta.",
    "giro": "Dentro del crudo el líquido sigue girando: lo frenas y vuelve a moverse solo.",
-   "pasalo": "al que siempre rompe uno para comprobarlo"
+   "pasalo": "al que siempre rompe uno para comprobarlo",
+   "pilar": "pruebalo"
   },
   "¿Y si saltáramos los 8.000 millones a la vez?": {
    "categoria": "mito_giro",
@@ -178,7 +195,8 @@
    "gancho_pantalla": "TODOS SALTAMOS A LA VEZ",
    "escena": "La Tierra vista desde el espacio con puntitos que despegan un instante.",
    "giro": "No pasaría nada medible: la masa de toda la humanidad es minúscula frente a la de la Tierra. (Cifras por verificar.)",
-   "pasalo": "al que pregunta 'qué pasaría si…' en cada cena"
+   "pasalo": "al que pregunta 'qué pasaría si…' en cada cena",
+   "pilar": "escala"
   },
   "Di el color, no la palabra (efecto Stroop)": {
    "categoria": "pruebalo_tu_ahora",
@@ -189,7 +207,8 @@
    "gancho_pantalla": "DI EL COLOR, NO LA PALABRA",
    "escena": "Palabras de colores que no coinciden con su color, cambiando rápido con un cronómetro.",
    "giro": "Leer es automático: tu cerebro no puede apagarlo y por eso tropiezas.",
-   "pasalo": "al que se cree rápido"
+   "pasalo": "al que se cree rápido",
+   "pilar": "pruebalo"
   },
   "Respiras un trozo del último aliento de Julio César": {
    "categoria": "escala_imposible",
@@ -200,7 +219,8 @@
    "gancho_pantalla": "RESPIRAS A JULIO CÉSAR",
    "escena": "Un pulmón con moléculas que se mezclan con toda la atmósfera.",
    "giro": "Un aliento tiene ~2×10²² moléculas y la atmósfera ~10⁴⁴: sale aproximadamente una por respiración (suponiendo que se hayan mezclado; por verificar).",
-   "pasalo": "al que presume de historia"
+   "pasalo": "al que presume de historia",
+   "pilar": "escala"
   },
   "El atardecer más temprano NO es el día más corto": {
    "categoria": "temporada",
@@ -211,7 +231,8 @@
    "gancho_pantalla": "ANTES ANOCHECE… ¿EL 21? NO",
    "escena": "Un calendario de diciembre con la hora del atardecer subiendo y bajando.",
    "giro": "El atardecer más temprano cae hacia el 7–10 de diciembre (Madrid ≈ 17:48); el amanecer más tardío llega en enero. (Ventana: publicar antes del 9-dic.)",
-   "pasalo": "al que dice que el 21 ya anochece antes"
+   "pasalo": "al que dice que el 21 ya anochece antes",
+   "pilar": "cotidiano"
   },
   "El agujero en tu mano": {
    "categoria": "pruebalo_tu_ahora",
@@ -222,7 +243,8 @@
    "gancho_pantalla": "TIENES UN AGUJERO EN LA MANO",
    "escena": "Una mano dibujada junto a un tubo; el círculo se abre en la palma.",
    "giro": "El cerebro mezcla lo que ve cada ojo y fabrica un agujero que no existe.",
-   "pasalo": "al que no cree en ilusiones"
+   "pasalo": "al que no cree en ilusiones",
+   "pilar": "pruebalo"
   },
   "¿Cuántos cuadrados hay en una cuadrícula de 4×4?": {
    "categoria": "pruebalo_tu_ahora",
@@ -233,7 +255,8 @@
    "gancho_pantalla": "¿CUÁNTOS CUADRADOS HAY?",
    "escena": "Una cuadrícula que va resaltando cuadrados de 2×2, 3×3 y el grande.",
    "giro": "Son 30; y un tablero de ajedrez esconde 204.",
-   "pasalo": "al que dijo 16"
+   "pasalo": "al que dijo 16",
+   "pilar": "escala"
   },
   "El primer segundo del reloj dura más (cronostasis)": {
    "categoria": "pruebalo_tu_ahora",
@@ -244,7 +267,8 @@
    "gancho_pantalla": "EL PRIMER SEGUNDO DURA MÁS",
    "escena": "Un reloj con segundero; una flecha te dice que mires a un lado y vuelvas.",
    "giro": "Al mover los ojos, el cerebro rellena hacia atrás el tiempo que no vio. (Explicación por verificar.)",
-   "pasalo": "al que siempre llega tarde"
+   "pasalo": "al que siempre llega tarde",
+   "pilar": "pruebalo"
   },
   "Mira esto 30 segundos y luego una pared blanca (imagen persistente)": {
    "categoria": "pruebalo_tu_ahora",
@@ -255,7 +279,8 @@
    "gancho_pantalla": "MIRA ESTO 30 SEGUNDOS",
    "escena": "Una imagen en colores invertidos con un punto central y un contador.",
    "giro": "Los conos de tus ojos se cansan y el cerebro ve los colores contrarios donde no hay nada.",
-   "pasalo": "al que se cree inmune a las ilusiones"
+   "pasalo": "al que se cree inmune a las ilusiones",
+   "pilar": "pruebalo"
   }
  },
  "votos": [
@@ -268,7 +293,8 @@
    "formula": "?",
    "fuente": "propia",
    "puntos": 92,
-   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA"
+   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -279,7 +305,8 @@
    "formula": "?",
    "fuente": "competidor",
    "puntos": 108,
-   "gancho_pantalla": "¿7×8 CON LOS DEDOS?"
+   "gancho_pantalla": "¿7×8 CON LOS DEDOS?",
+   "pilar": "cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -290,7 +317,8 @@
    "formula": "?",
    "fuente": "competidor",
    "puntos": 106,
-   "gancho_pantalla": "¿POSPONER LA ALARMA ES MALO?"
+   "gancho_pantalla": "¿POSPONER LA ALARMA ES MALO?",
+   "pilar": "cuerpo"
   },
   {
    "fecha": "2026-11-30",
@@ -301,7 +329,8 @@
    "formula": "?",
    "fuente": "competidor",
    "puntos": 100,
-   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO"
+   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO",
+   "pilar": "cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -312,7 +341,8 @@
    "formula": "qué pasaría si",
    "fuente": "propia",
    "puntos": 72,
-   "gancho_pantalla": null
+   "gancho_pantalla": null,
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -327,7 +357,8 @@
    "gancho_pantalla": "TAPA UN OJO Y MIRA LA CRUZ",
    "escena": "Cruz a la izquierda y círculo a la derecha sobre fondo liso; una flecha indica acercar y alejar la pantalla.",
    "giro": "Todos tenemos un agujero sin visión donde el nervio sale del ojo, y el cerebro lo rellena con lo que hay alrededor.",
-   "pasalo": "al que dice que lo ve todo"
+   "pasalo": "al que dice que lo ve todo",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -342,7 +373,8 @@
    "gancho_pantalla": "DOBLA UN PAPEL 42 VECES",
    "escena": "Un papel que se pliega y la pila crece por la pantalla (2, 4, 8, 16…) hasta salirse del encuadre.",
    "giro": "En la vida real nadie pasa de 12 pliegues (récord con un papel de más de un kilómetro). Cuenta: 0,1 mm × 2^42 ≈ 440.000 km (dato por verificar).",
-   "pasalo": "al que dice que 'solo es un papel'"
+   "pasalo": "al que dice que 'solo es un papel'",
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -357,7 +389,8 @@
    "gancho_pantalla": "¿GIRA AL REVÉS EN AUSTRALIA?",
    "escena": "Dos lavabos, uno en cada hemisferio, con flechas de giro opuestas.",
    "giro": "El efecto Coriolis existe, pero a esa escala es minúsculo: el giro depende de cómo cae el agua y de la forma del lavabo.",
-   "pasalo": "al que lo contó en una cena"
+   "pasalo": "al que lo contó en una cena",
+   "pilar": "fuera"
   },
   {
    "fecha": "2026-11-30",
@@ -372,7 +405,8 @@
    "gancho_pantalla": "TU SOMBRA MIDE EL DOBLE",
    "escena": "Una persona con una sombra larguísima y un Sol muy bajo; en verano, la sombra casi desaparece.",
    "giro": "Es el día en que el Sol está más bajo del año; en Madrid la altura del Sol al mediodía hace la sombra ≈ 2 veces tu altura. (Ventana: publicar el 19–21 dic.)",
-   "pasalo": "al que lleva el metro a todas partes"
+   "pasalo": "al que lleva el metro a todas partes",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -387,7 +421,8 @@
    "gancho_pantalla": "TE CAMBIAS EL ESTÓMAGO",
    "escena": "Corte del estómago: capa de moco, ácido y células que mueren y se sustituyen.",
    "giro": "Si no lo hiciera, el ácido te digeriría las paredes. (Intervalo de 3–5 días por verificar.)",
-   "pasalo": "al que se queja de la acidez"
+   "pasalo": "al que se queja de la acidez",
+   "pilar": "cuerpo"
   },
   {
    "fecha": "2026-11-30",
@@ -402,7 +437,8 @@
    "gancho_pantalla": "EL EVEREST NO ASOMARÍA",
    "escena": "Una montaña hundiéndose por una columna de agua que se oscurece.",
    "giro": "El Everest mide 8.849 m y el fondo del Challenger Deep ronda los 10.935 m: sobran unos 2 km de agua por encima.",
-   "pasalo": "al que presume de haber subido una montaña"
+   "pasalo": "al que presume de haber subido una montaña",
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -417,7 +453,8 @@
    "gancho_pantalla": "PRUEBA A LEVANTAR EL ANULAR",
    "escena": "Dos manos dibujadas con los corazones doblados y juntos; el anular se queda pegado.",
    "giro": "Los tendones de esos dedos están conectados entre sí. (Anatomía por verificar.)",
-   "pasalo": "al que cree que controla sus manos"
+   "pasalo": "al que cree que controla sus manos",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -432,7 +469,8 @@
    "gancho_pantalla": "¿QUÉ HACER SI ENTRAN CUCARACHAS?",
    "escena": "Cocina de noche; una sombra cruza el suelo y se apaga la luz.",
    "giro": "Aguantan semanas sin comer, pero solo unos días sin agua.",
-   "pasalo": "al que vive en un piso viejo"
+   "pasalo": "al que vive en un piso viejo",
+   "pilar": "fuera"
   },
   {
    "fecha": "2026-11-30",
@@ -447,7 +485,8 @@
    "gancho_pantalla": "EMPUJA LA PARED 40 SEGUNDOS",
    "escena": "Contador de 40 a 0 con un personaje empujando una pared, visto de lado; el espectador lo hace a la vez.",
    "giro": "Al soltar, el brazo se levanta solo sin que lo ordenes: el cerebro sigue mandando la orden de empujar. (Tiempo y explicación por verificar.)",
-   "pasalo": "al que no cree que su cerebro le engañe"
+   "pasalo": "al que no cree que su cerebro le engañe",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -462,7 +501,8 @@
    "gancho_pantalla": "LLENO Y AÚN CABE UNO",
    "escena": "Un pasillo infinito de puertas; todos los huéspedes se mueven una puerta a la derecha.",
    "giro": "Y caben infinitos más: cada huésped pasa al doble de su número y quedan libres todas las impares.",
-   "pasalo": "al que odia las matemáticas"
+   "pasalo": "al que odia las matemáticas",
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -477,7 +517,8 @@
    "gancho_pantalla": "¿POR QUÉ SUENAN TUS TRIPAS?",
    "escena": "Corte del abdomen con burbujas de aire moviéndose por un tubo.",
    "giro": "No es solo hambre: gases y líquidos empujados por los músculos del intestino.",
-   "pasalo": "al que le suenan en las reuniones"
+   "pasalo": "al que le suenan en las reuniones",
+   "pilar": "cuerpo"
   },
   {
    "fecha": "2026-11-30",
@@ -492,7 +533,8 @@
    "gancho_pantalla": "¿CRUDO O COCIDO? GÍRALO",
    "escena": "Dos huevos girando sobre una mesa: uno firme y otro tambaleante; un dedo frena uno y lo suelta.",
    "giro": "Dentro del crudo el líquido sigue girando: lo frenas y vuelve a moverse solo.",
-   "pasalo": "al que siempre rompe uno para comprobarlo"
+   "pasalo": "al que siempre rompe uno para comprobarlo",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -507,7 +549,8 @@
    "gancho_pantalla": "TODOS SALTAMOS A LA VEZ",
    "escena": "La Tierra vista desde el espacio con puntitos que despegan un instante.",
    "giro": "No pasaría nada medible: la masa de toda la humanidad es minúscula frente a la de la Tierra. (Cifras por verificar.)",
-   "pasalo": "al que pregunta 'qué pasaría si…' en cada cena"
+   "pasalo": "al que pregunta 'qué pasaría si…' en cada cena",
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -522,7 +565,8 @@
    "gancho_pantalla": "DI EL COLOR, NO LA PALABRA",
    "escena": "Palabras de colores que no coinciden con su color, cambiando rápido con un cronómetro.",
    "giro": "Leer es automático: tu cerebro no puede apagarlo y por eso tropiezas.",
-   "pasalo": "al que se cree rápido"
+   "pasalo": "al que se cree rápido",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -537,7 +581,8 @@
    "gancho_pantalla": "RESPIRAS A JULIO CÉSAR",
    "escena": "Un pulmón con moléculas que se mezclan con toda la atmósfera.",
    "giro": "Un aliento tiene ~2×10²² moléculas y la atmósfera ~10⁴⁴: sale aproximadamente una por respiración (suponiendo que se hayan mezclado; por verificar).",
-   "pasalo": "al que presume de historia"
+   "pasalo": "al que presume de historia",
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -552,7 +597,8 @@
    "gancho_pantalla": "ANTES ANOCHECE… ¿EL 21? NO",
    "escena": "Un calendario de diciembre con la hora del atardecer subiendo y bajando.",
    "giro": "El atardecer más temprano cae hacia el 7–10 de diciembre (Madrid ≈ 17:48); el amanecer más tardío llega en enero. (Ventana: publicar antes del 9-dic.)",
-   "pasalo": "al que dice que el 21 ya anochece antes"
+   "pasalo": "al que dice que el 21 ya anochece antes",
+   "pilar": "cotidiano"
   },
   {
    "fecha": "2026-11-30",
@@ -567,7 +613,8 @@
    "gancho_pantalla": "TIENES UN AGUJERO EN LA MANO",
    "escena": "Una mano dibujada junto a un tubo; el círculo se abre en la palma.",
    "giro": "El cerebro mezcla lo que ve cada ojo y fabrica un agujero que no existe.",
-   "pasalo": "al que no cree en ilusiones"
+   "pasalo": "al que no cree en ilusiones",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -582,7 +629,8 @@
    "gancho_pantalla": "¿CUÁNTOS CUADRADOS HAY?",
    "escena": "Una cuadrícula que va resaltando cuadrados de 2×2, 3×3 y el grande.",
    "giro": "Son 30; y un tablero de ajedrez esconde 204.",
-   "pasalo": "al que dijo 16"
+   "pasalo": "al que dijo 16",
+   "pilar": "escala"
   },
   {
    "fecha": "2026-11-30",
@@ -597,7 +645,8 @@
    "gancho_pantalla": "EL PRIMER SEGUNDO DURA MÁS",
    "escena": "Un reloj con segundero; una flecha te dice que mires a un lado y vuelvas.",
    "giro": "Al mover los ojos, el cerebro rellena hacia atrás el tiempo que no vio. (Explicación por verificar.)",
-   "pasalo": "al que siempre llega tarde"
+   "pasalo": "al que siempre llega tarde",
+   "pilar": "pruebalo"
   },
   {
    "fecha": "2026-11-30",
@@ -612,7 +661,8 @@
    "gancho_pantalla": "MIRA ESTO 30 SEGUNDOS",
    "escena": "Una imagen en colores invertidos con un punto central y un contador.",
    "giro": "Los conos de tus ojos se cansan y el cerebro ve los colores contrarios donde no hay nada.",
-   "pasalo": "al que se cree inmune a las ilusiones"
+   "pasalo": "al que se cree inmune a las ilusiones",
+   "pilar": "pruebalo"
   }
  ],
  "gusto": {
@@ -652,12 +702,36 @@
     "mult": 0.96
    }
   },
+  "por_pilar": {
+   "pruebalo": {
+    "n": 10,
+    "gusto": 0.5,
+    "mult": 1.0
+   },
+   "cotidiano": {
+    "n": 3,
+    "gusto": 0.0,
+    "mult": 0.7
+   },
+   "cuerpo": {
+    "n": 3,
+    "gusto": 0.67,
+    "mult": 1.1
+   },
+   "escala": {
+    "n": 7,
+    "gusto": 0.86,
+    "mult": 1.21
+   }
+  },
   "rubrica": {
    "n": 25,
    "media_puntos_si": 87.3,
    "media_puntos_no": 93.6,
    "nota": "si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto"
   },
+  "ganchos": {},
+  "gancho_preferido": null,
   "motivos_no": [
    {
     "titulo": "¿Sabes multiplicar 7 por 8 con las manos?",
