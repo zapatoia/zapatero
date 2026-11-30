@@ -1,12 +1,6 @@
 {
  "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
- "pendientes": {
-  "1": "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
-  "2": "¿Sabes multiplicar 7 por 8 con las manos?",
-  "3": "¿Es malo posponer la alarma? Lo que midieron en un laboratorio",
-  "4": "Tu móvil no está roto: está lleno de pelusa",
-  "5": "Te caes de un avión sin paracaídas: ¿qué haces?"
- },
+ "pendientes": {},
  "propuestas": {
   "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
    "categoria": "cuerpo humano",
@@ -44,6 +38,89 @@
    "gancho_pantalla": null
   }
  },
- "votos": [],
- "gusto": {}
+ "votos": [
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
+   "voto": "si",
+   "motivo": "incita a probarlo tú mismo mientras lo ves; retención; me gustan los experimentos que puedes hacer en vivo",
+   "categoria": "cuerpo humano",
+   "formula": "?",
+   "fuente": "propia",
+   "puntos": 92,
+   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Sabes multiplicar 7 por 8 con las manos?",
+   "voto": "no",
+   "motivo": "básico y el gancho no me llama la atención",
+   "categoria": "?",
+   "formula": "?",
+   "fuente": "competidor",
+   "puntos": 108,
+   "gancho_pantalla": "¿7×8 CON LOS DEDOS?"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Es malo posponer la alarma? Lo que midieron en un laboratorio",
+   "voto": "si",
+   "motivo": "gancho posible: «otra mañana posponiendo alarmas…»",
+   "categoria": "?",
+   "formula": "?",
+   "fuente": "competidor",
+   "puntos": 106,
+   "gancho_pantalla": "¿POSPONER LA ALARMA ES MALO?"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Tu móvil no está roto: está lleno de pelusa",
+   "voto": "no",
+   "motivo": "el gancho «tu móvil no está roto» no me haría quedarme a verlo",
+   "categoria": "tecnología cotidiana",
+   "formula": "?",
+   "fuente": "competidor",
+   "puntos": 100,
+   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Te caes de un avión sin paracaídas: ¿qué haces?",
+   "voto": "si",
+   "motivo": "buen gancho, despierta curiosidad y anima a quedarse",
+   "categoria": "qué pasaría si",
+   "formula": "qué pasaría si",
+   "fuente": "propia",
+   "puntos": 72,
+   "gancho_pantalla": null
+  }
+ ],
+ "gusto": {
+  "por_categoria": {},
+  "por_formula": {},
+  "por_fuente": {
+   "competidor": {
+    "n": 3,
+    "gusto": 0.33,
+    "mult": 0.9
+   }
+  },
+  "rubrica": {
+   "n": 5,
+   "media_puntos_si": 90,
+   "media_puntos_no": 104,
+   "nota": "si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto"
+  },
+  "motivos_no": [
+   {
+    "titulo": "¿Sabes multiplicar 7 por 8 con las manos?",
+    "motivo": "básico y el gancho no me llama la atención"
+   },
+   {
+    "titulo": "Tu móvil no está roto: está lleno de pelusa",
+    "motivo": "el gancho «tu móvil no está roto» no me haría quedarme a verlo"
+   }
+  ],
+  "actualizado": "2026-11-30"
+ }
 }

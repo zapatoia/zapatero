@@ -117,7 +117,7 @@ si se elige, la parte 1 entra en este lote y las siguientes quedan reservadas co
 salgan en días seguidos); cada parte acaba con «parte 2 mañana» y su título lleva «(1/3)»; cada parte se entiende sola.
 **Orden de trabajo (30-nov): PRIMERO las propias atrevidas, ANTES de mirar competidores, para que no las contagien.** Pasada aparte de **≥ 30 ideas propias atrevidas**:
 partir de un objeto, hábito o cosa cotidiana y buscar un DATO VERIFICABLE que cambie cómo se ve («no tenía ni idea»), pasando cada una por el **test de la cena**
-(¿se lo contarías a alguien cenando?; si no, fuera). Luego: ≥ 20 de competidores de Instagram (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
+(¿se lo contarías a alguien cenando?; si no, fuera). Entre las 30, **≥ 6 «pruébalo tú ahora»** (experimentos que el espectador puede hacer mientras ve el vídeo, con material de casa y sin riesgo; el usuario las prefiere por su retención, 30-nov; fórmula F10). Luego: ≥ 20 de competidores de Instagram (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
 nuestro estilo y a España), ≥ 15 de fuentes independientes (web, Reddit, Shorts), y ≥ 10 inspiradas en lo que mejor ha funcionado en el canal (menos si casi no hay datos).
 
 ## Fase 2b · Ángulo propio SIN estropear la idea (pedido del usuario, 28-nov)

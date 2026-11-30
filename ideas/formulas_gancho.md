@@ -27,6 +27,7 @@
 | F7 | **Spoiler primero** | «{Resultado}. Te cuento por qué.» | «Tu calendario de 2026 sirve en 2037. Te cuento por qué.» | SIRVE EN 2037. ¿POR QUÉ? | Cuando el resultado ya engancha. Riesgo: regalar el giro final. |
 | F8 | **A mitad de frase** | «…y por eso {consecuencia}.» (empieza en medio de la explicación) | «…y por eso nunca lo resuelves.» (Rubik) | …Y POR ESO NUNCA LO RESUELVES | Curiosidad inmediata; encaja con el bucle. Riesgo: que se oiga incompleto sin imagen clara. |
 | F9 | **Escala o comparación** | «{A} es {N} veces {B}.» / «Cabe {N} {B} en {A}.» | «Un cubo de Rubik tiene más posiciones que granos de arena hay en todas las playas.» (**ejemplo de forma: verificar con fuente antes de usar**) | MÁS POSICIONES QUE GRANOS DE ARENA | Comparaciones visuales. Riesgo: comparación inventada. |
+| F10 | **Pruébalo tú ahora** | «Haz esto mientras me ves: {acción sencilla}. Y fíjate en {qué notas}.» | «Aprieta tu uña y suéltala: ¿cuánto tarda en volver el rosa?» · idea del usuario: empujar el brazo contra una pared ~40 s y ver cómo sube solo (efecto Kohnstamm; verificar con fuentes) | PRUEBA ESTO AHORA | El espectador hace el experimento mientras mira: retención alta (votado «sí» por el usuario, 30-nov). Riesgo: que la acción no sea segura o requiera material. |
 
 > Nota sobre ids: F3b es una variante de F3 (mito). Si se activa, renumerar de F1 a F10.
 
