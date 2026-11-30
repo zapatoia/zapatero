@@ -72,6 +72,11 @@ def main():
          '        if not tag: return\n'
          '        ft = self.F["portada_tag"]; tw = ancho(tag, ft) + 40; ty = yc - h / 2\n'),
         ('PORTADA FIJA del canal (usuario, 29-nov)', 'PORTADA FIJA'),
+        ('try:                                                            # vídeos de clientes (no va en el kit Spyrex)\n'
+         '    from escenas_aura import instalar as _inst_aura      # noqa: E402\n'
+         '    _inst_aura(Vertical, globals())\n'
+         'except ImportError:\n'
+         '    pass\n', ''),
     ])
     parchea("motor/nucleo/audio.py", [(": tools/sfx_eleven.py", "")], obligatorio=False)
 
