@@ -21,6 +21,8 @@
   anuncios en `anuncios/` (una tanda de 4 al mes, 21:30, recordársela). Los anuncios no dicen el precio. «Spyrex» se pronuncia «Spáirex» (tts).
 
 ## Reglas fijas (resumen; detalle en SKILL.md §7)
+- **Canal: «Por Eso.TV» (@poreso.tv) desde el 30-nov** (antes «Te lo cuento bro», cuenta de Instagram perdida). Logo y paleta en `marca/`.
+- No cambiar el estilo ni la pipeline base sin permiso explícito del usuario.
 - **Voz:** ElevenLabs, voice_id `851ejYcv2BoNPjrkw93G`, modelo **`eleven_v4` SIN etiquetas**, una toma corrida, verificada con Whisper.
   `ELEVENLABS_API_KEY` solo del entorno: **no guardarla ni imprimirla nunca**. No cambiar de voz por cuenta propia.
 - **Final en bucle + compartir dentro de la voz, sin outro**; la última frase se regraba para enlazar con el gancho; voz a 0,30 s del inicio.
