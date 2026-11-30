@@ -1,6 +1,17 @@
 {
  "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
- "pendientes": {},
+ "pendientes": {
+  "1": "Tu coche cae al agua: tienes un minuto y no es para llamar al 112",
+  "2": "Te quedas encerrado en un ascensor: no se va a caer",
+  "3": "¿Por qué se te duerme el pie?",
+  "4": "¿Por qué te entra sueño después de comer?",
+  "5": "¿Cuántos libros te quedan por leer en tu vida?",
+  "6": "Toda la humanidad cabe en un terrón de azúcar",
+  "7": "¿Y si la Luna estuviera tan cerca como la Estación Espacial?",
+  "8": "Mira esta espiral 20 segundos y luego tu mano",
+  "9": "¿Por qué decimos «¡salud!» cuando alguien estornuda?",
+  "10": "¿Por qué chocamos las copas al brindar?"
+ },
  "propuestas": {
   "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
    "categoria": "cuerpo humano",
@@ -853,6 +864,266 @@
     {
      "tipo": "situación",
      "texto": "Te atragantas con la séptima uva cada año… por una cosecha de 1909."
+    }
+   ]
+  },
+  "Tu coche cae al agua: tienes un minuto y no es para llamar al 112": {
+   "categoria": "quehacer",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿TU COCHE SE HUNDE?",
+   "escena": null,
+   "giro": "Lo que hay que hacer es: cinturón, ventanilla y fuera en el primer minuto, antes de que el agua apriete; con el coche hundido, la puerta no abre (protocolo de supervivencia, por verificar).",
+   "pasalo": null,
+   "pilar": "quehacer",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Tu coche se sale de la carretera y cae al agua… ¿y ahora qué?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Si tu coche cae al agua, lo último que tienes que hacer es llamar al 112."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Sabrías salir de un coche que se hunde?"
+    }
+   ]
+  },
+  "Te quedas encerrado en un ascensor: no se va a caer": {
+   "categoria": "quehacer",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿ENCERRADO EN EL ASCENSOR?",
+   "escena": null,
+   "giro": "Un ascensor cuelga de varios cables y cada uno aguanta él solo todo el peso, además de frenos de seguridad; lo que hay que hacer es pulsar la alarma y no forzar la puerta (por verificar).",
+   "pasalo": null,
+   "pilar": "quehacer",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Se para el ascensor entre dos pisos… y empiezas a pensar en la caída."
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Un ascensor no se cae aunque se rompa un cable."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Qué haces si te quedas encerrado en un ascensor?"
+    }
+   ]
+  },
+  "¿Por qué se te duerme el pie?": {
+   "categoria": "cuerpo",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ SE TE DUERME EL PIE?",
+   "escena": null,
+   "giro": "No es que se corte la sangre: aprietas un nervio y deja de mandar señales; al soltarlo se reinicia y por eso pica (por verificar).",
+   "pasalo": null,
+   "pilar": "cuerpo",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Te levantas del sofá y… uf, no sientes el pie."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué se te duerme el pie?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Cuando se te duerme el pie, no es la sangre: es un cable."
+    }
+   ]
+  },
+  "¿Por qué te entra sueño después de comer?": {
+   "categoria": "cuerpo",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿SUEÑO DESPUÉS DE COMER?",
+   "escena": null,
+   "giro": "No es (solo) la digestión: tu reloj interno tiene un bajón natural a primera hora de la tarde, comas o no comas (por verificar).",
+   "pasalo": null,
+   "pilar": "cuerpo",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Terminas de comer y los ojos se te cierran solos."
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "El sueño de después de comer no es culpa de la comida."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué te entra tanto sueño después de comer?"
+    }
+   ]
+  },
+  "¿Cuántos libros te quedan por leer en tu vida?": {
+   "categoria": "vida",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿CUÁNTOS LIBROS TE QUEDAN?",
+   "escena": null,
+   "giro": "Si lees 5 libros al año y te quedan 55 años, son unos 275: todos los libros que leerás caben en una estantería. Giro: elige bien el siguiente.",
+   "pasalo": null,
+   "pilar": "vida",
+   "ganchos": [
+    {
+     "tipo": "pregunta",
+     "texto": "¿Cuántos libros te quedan por leer en toda tu vida?"
+    },
+    {
+     "tipo": "cifra",
+     "texto": "Te quedan unos 275 libros. Y caben en una estantería."
+    },
+    {
+     "tipo": "situación",
+     "texto": "Tienes una lista de libros pendientes… y no te va a dar la vida."
+    }
+   ]
+  },
+  "Toda la humanidad cabe en un terrón de azúcar": {
+   "categoria": "escala",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "LA HUMANIDAD EN UN TERRÓN",
+   "escena": null,
+   "giro": "Los átomos son casi todo vacío: si se lo quitaras a los 8.000 millones de personas, quedaría algo del tamaño de un terrón de azúcar (pero pesaría miles de millones de toneladas).",
+   "pasalo": null,
+   "pilar": "escala",
+   "ganchos": [
+    {
+     "tipo": "afirmación",
+     "texto": "Si quitaras el espacio vacío de tus átomos, toda la humanidad cabría en un terrón de azúcar."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Cuánto ocupa la humanidad si le quitas el vacío?"
+    },
+    {
+     "tipo": "reto",
+     "texto": "Coge un terrón de azúcar. Ahí cabemos todos."
+    }
+   ]
+  },
+  "¿Y si la Luna estuviera tan cerca como la Estación Espacial?": {
+   "categoria": "escala",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "LA LUNA A 400 KM",
+   "escena": null,
+   "giro": "Taparía casi todo el cielo, y sus mareas arrasarían las costas (por verificar).",
+   "pasalo": null,
+   "pilar": "escala",
+   "ganchos": [
+    {
+     "tipo": "pregunta",
+     "texto": "¿Y si la Luna estuviera tan cerca como la Estación Espacial?"
+    },
+    {
+     "tipo": "situación",
+     "texto": "Sales a la calle y la Luna ocupa medio cielo."
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Si la Luna estuviera a 400 km, no podrías vivir en la costa."
+    }
+   ]
+  },
+  "Mira esta espiral 20 segundos y luego tu mano": {
+   "categoria": "pruebalo",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "MIRA LA ESPIRAL 20 SEGUNDOS",
+   "escena": null,
+   "giro": "Al dejar de mirarla, tu mano parece encogerse o moverse: las neuronas del movimiento se cansan y el cerebro ve el movimiento contrario. Funciona siempre, sin materiales.",
+   "pasalo": null,
+   "pilar": "pruebalo",
+   "ganchos": [
+    {
+     "tipo": "reto",
+     "texto": "Mira el centro de esta espiral 20 segundos. Luego mírate la mano."
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "En 20 segundos voy a hacer que tu mano se mueva sola."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Puede tu cerebro ver moverse algo que está quieto?"
+    }
+   ]
+  },
+  "¿Por qué decimos «¡salud!» cuando alguien estornuda?": {
+   "categoria": "costumbres (posible pilar)",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ DECIMOS «SALUD»?",
+   "escena": null,
+   "giro": "La costumbre viene de cuando un estornudo podía ser señal de una enfermedad grave; se deseaba salud o «Jesús» como protección (origen por verificar).",
+   "pasalo": null,
+   "pilar": "explorar",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Alguien estornuda y, sin pensarlo, le dices «¡salud!»."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué decimos «salud» cuando alguien estornuda?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Cuando dices «salud», estás repitiendo algo de hace siglos."
+    }
+   ]
+  },
+  "¿Por qué chocamos las copas al brindar?": {
+   "categoria": "costumbres (posible pilar)",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ CHOCAMOS LAS COPAS?",
+   "escena": null,
+   "giro": "La versión más contada (veneno que salpica de una copa a otra) es probablemente un mito; la explicación real es más simple (por verificar).",
+   "pasalo": null,
+   "pilar": "explorar",
+   "ganchos": [
+    {
+     "tipo": "situación",
+     "texto": "Levantas la copa, chin chin… ¿y por qué lo hacemos?"
+    },
+    {
+     "tipo": "afirmación",
+     "texto": "Lo del veneno al chocar las copas es un mito."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Por qué chocamos las copas al brindar?"
     }
    ]
   }
