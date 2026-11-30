@@ -238,6 +238,8 @@ p{margin:0}
 .price-card .buy{justify-self:start;font-size:1.2rem}
 .price-card .trust{color:#5A6185}
 .price-card .trust svg{color:#1E9E62}
+.guar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#E3F3E9;border:1px solid #9BD3B0;border-radius:14px;padding:14px 16px;color:#14472B;font-size:.95rem;line-height:1.45}
+.guar svg{width:30px;height:30px;color:#1E9E62}
 .need{border-top:1px dashed #C9C2AE;padding-top:22px;display:grid;gap:10px}
 .need h3{font:700 1rem var(--f-display);letter-spacing:0}
 .need ul{margin:0;padding-left:1.1em;display:grid;gap:4px;color:#3D4366;font-size:.95rem}
@@ -318,6 +320,7 @@ footer a{color:var(--paper)}
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga al momento</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Vídeos ilimitados</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Sin saber editar</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Garantía de 7 días</span>
       </div>
     </div>
 
@@ -393,11 +396,12 @@ footer a{color:var(--paper)}
       </ul>
       <a class="buy js-buy" id="buy-main" href="#precio">Comprar Spyrex · 9,99 €
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="guar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Garantía de devolución de 7 días.</b> Si Spyrex no te convence, te devuelvo el dinero. Sin preguntas ni complicaciones.</span></div>
       <div class="pending" id="pending" hidden>Enlace de compra pendiente: se activa al poner el de Gumroad.</div>
       <div class="trust">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Pago seguro con tarjeta</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga inmediata por email</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Garantía de devolución</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Garantía de 7 días</span>
       </div>
       <div class="need">
         <h3>Necesitas</h3>
@@ -422,7 +426,7 @@ footer a{color:var(--paper)}
       <details><summary>¿Funciona desde el móvil?</summary><p>No. Spyrex necesita un ordenador (Mac o Windows) con la app de Claude. Desde el móvil puedes ver y subir los vídeos, pero no crearlos.</p></details>
       <details><summary>¿Puedo usar mi propia voz?</summary><p>Sí. Puedes elegir cualquier voz de ElevenLabs o clonar la tuya en tu cuenta de ElevenLabs y usarla en todos tus vídeos.</p></details>
       <details><summary>¿Es una suscripción?</summary><p>No. Pagas 9,99 € una vez y haces todos los vídeos que quieras. Los únicos costes aparte son los de Claude y ElevenLabs, que pagas directamente a ellos.</p></details>
-      <details><summary>¿Y si no me funciona o no me gusta?</summary><p>Te devuelvo el dinero. Es una garantía de devolución: si Spyrex no te sirve, escríbeme y te lo reembolso, sin complicaciones.</p></details>
+      <details><summary>¿Y si no me funciona o no me gusta?</summary><p>Te devuelvo el dinero. Tienes 7 días desde la compra: si Spyrex no te sirve o no te convence, escríbeme y te lo reembolso, sin complicaciones.</p></details>
       <details><summary>¿Y si tengo un problema al instalarlo?</summary><p>El tutorial que recibes con la compra te lleva paso a paso, y Claude resuelve casi todo solo. Si te atascas, escríbeme por Instagram a <a href="https://ig.me/m/poreso.tv" target="_blank" rel="noopener">@poreso.tv</a>.</p></details>
     </div>
   </div>
@@ -437,6 +441,7 @@ footer a{color:var(--paper)}
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Pago único</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Vídeos ilimitados</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Descarga inmediata</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Garantía de 7 días</span>
     </div>
   </div>
 </section>
@@ -449,7 +454,7 @@ footer a{color:var(--paper)}
 </footer>
 
 <div class="dock" id="dock" aria-hidden="true">
-  <div><b>Spyrex · <s class="was-s">29,99 €</s> 9,99 €</b><span>Pago único · vídeos ilimitados</span></div>
+  <div><b>Spyrex · <s class="was-s">29,99 €</s> 9,99 €</b><span>Pago único · garantía de 7 días</span></div>
   <a class="buy js-buy" href="#precio" tabindex="-1">Comprar</a>
 </div>
 
