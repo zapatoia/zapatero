@@ -38,6 +38,14 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
    - Descartar los Reels promocionales («comenta X», «link en mi perfil», venta de cursos o herramientas) y los de temas que chocan con los vetos.
    - De cada Reel ganador sacar: TEMA, ÁNGULO y FÓRMULA DEL GANCHO (nunca el guion). Agrupar por patrones («¿haces X? lo haces mal», mito
      corregido, cuerpo/sueño cotidiano, reto de números…) y ver qué patrón tiene más «veces su media».
+   - **ROBUSTEZ DE LA SEÑAL (usuario, 30-nov: «no basarse solo en los Reels recientes con más interacciones de unas pocas cuentas»):**
+     (a) **Cuentas apagadas:** si una cuenta tiene < 6 Reels en los últimos 30 días o su mediana reciente es muy baja (< 500 interacciones), marcarla
+     «apagada» en el archivo de fuentes: no aporta señal de la semana (sí patrones). (b) **Suelo:** ignorar Reels con < 1.000 interacciones salvo que su
+     cuenta tenga una mediana > 300. (c) **Un Reel suelto vale como máximo señal 3.** Sube a 4–5 solo si el TEMA o el PATRÓN lo respaldan ≥ 2 Reels de
+     ≥ 2 cuentas distintas, o está EN RACHA con ≥ 10× y la cuenta tiene ≥ 6 Reels en 30 días. (d) **Pasada C, evergreen:** además de los últimos 30 días,
+     mirar los últimos 90 (solo `IGCR01, IGCR05, IGCR09`, tramos de 7 días) y quedarse con lo que sigue funcionando semana tras semana: los temas
+     atemporales pesan igual que los de la semana. (e) **Fuentes independientes de Instagram** (ver 2b y 3): web, Reddit, Shorts. (f) En el informe, pedir
+     al usuario que añada MÁS competidores en Metricool si hay < 15 cuentas activas.
    - Guardar el top 30 en `ideas/fuentes/competidores-AAAA-MM-DD.md` (tabla cuenta · fecha · interacciones · veces su media · tema · patrón).
    - Si un tema ganador ya es un vídeo nuestro (p. ej. la barba del 17 hizo 48 k en un competidor), es una confirmación: subir el peso de esa
      categoría y fórmula, no repetir el tema.
@@ -58,7 +66,9 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
    - Para cada candidato, UNA búsqueda en español («<tema en español> reel/tiktok/short»): si no hay una versión en español popular, es
      **arbitraje** (llegas primero a tu público con una idea ya probada). Si ya está muy hecho en español, no cuenta.
 3. **Web (WebSearch, 3–5 búsquedas en paralelo, modo standard):** efemérides y temporada de la semana de publicación, preguntas «por qué» muy
-   buscadas, noticias curiosas recientes de ciencia/espacio/naturaleza (no tragedias).
+   buscadas, noticias curiosas recientes de ciencia/espacio/naturaleza (no tragedias). **Fuentes independientes (30-nov):** además, 2 búsquedas de temas
+   curiosos MUY compartidos fuera de Instagram (r/todayilearned y r/explainlikeimfive top del mes/año, Shorts de ciencia y curiosidades más vistos) para
+   tener ideas que no dependan de lo que hagan unos pocos competidores.
 
 ## Fase 1b · Aprender de TUS resultados (`ideas/aprendizaje.json`)
 - Con la tabla del canal de la Fase 1, para cada vídeo con ≥ 72 h publicado: puntuación de éxito = media normalizada (frente a la mediana de tus
@@ -75,6 +85,12 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
   predice el éxito sube ×1,10 y el que peor ×0,90, entre 0,6 y 1,5), multiplicar con ellos los pesos de la Fase 4. Aplicar también
   `aprendizaje/reglas.json`. **Al pasar una idea a `hechas`, guardar `"nota"` (total) y `"desglose"` ({criterio: nota 1–5})**: sin eso
   no se puede calibrar el generador.
+
+## Fase 1d · Gusto del usuario (votos, OPCIONAL; pedido del usuario 30-nov)
+El generador es AUTOMÁTICO y no espera a nadie. Pero si existe `ideas/votos.json → gusto` (lo calcula `python3 tools/votos.py resumen` cuando el usuario
+vota ideas con `/votar`): (1) multiplicar el criterio «Encaje» y la nota por `por_categoria`, `por_formula` y `por_fuente` (0,7–1,3, ya solo con ≥ 3 votos por
+grupo); (2) leer `motivos_no` como VETOS SUAVES (no repetir ese tipo de idea); (3) mirar `rubrica`: si la nota media de los «sí» no supera a la de los «no»,
+escribirlo en el informe («la rúbrica no acierta con tu gusto») y priorizar el criterio «Cena» y la originalidad sobre la señal de competidores. Sin votos, todo vale 1,0.
 
 ## Fase 1c · Fichas de éxito → biblioteca (`ideas/biblioteca_exito.json`) (pedido del usuario, 28-nov)
 Para los **10 Reels de competidores con más «veces su media»** (sin promocionales), una ficha cada uno:
@@ -99,8 +115,10 @@ Fórmulas: «¿Qué pasaría si…?» · «¿Por qué…?» (cuerpo, cosas cotid
 p. ej. «Tu cuerpo mientras duermes · parte 1/3: los primeros 10 minutos»). Reglas: como mucho UNA serie activa (`banco.json → series`);
 si se elige, la parte 1 entra en este lote y las siguientes quedan reservadas como prioridad de las próximas rondas (una por ronda, para que
 salgan en días seguidos); cada parte acaba con «parte 2 mañana» y su título lleva «(1/3)»; cada parte se entiende sola.
-Al menos: 35 de competidores de Instagram (temas y patrones ganadores, adaptados a nuestro estilo y a España), 10 de la web,
-15 inspiradas en lo que mejor ha funcionado en el canal, 20 propias.
+**Orden de trabajo (30-nov): PRIMERO las propias atrevidas, ANTES de mirar competidores, para que no las contagien.** Pasada aparte de **≥ 30 ideas propias atrevidas**:
+partir de un objeto, hábito o cosa cotidiana y buscar un DATO VERIFICABLE que cambie cómo se ve («no tenía ni idea»), pasando cada una por el **test de la cena**
+(¿se lo contarías a alguien cenando?; si no, fuera). Luego: ≥ 20 de competidores de Instagram (temas y patrones respaldados por ≥ 2 Reels o cuentas; adaptados a
+nuestro estilo y a España), ≥ 15 de fuentes independientes (web, Reddit, Shorts), y ≥ 10 inspiradas en lo que mejor ha funcionado en el canal (menos si casi no hay datos).
 
 ## Fase 2b · Ángulo propio SIN estropear la idea (pedido del usuario, 28-nov)
 Para cada idea que viene de un Reel de competidor: escribir **dos versiones del concepto**, (A) la del ángulo/gancho más cercano a lo que
@@ -122,7 +140,8 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | **Patrón de éxito**: se apoya en un patrón de la biblioteca con buen «veces su media». Las fichas que **aporta el usuario** (`fuente: "reel analizado"`, elegidas a mano) valen **4** aunque no tengan cifras (5 si las tienen) | **×2** |
 | Hueco de curiosidad (necesitas saber la respuesta) | ×2 |
 | Universal (le pasa / le importa a casi todo el mundo) | ×2 |
-| **Señal de competidores de Instagram** (el mayor de «veces su media» y «veces su velocidad»; EN RACHA = 5) | **×3** |
+| **Señal de competidores de Instagram** (el mayor de «veces su media» y «veces su velocidad»; EN RACHA = 5; aplicar la ROBUSTEZ de la Fase 1: un Reel suelto = máx. 3) | **×2** (antes ×3) |
+| **Cena (30-nov): ¿se lo contarías a alguien cenando? ¿te hace decir «no tenía ni idea» / «¿en serio?»?** Es el criterio de CHISPA: lo cumplen o no, sin medias tintas (5 = lo cuentas seguro; 3 = «vale, curioso»; 1 = ya lo sabía o da igual). Guardar en `desglose` con la clave `cena` | **×3** |
 | Otra señal externa (web, efeméride, tendencia de la semana) | ×1 |
 | Encaje con lo que funciona en TU canal (categoría/fórmula con buen rendimiento) | ×2 |
 | Animable literal con el kit (objetos y conceptos que se dibujan; protagonista, mano, ojo, mapas…) | ×2 |
@@ -130,7 +149,7 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | Datos sólidos y fáciles (2–3 cifras con fuente) | ×1 |
 | **Compartible**: ¿a QUIÉN se lo mandarías? («pásaselo al que siempre va pegado»): destinatario claro y gracioso = 5 (los compartidos son lo que más alcance da; 29-nov) | **×3** |
 | **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×2** |
-Máximo 130. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 15**.
+Máximo 140. Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 15**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
 
 ## Fase 5 · Investigación del top 15
 Por cada una: 1–2 WebSearch para confirmar que el dato central es cierto y tiene fuente (si no, fuera); 3 ganchos alternativos (pregunta,
@@ -139,6 +158,9 @@ escena de gancho con acción concreta («la mano estampa…», «el mundo se da 
 Repuntuar con lo aprendido.
 
 ## Fase 6 · Elegir N con variedad
+**Elección final con el modelo principal (usuario, 30-nov).** Si la ronda la hace un subagente (tarea diaria), el subagente devuelve las **5 mejores** (no las 2), cada una con ficha,
+desglose y fuentes; **las N finales las decide el agente principal** (el modelo más potente), releyendo las fichas con el test de la cena, la variedad, los vetos y el
+`gusto`. Es la fase que decide la calidad y cuesta poco uso (5 fichas). Si no hay margen de uso, se toman las 2 mejores del subagente que pasen la regla de chispa.
 Las N de más puntuación, con estas condiciones: nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; al menos la
 mitad respaldadas por competidores de Instagram y 1 por lo que mejor funciona en el canal; alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
 Orden del lote = orden de publicación: la más fuerte primero.

@@ -78,9 +78,10 @@
    La **estructura** de cada vídeo (palabras en los 3 primeros s, primer corte, cortes/min, velocidad de la voz, cifra en el gancho…) la
    saca `registrar` sola del guion y los tiempos, y entra en los grupos del aprendizaje.
 2. **Idea (barata):**
-   - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` con datos
-     frescos de Metricool (competidores de Instagram como fuente principal) y devuelve SOLO las 2 mejores (título, gancho, concepto, fuentes
-     verificadas, nota) y guarda la ronda en `ideas/rondas/`. La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como
+   - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
+     señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES** (título,
+     gancho, concepto, fuentes verificadas, nota, desglose con `cena`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**
+     (30-nov, usuario): relee las 5 fichas con el test de la cena y la variedad, y descarta las de `cena` ≤ 2. La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como
      `"siguiente"` para las 12:47. Así las webs y las ~80 ideas no entran en el contexto principal.
    - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
@@ -116,7 +117,7 @@
 5. **Guardar (breve):** log del día `docs/automatizacion/AAAA-MM-DD.md` (una sección por ejecución: idea y por qué, duración, créditos
    gastados y restantes, posts con fecha/hora y enlace del planner, avisos de Whisper, errores). Sin `/save-session` completo: solo una
    línea en el índice de `docs/PIPELINE_STATE.md` §16 si hubo algo nuevo. Commit y **push a `main`**.
-6. Si es lunes (ejecución de las 07:47): incluir en el log y en el mensaje las conclusiones semanales de `ideas/aprendizaje.json`.
+6. Si es lunes (ejecución de las 07:47): incluir en el log y en el mensaje las conclusiones semanales de `ideas/aprendizaje.json`. Añadir una línea final: «Si quieres que aprenda tu gusto, abre Claude y escribe /votar (5 ideas, 1 minuto); es opcional y no bloquea nada.»
 7. **Mensaje final** (llega al usuario como notificación): 3–6 líneas: el título con el **enlace directo al MP4** (la URL de `medios` que imprimió `tools/medios.py`),
    cuándo sale en cada red, créditos restantes estimados, y si no se programó, por qué.
 
