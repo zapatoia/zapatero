@@ -3,7 +3,9 @@
 > Creada el 2026-11-28 a petición del usuario; **rehecha el 2026-11-29** tras la prueba (ver «Prueba del 29-nov»). La lanza una **tarea
 > programada de Claude en la nube** a las **07:47 y a las 12:47 (Europe/Madrid)**, cada una en una sesión nueva y con **1 solo vídeo**
 > (las dos horas caen en ventanas de 5 h distintas del límite de sesión). **Nadie supervisa en directo**: sigue esto al pie de la letra y
-> **no preguntes nada**. Objetivo de gasto por ejecución: **≤ 15 % de la sesión y ≤ 2,5 % de la semana** (plan Pro).
+> **no preguntes nada**. Objetivo de gasto por ejecución: **≤ 25 % de la sesión y ≤ 4 % de la semana** (subido el 1-dic: el usuario casi solo usa Claude
+> para esta tarea y pidió gastar más uso donde mejore la calidad; ver «Uso extra para calidad» abajo). Lo que NO se relaja: no leer skills enteros
+> sin necesidad, no meter webs ni las ~45 ideas en el contexto principal, render en segundo plano.
 
 ## Estado
 - **Cuenta nueva de Claude (desde el 2026-11-29):** tarea `trig_01QV9TBQyBJ5DhRD93dQQnAz` («Vídeos diarios: 2 vídeos + distribución»),
@@ -81,7 +83,7 @@
    - **COLA DEL USUARIO PRIMERO (1-dic):** si `ideas/banco.json → cola_usuario` tiene ideas, la de esta ejecución es la PRIMERA de la cola (ya pasó
      la ronda y el abogado del diablo; trae ficha completa): producirla tal cual y **quitarla de la cola al usarla**. A las 07:47 la ronda se hace igual,
      pero solo para dejar la `"siguiente"` de las 12:47 (si la cola tiene otra idea, las 12:47 usan la cola antes que la `"siguiente"`).
-   - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
+   - **07:47:** ronda de ideas con **un subagente con el MISMO modelo que la sesión** (herramienta Agent SIN `model`; antes `sonnet`, cambiado el 1-dic para que las ideas y su nota sean mejores) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
      señal, el test de la cena y `ideas/gusto.json` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json`, **de al menos 3 pilares distintos (máx. 2 por pilar)** (título,
      gancho, concepto, fuentes verificadas, nota, desglose con `cena`, `pilar`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**
      (30-nov, usuario): relee las 5 fichas con el test de la cena y la variedad, descarta las de `cena` ≤ 2 y pasa el **ABOGADO DEL DIABLO** (`.claude/skills/ideas/SKILL.md`
@@ -91,6 +93,16 @@
      y a `banco.json → hechas`. Sin eso no se puede comprobar si el generador acierta (revisión de «Cena» prevista el 28-dic).
    - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar primero una idea de la reserva **votada «sí» por el usuario** (`voto_usuario` con «: si»; la de su pilar con más `gusto` en `ideas/gusto.json`, con el gancho que eligió en `gancho_elegido_usuario`), verificando antes su dato central con 1–2 búsquedas; si no queda ninguna, la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
+2-extra. **USO EXTRA PARA CALIDAD (usuario, 1-dic; en las DOS ejecuciones):**
+   - **Guion en 2 borradores:** escribir 2 guiones completos con estructuras distintas (uno basado en la ficha de `ideas/biblioteca_exito.json`
+     cuyo patrón mejor encaje: metáfora visual continua, paradoja de dos casos, promesa numerada, zoom que revela el objeto…) y elegir el mejor con
+     esta lista: gancho de SITUACIÓN que suena a reacción real (o el brazo del experimento), vocabulario de la calle, que dé «juego» (giro en la
+     mitad), cada frase con una imagen clara, 45 s – 1:30 sin relleno, «pásaselo a…» con destinatario, final que enlaza con el gancho, reglas de
+     `ideas/gusto.json`. Releerlo UNA vez como el espectador de 15–35 años y recortar lo que sobre ANTES de pagar la voz.
+   - **Una metáfora o escenario que guíe el vídeo** cuando la idea lo permita (p. ej. calendario de casillas para «vida», pila que crece para
+     «escala»), en vez de 8 escenas sueltas sin relación.
+   - **12:47:** antes de producir la `"siguiente"`, volver a pasarle el ABOGADO DEL DIABLO con ojos nuevos y verificar otra vez su dato central;
+     si cae, usar un «sí» votado de la reserva (como si no hubiera `"siguiente"`).
 2a. **Verificar los datos ABRIENDO la fuente (1-dic):** antes de escribir el guion, cada cifra que se diga en voz se comprueba en el texto de la fuente,
    no en el extracto del buscador. Webs permitidas en la red: es/en.wikipedia.org, www.ine.es (con «www.»), pubmed.ncbi.nlm.nih.gov, www.nasa.gov,
    www.who.int (`curl -sL <url> | python3 -c …` para buscar la cifra). Si la cifra no aparece o no coincide, se corrige o se dice como aproximación.
@@ -112,7 +124,9 @@
      `revelacion`, `correcto`, `error`, `tension`, `caja_registradora`…; lista en `documental-animado/SKILL.md`). Si falta uno:
      `python3 tools/sfx_eleven.py nuevo …` (casi gratis).
    - **Render en segundo plano sin límite corto** (`run_in_background`, timeout ≥ 30 min); esperar a que termine, no relanzar.
-   - **Revisión visual con pocas imágenes:** 1 hoja de contactos + como mucho 1 imagen de recortes a tamaño real. Más solo si algo falla.
+   - **Revisión visual a fondo (1-dic, uso extra):** 1 hoja de contactos + recortes a TAMAÑO REAL de 1 fotograma por escena y de cada transición
+     (`prueba` con varios tiempos, 6 por imagen) + los 3 del gancho. Buscar: textos tapados o cortados, objetos pequeños o fuera de la zona segura,
+     escenas vacías o estáticas > 3 s, saltos raros entre escenas. Corregir y re-renderizar (hasta 3 renders por vídeo).
      **Más los 3 fotogramas del GANCHO VISUAL (0, 1 y 2,5 s; `documental-animado/SKILL.md` §7 punto 5b, 1-dic):** objeto ≥ 60 % del ancho, acción antes de 1 s,
      se entiende sin leer. Si no cumple, se corrige antes del render final.
    - **Control de voz obligatorio:** tras `voz_eleven.py`, `PY motor/nucleo/voz.py <proy> verificar`
