@@ -14,3 +14,6 @@ anuncios/*/.render/
 clientes/*/final/*.mp4
 clientes/*/revision/
 clientes/*/.render/
+
+# contador local de gasto de ElevenLabs (lo escribe nucleo/voz.py en cada contenedor)
+.claude/skills/documental-animado/gasto_eleven_total.json
