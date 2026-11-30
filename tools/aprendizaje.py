@@ -187,13 +187,30 @@ def cargar(red, ruta):
     filas = d.get("rows", d) if isinstance(d, dict) else d
     cols = [NOMBRES[c] for c in CONSULTAS[red]]
     vids = leer(VIDEOS, {"videos": []}); hoy = ahora(); n = 0
+    # 1-dic: casar cada fila con la publicación MÁS CERCANA de TODO el calendario (vídeos Y anuncios). Antes valía cualquier vídeo a ±2,5 h
+    # y los anuncios de las 21:30 se habrían mezclado con el vídeo de las 19:30. Las horas de Metricool vienen en hora de Madrid (29-nov).
+    todas = [(x.get("video"), x.get("fecha")) for x in leer(CAL, {}).get("publicaciones", []) if x.get("red") == red and x.get("fecha")
+             and x.get("estado") != "cancelado"]
+    cancel = {(x.get("video"), x.get("fecha")) for x in leer(CAL, {}).get("publicaciones", []) if x.get("red") == red and x.get("estado") == "cancelado"}
+    for v in vids["videos"]:
+        f = v.get("publicaciones", {}).get(red)
+        if f and (v["id"], f) not in todas and (v["id"], f) not in cancel: todas.append((v["id"], f))
     for fila in filas:
         r = dict(zip(cols, fila))
         try: t = fecha_pub(r["fecha"])
         except Exception: continue
+        dist = sorted((abs((fecha_pub(f) - t).total_seconds()) / 60, vid) for vid, f in todas)
+        cerca = [x for x in dist if x[0] <= 20]
+        if not cerca:                                  # sin nada a ±20 min: solo si hay UN único candidato a ±2,5 h
+            amplio = [x for x in dist if x[0] <= 150]
+            cerca = amplio if len(amplio) == 1 else []
+        if not cerca: continue
+        if len(cerca) > 1 and cerca[0][0] == cerca[1][0]:
+            print(f"  aviso: fila {r['fecha']} empata entre {cerca[0][1]} y {cerca[1][1]}: no se carga"); continue
+        elegido = cerca[0][1]
         for v in vids["videos"]:
             f = v.get("publicaciones", {}).get(red)
-            if not f or abs((fecha_pub(f) - t).total_seconds()) > 150 * 60: continue    # ±2,5 h: cubre redes que dan la hora en UTC; los huecos distan 5 h
+            if v["id"] != elegido or not f: continue
             edad = hoy - fecha_pub(f)
             etapa = "7d" if edad >= timedelta(days=7) else "72h" if edad >= timedelta(hours=72) else "fresco"
             met = {k: (num(x) if k not in ("fecha", "url", "titulo") else x) for k, x in r.items()}

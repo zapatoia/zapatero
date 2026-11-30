@@ -49,14 +49,11 @@
     "seg_por_escena": 8.6
    },
    "experimento": null,
-   "publicaciones": {
-    "instagram": "2026-12-02T19:30",
-    "youtube": "2026-12-02T19:30",
-    "tiktok": "2026-12-03T14:30"
-   },
+   "publicaciones": {},
    "metricas": {},
    "exito": null,
-   "diagnostico": null
+   "diagnostico": null,
+   "nota_estado": "cancelado el 30-nov al cambiar de cuentas: nunca se publicó; no se mide"
   },
   {
    "id": "23-cubo-rubik",
@@ -115,14 +112,11 @@
     "brazo": "A",
     "valor": "pregunta directa («¿Por qué…?»)"
    },
-   "publicaciones": {
-    "instagram": "2026-12-03T19:30",
-    "youtube": "2026-12-03T19:30",
-    "tiktok": "2026-12-04T14:30"
-   },
+   "publicaciones": {},
    "metricas": {},
    "exito": null,
-   "diagnostico": null
+   "diagnostico": null,
+   "nota_estado": "cancelado el 30-nov al cambiar de cuentas: nunca se publicó; no se mide"
   },
   {
    "id": "24-paralisis-sueno",
@@ -174,13 +168,12 @@
     "valor": "situación en 2.ª persona («Llevas media hora parado…») con la pregunta después"
    },
    "publicaciones": {
-    "instagram": "2026-11-29T20:35",
-    "youtube": "2026-11-29T20:35",
-    "tiktok": "2026-11-29T20:35"
+    "youtube": "2026-11-29T20:35"
    },
    "metricas": {},
    "exito": null,
-   "diagnostico": null
+   "diagnostico": null,
+   "nota_estado": "IG y TikTok salieron en las cuentas antiguas (perdidas): solo se mide YouTube"
   },
   {
    "id": "26-lapiz-grafeno",
