@@ -151,6 +151,11 @@ def resumen(silencio=False):
     g["gancho_preferido"] = max(con, key=lambda tp: con[tp]["tasa"]) if con else None
     g["motivos_no"] = [dict(titulo=v["titulo"], motivo=v["motivo"]) for v in V if v["voto"] == "no" and v.get("motivo")][-12:]
     g["actualizado"] = datetime.now().strftime("%Y-%m-%d"); d["gusto"] = g; escribir(VOTOS, d)
+    # 1-dic: resumen PEQUEÑO para /ideas (votos.json pasa de 80 KB y la ronda diaria no necesita el historial)
+    escribir(RAIZ / "ideas/gusto.json", {"_doc": "Resumen del gusto del usuario para /ideas (lo genera tools/votos.py resumen; no editar a mano). "
+             "El historial completo está en ideas/votos.json.", "votos": len(V), "gusto": g,
+             "reglas": [r["texto"] for r in d.get("reglas", [])],
+             "si": [v["titulo"] for v in V if v["voto"] == "si"][-40:]})
     if silencio: return
     print(f"{len(V)} votos. Multiplicadores (solo grupos con ≥ {MIN_GRUPO} votos):")
     for k in ("por_categoria", "por_formula", "por_fuente", "por_pilar"): print(f"  {k}: {g[k] or 'aún sin grupos con votos suficientes'}")

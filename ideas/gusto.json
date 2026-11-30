@@ -1,0 +1,232 @@
+{
+ "_doc": "Resumen del gusto del usuario para /ideas (lo genera tools/votos.py resumen; no editar a mano). El historial completo está en ideas/votos.json.",
+ "votos": 55,
+ "gusto": {
+  "por_categoria": {
+   "pruebalo_tu_ahora": {
+    "n": 10,
+    "gusto": 0.5,
+    "mult": 1.0
+   },
+   "escala_imposible": {
+    "n": 4,
+    "gusto": 0.75,
+    "mult": 1.15
+   },
+   "cerebro": {
+    "n": 3,
+    "gusto": 0.67,
+    "mult": 1.1
+   },
+   "cuerpo": {
+    "n": 3,
+    "gusto": 0.83,
+    "mult": 1.2
+   },
+   "tu vida en números": {
+    "n": 3,
+    "gusto": 0.67,
+    "mult": 1.1
+   }
+  },
+  "por_formula": {
+   "F10": {
+    "n": 10,
+    "gusto": 0.5,
+    "mult": 1.0
+   },
+   "F1": {
+    "n": 3,
+    "gusto": 0.0,
+    "mult": 0.7
+   },
+   "por qué": {
+    "n": 3,
+    "gusto": 0.33,
+    "mult": 0.9
+   }
+  },
+  "por_fuente": {
+   "propia": {
+    "n": 39,
+    "gusto": 0.63,
+    "mult": 1.08
+   },
+   "competidor": {
+    "n": 12,
+    "gusto": 0.46,
+    "mult": 0.97
+   },
+   "web": {
+    "n": 4,
+    "gusto": 0.38,
+    "mult": 0.92
+   }
+  },
+  "por_pilar": {
+   "retirado:pruebalo": {
+    "n": 14,
+    "gusto": 0.36,
+    "mult": 0.91
+   },
+   "retirado:cotidiano": {
+    "n": 5,
+    "gusto": 0.1,
+    "mult": 0.76
+   },
+   "cuerpo": {
+    "n": 10,
+    "gusto": 0.85,
+    "mult": 1.21
+   },
+   "escala": {
+    "n": 13,
+    "gusto": 0.69,
+    "mult": 1.12
+   },
+   "vida": {
+    "n": 5,
+    "gusto": 0.6,
+    "mult": 1.06
+   },
+   "costumbres": {
+    "n": 3,
+    "gusto": 1.0,
+    "mult": 1.3
+   }
+  },
+  "rubrica": {
+   "n": 55,
+   "media_puntos_si": 84.8,
+   "media_puntos_no": 88.9,
+   "nota": "si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto"
+  },
+  "ganchos": {
+   "situación": {
+    "mostrado": 15,
+    "elegido": 8,
+    "tasa": 0.53
+   },
+   "pregunta": {
+    "mostrado": 18,
+    "elegido": 8,
+    "tasa": 0.44
+   },
+   "afirmación": {
+    "mostrado": 13,
+    "elegido": 1,
+    "tasa": 0.08
+   },
+   "reto": {
+    "mostrado": 3,
+    "elegido": 1,
+    "tasa": 0.33
+   },
+   "cifra": {
+    "mostrado": 5,
+    "elegido": 0,
+    "tasa": 0.0
+   }
+  },
+  "gancho_preferido": "situación",
+  "motivos_no": [
+   {
+    "titulo": "El atardecer más temprano NO es el día más corto",
+    "motivo": "no cumple el criterio cena, no lo contaria"
+   },
+   {
+    "titulo": "El agujero en tu mano",
+    "motivo": "necesita un tubo de papel higienico; no todo el mundo lo tiene a mano"
+   },
+   {
+    "titulo": "¿Por qué no puedes hacerte cosquillas a ti mismo?",
+    "motivo": "muy tipico, ya lo sabe todo el mundo"
+   },
+   {
+    "titulo": "¿Por qué se pegan los bostezos?",
+    "motivo": "no siempre se pegan, y menos viendo personajes 2D bostezar"
+   },
+   {
+    "titulo": "La cremallera fracasó y su nombre vino de unas botas",
+    "motivo": "le da igual la cremallera"
+   },
+   {
+    "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
+    "motivo": "solo interesa a conductores; ni siendo conductor se quedaria"
+   },
+   {
+    "titulo": "Tu corazón ya ha latido casi mil millones de veces",
+    "motivo": "ya sabe que el corazón late muchas veces, la cifra no sorprende"
+   },
+   {
+    "titulo": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54",
+    "motivo": "idea y giro flojos"
+   },
+   {
+    "titulo": "Tu ojo dominante: el dedo que salta",
+    "motivo": "no le llama, sin motivo claro"
+   },
+   {
+    "titulo": "¿Cuántos libros te quedan por leer en tu vida?",
+    "motivo": "su público objetivo no lee muchos libros, no les aplica"
+   },
+   {
+    "titulo": "Toda la humanidad cabe en un terrón de azúcar",
+    "motivo": "no le gusta ni la curiosidad ni el vocabulario (espacio vacío de los átomos)"
+   },
+   {
+    "titulo": "Mira esta espiral 20 segundos y luego tu mano",
+    "motivo": "el típico experimento que marea la vista, súper visto"
+   }
+  ],
+  "actualizado": "2026-11-30"
+ },
+ "reglas": [
+  "Preferir ideas que el espectador pueda probar él mismo mientras ve el vídeo (experimentos en vivo SIN materiales: solo ojos, manos o la propia pantalla): retienen y le gustan.",
+  "El gancho debe abrir una pregunta o una situación reconocible (p. ej. «otra mañana posponiendo alarmas…», «te caes de un avión»); evitar afirmaciones planas sin curiosidad («tu móvil no está roto»).",
+  "Evitar temas básicos o escolares sin sorpresa (tabla del 7, trucos que ya conoce todo el mundo), aunque un competidor los haya petado.",
+  "Los experimentos 'pruébalo tú ahora' deben hacerse SIN materiales (solo ojos, manos o la propia pantalla) y el vídeo tiene que lograr un efecto visual que funcione de verdad; si hace falta un objeto (tubo, huevo), no.",
+  "El gancho tiene que entenderse a la primera y ser VISUAL: un dato típico solo vale con una imagen potente (p. ej. barriga que suena y la cámara entra dentro); si el vínculo no es obvio (Julio César, 'te cambias el estómago'), descartar.",
+  "Descartar trucos o efectos ya machacados en redes (anular, Stroop) y datos que no contarías en una cena (atardecer temprano, huevo crudo); lo 'muy visto' solo pasa si es una escala o pregunta universal (saltar todos, cuadrados que faltan).",
+  "Preferir situaciones RELATABLES que le pasan a todo el mundo (olvidar a qué entraste, el respingo al dormirte) y abrir con esa situación en 2.ª persona.",
+  "Descartar temas que solo tocan a una parte del público (conductores, quien tiene vinilos) o curiosidades de objetos que no importan (cremallera): el tema tiene que tocarle a cualquiera de 15–35 años.",
+  "Un 'pruébalo' solo vale si el efecto funciona SIEMPRE y con dibujos 2D en pantalla (bostezos contagiosos no) y no es algo que ya sabe todo el mundo (cosquillas).",
+  "El gancho de situación tiene que sonar a la reacción real de la persona (queja o sorpresa: «uy, qué mal suena mi voz»), no a una frase neutra.",
+  "Gustan mucho las ideas que tocan al espectador en ese mismo momento (estás mirando el móvil) y las costumbres que todo el mundo hace sin saber por qué (12 uvas).",
+  "Una cifra sobre tu vida tiene que sorprender, no confirmar algo que ya intuyes (que el corazón late mucho no sorprende); mejor si habla de algo que te gusta y se acaba (veranos).",
+  "Hablar con el vocabulario de la calle: nada de jerga científica en el gancho ni en el guion («espacio vacío de los átomos»); si un concepto necesita una palabra técnica, se enseña con una imagen.",
+  "Una buena pregunta no basta: la idea tiene que dar «juego» (un desarrollo con giro y escenas que sorprendan); si la respuesta cabe en una frase, no es un vídeo.",
+  "Pensar en el público real (15–35 años en España): no dar por hecho hábitos que no tienen (leer libros, tener vinilos, conducir); la idea tiene que tocar su día a día.",
+  "No abusar del sueño: como mucho 1 vídeo de sueño cada 10 días (ya hay 3 hechos y el usuario duda de que tenga mucho más juego)."
+ ],
+ "si": [
+  "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
+  "¿Es malo posponer la alarma? Lo que midieron en un laboratorio",
+  "Te caes de un avión sin paracaídas: ¿qué haces?",
+  "Haz desaparecer un círculo con tu propio ojo (punto ciego)",
+  "Doblar un papel 42 veces llegaría a la Luna",
+  "El Everest no asomaría en la fosa de las Marianas",
+  "El hotel infinito: lleno y aún te dan habitación",
+  "¿Por qué te suenan las tripas?",
+  "¿Y si saltáramos los 8.000 millones a la vez?",
+  "¿Cuántos cuadrados hay en una cuadrícula de 4×4?",
+  "El primer segundo del reloj dura más (cronostasis)",
+  "Mira esto 30 segundos y luego una pared blanca (imagen persistente)",
+  "¿Por qué olvidas a qué entraste en una habitación? (efecto puerta)",
+  "Sudokus / baraja de 52 cartas: combinaciones imposibles",
+  "¿Cuántas veces más vas a ver a tus padres?",
+  "¿Por qué das un respingo justo al quedarte dormido?",
+  "¿Por qué tu voz suena rara grabada?",
+  "¿Por qué una canción se te queda pegada?",
+  "¿Cuántos veranos te quedan?",
+  "¿Cuántos años de tu vida pasarás mirando el móvil?",
+  "¿Por qué comemos 12 uvas en Nochevieja?",
+  "¿Por qué te despiertas justo antes de la alarma?",
+  "Tu coche cae al agua: tienes un minuto y no es para llamar al 112",
+  "Te quedas encerrado en un ascensor: no se va a caer",
+  "¿Por qué te entra sueño después de comer?",
+  "¿Y si la Luna estuviera tan cerca como la Estación Espacial?",
+  "¿Por qué decimos «¡salud!» cuando alguien estornuda?",
+  "¿Por qué chocamos las copas al brindar?"
+ ]
+}

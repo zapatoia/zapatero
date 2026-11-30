@@ -21,7 +21,7 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
 - **Vídeos hechos**: volver a listar `documentales/[0-9]*/guion.json` (título) y añadir a `banco.json → hechas` los que falten (nº, título,
   categoría, fórmula, ruta). Así cuentan también los vídeos hechos fuera del flujo de ideas.
 - **Publicados**: leer `publicaciones/calendario.json → publicaciones` y casar cada vídeo con sus fechas por red.
-- Leer `ideas/pilares.json` (pilares con ejemplos de «sí» y «no») y `ideas/votos.json → reglas` y `gusto` ANTES de generar nada.
+- Leer `ideas/pilares.json` (pilares con ejemplos de «sí» y «no») y **`ideas/gusto.json`** (reglas, gusto, motivos de los «no», ganchos y títulos «sí»; resumen pequeño que genera `tools/votos.py resumen`) ANTES de generar nada. **No leer `ideas/votos.json` entero** (es el historial y pasa de 80 KB).
 - Leer `ideas/banco.json` (reserva, descartadas, vetos) y `documental-animado/SKILL.md` §7 (tono: pocas cifras, conceptos animados, gancho
   con acción, nada político salvo petición, explicaciones para un niño de 12 años).
 - Fecha de publicación prevista (siguientes huecos en `calendario.json`): efemérides y temporada de ESA semana.
@@ -95,9 +95,9 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
   no se puede calibrar el generador.
 
 ## Fase 1d · Gusto del usuario (votos, OPCIONAL; pedido del usuario 30-nov)
-El generador es AUTOMÁTICO y no espera a nadie. Pero si existe `ideas/votos.json → gusto` (lo calcula `python3 tools/votos.py resumen` cuando el usuario
+El generador es AUTOMÁTICO y no espera a nadie. Pero si existe `ideas/gusto.json → gusto` (lo calcula `python3 tools/votos.py resumen` cuando el usuario
 vota ideas con `/votar`): (1) multiplicar el criterio «Encaje» y la nota por `por_categoria`, `por_formula` y `por_fuente` (0,7–1,3, ya solo con ≥ 3 votos por
-grupo); (2) leer `motivos_no` como VETOS SUAVES (no repetir ese tipo de idea) y **`ideas/votos.json → reglas`** como reglas de gusto escritas (aplicarlas al generar y al elegir); (3) mirar `rubrica`: si la nota media de los «sí» no supera a la de los «no»,
+grupo); (2) leer `motivos_no` como VETOS SUAVES (no repetir ese tipo de idea) y **`ideas/gusto.json → reglas`** como reglas de gusto escritas (aplicarlas al generar y al elegir); (3) mirar `rubrica`: si la nota media de los «sí» no supera a la de los «no»,
 escribirlo en el informe («la rúbrica no acierta con tu gusto») y priorizar el criterio «Cena» y la originalidad sobre la señal de competidores. Sin votos, todo vale 1,0.
 
 ## Fase 1c · Fichas de éxito → biblioteca (`ideas/biblioteca_exito.json`) (pedido del usuario, 28-nov)
@@ -137,7 +137,7 @@ debilita el gancho por diferenciarse. Aun quedándose A, el guion, el texto del 
 competidor). Apuntar en la ronda qué versión ganó y por qué.
 
 ## Fase 3 · Filtro duro (fuera sin puntuar)
-Fuera si: **no encaja en ningún pilar** (salvo la única de «explorar»); choca con un «no» de `pilares.json` o con una regla de `votos.json`; choca con un **veto** de `banco.json`; repite tema o ángulo de una **hecha** (o de otra idea de la misma ronda); no se puede
+Fuera si: **no encaja en ningún pilar** (salvo la única de «explorar»); choca con un «no» de `pilares.json` o con una regla de `gusto.json`; choca con un **veto** de `banco.json`; repite tema o ángulo de una **hecha** (o de otra idea de la misma ronda); no se puede
 verificar con fuentes fiables; necesita fotos/vídeo reales, logos o personas reales para entenderse; es demasiado nicho (no le importa a
 alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se puede decir en ≤ 8 palabras. Apuntar cada descarte con su motivo.
 
@@ -158,7 +158,7 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | Datos sólidos y fáciles (2–3 cifras con fuente) | ×1 |
 | **Compartible**: ¿a QUIÉN se lo mandarías? («pásaselo al que siempre va pegado»): destinatario claro y gracioso = 5 (los compartidos son lo que más alcance da; 29-nov) | **×3** |
 | **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×1** (antes ×2) |
-| **TU GUSTO (1-dic):** se puntúa con `ideas/votos.json` y `ideas/pilares.json`, nunca a ojo: **ESTRICTO (1-dic: en la 1.ª prueba casi todas sacaban 5 y la nota no separaba):** 5 = SOLO si la idea es un «sí» del usuario (`voto_usuario`) o casi igual a uno Y su pilar tiene `gusto` ≥ 0,7 (en una ronda normal, como mucho 3–5 ideas llegan a 5); 4 = idea nueva que cumple de lleno ≥ 2 reglas suyas y su pilar tiene `gusto` ≥ 0,7; 3 = encaja en un pilar sin más, o su pilar tiene `gusto` < 0,5; 2 = se parece a un «meh» o roza un motivo «no»; 1 = se parece a un «no» o choca con una regla (y entonces ya debería haber caído en la Fase 3). Guardar en `desglose` con la clave `gusto` | **×3** |
+| **TU GUSTO (1-dic):** se puntúa con `ideas/gusto.json` y `ideas/pilares.json`, nunca a ojo: **ESTRICTO (1-dic: en la 1.ª prueba casi todas sacaban 5 y la nota no separaba):** 5 = SOLO si la idea es un «sí» del usuario (`voto_usuario`) o casi igual a uno Y su pilar tiene `gusto` ≥ 0,7 (en una ronda normal, como mucho 3–5 ideas llegan a 5); 4 = idea nueva que cumple de lleno ≥ 2 reglas suyas y su pilar tiene `gusto` ≥ 0,7; 3 = encaja en un pilar sin más, o su pilar tiene `gusto` < 0,5; 2 = se parece a un «meh» o roza un motivo «no»; 1 = se parece a un «no» o choca con una regla (y entonces ya debería haber caído en la Fase 3). Guardar en `desglose` con la clave `gusto` | **×3** |
 Máximo 140 (1-dic: «Tu gusto» ×3 entra y competidores, patrón y arbitraje bajan a ×1; el total no cambia). Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 10**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
 
 ## Fase 5 · Investigación del top 10
@@ -171,7 +171,7 @@ Repuntuar con lo aprendido.
 Para cada finalista, escribir en 1–2 líneas **la razón más fuerte por la que fracasaría**, pasando esta lista: (1) ¿ya está muy visto en redes en español?
 (2) ¿lo contarías de verdad en una cena o es «vale, curioso»? (3) ¿el gancho se entiende a la primera sin contexto? (4) ¿hay una imagen potente en los
 3 primeros segundos o es solo texto? (5) si es «costumbres» o «qué hacer si», ¿el origen o la solución están en una fuente fiable y no es la leyenda de siempre? (6) ¿el giro recompensa la
-espera o decepciona? (7) ¿choca con alguna regla o motivo «no» de `ideas/votos.json`? Si la crítica se sostiene (no se puede rebatir con un cambio
+espera o decepciona? (7) ¿choca con alguna regla o motivo «no» de `ideas/gusto.json`? Si la crítica se sostiene (no se puede rebatir con un cambio
 concreto de gancho o escena), la idea **cae** aunque tenga la nota más alta; si se puede arreglar, se arregla y se apunta el cambio. Guardar la crítica
 y la respuesta en la ronda (`abogado`).
 
@@ -179,7 +179,7 @@ y la respuesta en la ronda (`abogado`).
 **Elección final con el modelo principal (usuario, 30-nov).** Si la ronda la hace un subagente (tarea diaria), el subagente devuelve las **5 mejores** (no las 2) **de al menos 3 pilares distintos y como mucho 2 del mismo pilar** (1-dic: en la prueba salieron 3 de «vida» y ninguna de «cuerpo»; si un pilar se queda sin finalista, sube la mejor de ese pilar aunque tenga menos nota), cada una con ficha,
 desglose y fuentes; **las N finales las decide el agente principal** (el modelo más potente), releyendo las fichas con el test de la cena, la variedad, los vetos y el
 `gusto`. Es la fase que decide la calidad y cuesta poco uso (5 fichas). Si no hay margen de uso, se toman las 2 mejores del subagente que pasen la regla de chispa.
-Las N de más puntuación que sobrevivan al abogado del diablo, con estas condiciones: **todas dentro de un pilar** y nunca dos del mismo pilar seguidas; nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; competidores y canal ya NO obligan (1-dic: pesan menos que tu gusto); alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
+Las N de más puntuación que sobrevivan al abogado del diablo, con estas condiciones: **como mucho 1 vídeo de SUEÑO cada 10 días** (usuario, 1-dic: «no sé si tiene mucho más juego»; ya van 09, 13 y 24; mirar las fechas de `hechas`); **todas dentro de un pilar** y nunca dos del mismo pilar seguidas; nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; competidores y canal ya NO obligan (1-dic: pesan menos que tu gusto); alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
 Orden del lote = orden de publicación: la más fuerte primero.
 **GANCHO PROVOCADOR / DOBLE SENTIDO (usuario, 29-nov; RECURSO OCASIONAL, NO REGLA):** una frase que parece vulgar, políticamente incorrecta
 o graciosa y enseguida gira a algo útil o serio («Tócate los huevos una vez al mes, porque te puede salvar la vida»). Usarlo solo cuando el
@@ -189,7 +189,7 @@ candidatos, y como mucho en ~1 de cada 6–8 vídeos (mirar los `gancho` de los 
 **VARIOS GANCHOS POR IDEA (29-nov):** para cada elegida, escribir **5 ganchos de tipos distintos** (pregunta, situación en 2.ª persona, cifra
 que choca, reto «mira/prueba esto», afirmación que contradice lo que crees) y elegir UNO: (1) si `python3 tools/aprendizaje.py experimento`
 asigna un brazo de `gancho_tipo` o `gancho_escrito`, mandar ese tipo; (2) si no, el tipo con MENOR `salto_3s_por_gancho` en
-`ideas/aprendizaje.json` (con n ≥ 3); (3) si no hay datos, el tipo que más gana en los votos de ganchos del usuario (`ideas/votos.json → gusto → ganchos`,
+`ideas/aprendizaje.json` (con n ≥ 3); (3) si no hay datos, el tipo que más gana en los votos de ganchos del usuario (`ideas/gusto.json → gusto → ganchos`,
 con ≥ 3 votos); (4) si tampoco, el mejor según la rúbrica. Guardar los 5 en la ficha (`ganchos`) y el elegido en
 `gancho`, con su `gancho_pantalla` (≤ 6 palabras, será la PORTADA).
 **Nota y desglose SIEMPRE (1-dic; sin esto no se puede calibrar el generador):** cada elegida y cada «siguiente» del banco llevan `nota` (sobre 140), `desglose`

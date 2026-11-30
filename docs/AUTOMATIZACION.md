@@ -82,14 +82,14 @@
      la ronda y el abogado del diablo; trae ficha completa): producirla tal cual y **quitarla de la cola al usarla**. A las 07:47 la ronda se hace igual,
      pero solo para dejar la `"siguiente"` de las 12:47 (si la cola tiene otra idea, las 12:47 usan la cola antes que la `"siguiente"`).
    - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
-     señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json`, **de al menos 3 pilares distintos (máx. 2 por pilar)** (título,
+     señal, el test de la cena y `ideas/gusto.json` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json`, **de al menos 3 pilares distintos (máx. 2 por pilar)** (título,
      gancho, concepto, fuentes verificadas, nota, desglose con `cena`, `pilar`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**
      (30-nov, usuario): relee las 5 fichas con el test de la cena y la variedad, descarta las de `cena` ≤ 2 y pasa el **ABOGADO DEL DIABLO** (`.claude/skills/ideas/SKILL.md`
      Fase 5b: la razón más fuerte por la que fracasaría cada una; si no se puede rebatir, cae). La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como
      `"siguiente"` para las 12:47, **con su `nota`, `desglose` y `pilar`**. Así las webs y las ~45 ideas no entran en el contexto principal.
    - **Al producir (las dos ejecuciones):** copiar `nota`, `desglose` (con `cena`), `pilar`, `categoria` y `formula` de la idea a `guion.json → "idea_ficha"`
      y a `banco.json → hechas`. Sin eso no se puede comprobar si el generador acierta (revisión de «Cena» prevista el 28-dic).
-   - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar primero una idea de la reserva **votada «sí» por el usuario** (`voto_usuario` con «: si»; la de su pilar con más `gusto` en `ideas/votos.json`, con el gancho que eligió en `gancho_elegido_usuario`), verificando antes su dato central con 1–2 búsquedas; si no queda ninguna, la mejor de la reserva con nota ≥ 90; solo si
+   - **12:47:** usar la idea `"siguiente"` del banco (sin nueva ronda) y **borrarla del banco al usarla** (si no, se repetiría otro día). Si no hay, tomar primero una idea de la reserva **votada «sí» por el usuario** (`voto_usuario` con «: si»; la de su pilar con más `gusto` en `ideas/gusto.json`, con el gancho que eligió en `gancho_elegido_usuario`), verificando antes su dato central con 1–2 búsquedas; si no queda ninguna, la mejor de la reserva con nota ≥ 90; solo si
      tampoco, subagente como arriba pero pidiendo 1.
 2a. **Verificar los datos ABRIENDO la fuente (1-dic):** antes de escribir el guion, cada cifra que se diga en voz se comprueba en el texto de la fuente,
    no en el extracto del buscador. Webs permitidas en la red: es/en.wikipedia.org, www.ine.es (con «www.»), pubmed.ncbi.nlm.nih.gov, www.nasa.gov,
