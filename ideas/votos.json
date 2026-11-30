@@ -1,8 +1,6 @@
 {
  "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
- "pendientes": {
-  "3": "¿Por qué te despiertas justo antes de la alarma?"
- },
+ "pendientes": {},
  "propuestas": {
   "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
    "categoria": "cuerpo humano",
@@ -1543,6 +1541,22 @@
    "giro": "La versión más contada: un excedente de uva en 1909 que los productores vendieron como «uvas de la suerte» (hay una versión anterior de 1880; por verificar).",
    "pasalo": null,
    "pilar": "explorar"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué te despiertas justo antes de la alarma?",
+   "voto": "si",
+   "motivo": "le gusta mucho",
+   "categoria": "sueño",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "TE DESPIERTAS ANTES QUE ELLA",
+   "escena": null,
+   "giro": "Tu cuerpo aprende la hora y empieza a soltar hormonas del despertar antes de tiempo (estudio de 1999, por verificar).",
+   "pasalo": null,
+   "pilar": "cuerpo"
   }
  ],
  "gusto": {
@@ -1587,9 +1601,9 @@
   },
   "por_fuente": {
    "propia": {
-    "n": 28,
-    "gusto": 0.61,
-    "mult": 1.06
+    "n": 29,
+    "gusto": 0.62,
+    "mult": 1.07
    },
    "competidor": {
     "n": 12,
@@ -1614,9 +1628,9 @@
     "mult": 0.76
    },
    "cuerpo": {
-    "n": 7,
-    "gusto": 0.86,
-    "mult": 1.21
+    "n": 8,
+    "gusto": 0.88,
+    "mult": 1.23
    },
    "escala": {
     "n": 11,
@@ -1630,26 +1644,26 @@
    }
   },
   "rubrica": {
-   "n": 44,
+   "n": 45,
    "media_puntos_si": 84.8,
    "media_puntos_no": 88.9,
    "nota": "si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto"
   },
   "ganchos": {
    "situación": {
-    "mostrado": 8,
-    "elegido": 4,
-    "tasa": 0.5
+    "mostrado": 9,
+    "elegido": 5,
+    "tasa": 0.56
    },
    "pregunta": {
-    "mostrado": 11,
+    "mostrado": 12,
     "elegido": 5,
-    "tasa": 0.45
+    "tasa": 0.42
    },
    "afirmación": {
-    "mostrado": 6,
+    "mostrado": 7,
     "elegido": 1,
-    "tasa": 0.17
+    "tasa": 0.14
    },
    "reto": {
     "mostrado": 3,
@@ -1898,6 +1912,17 @@
     "pregunta",
     "afirmación",
     "situación"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué te despiertas justo antes de la alarma?",
+   "elegido": "situación",
+   "texto": "Abres los ojos, miras el móvil… y faltan dos minutos para la alarma.",
+   "mostrados": [
+    "situación",
+    "pregunta",
+    "afirmación"
    ]
   }
  ]
