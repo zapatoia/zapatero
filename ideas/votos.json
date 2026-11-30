@@ -1,0 +1,49 @@
+{
+ "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
+ "pendientes": {
+  "1": "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?",
+  "2": "¿Sabes multiplicar 7 por 8 con las manos?",
+  "3": "¿Es malo posponer la alarma? Lo que midieron en un laboratorio",
+  "4": "Tu móvil no está roto: está lleno de pelusa",
+  "5": "Te caes de un avión sin paracaídas: ¿qué haces?"
+ },
+ "propuestas": {
+  "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
+   "categoria": "cuerpo humano",
+   "formula": "?",
+   "fuente": "propia",
+   "puntos": 92,
+   "gancho_pantalla": "PRUEBA ESTO CON TU UÑA"
+  },
+  "¿Sabes multiplicar 7 por 8 con las manos?": {
+   "categoria": "?",
+   "formula": "?",
+   "fuente": "competidor",
+   "puntos": 108,
+   "gancho_pantalla": "¿7×8 CON LOS DEDOS?"
+  },
+  "¿Es malo posponer la alarma? Lo que midieron en un laboratorio": {
+   "categoria": "?",
+   "formula": "?",
+   "fuente": "competidor",
+   "puntos": 106,
+   "gancho_pantalla": "¿POSPONER LA ALARMA ES MALO?"
+  },
+  "Tu móvil no está roto: está lleno de pelusa": {
+   "categoria": "tecnología cotidiana",
+   "formula": "?",
+   "fuente": "competidor",
+   "puntos": 100,
+   "gancho_pantalla": "TU MÓVIL NO ESTÁ ROTO"
+  },
+  "Te caes de un avión sin paracaídas: ¿qué haces?": {
+   "categoria": "qué pasaría si",
+   "formula": "qué pasaría si",
+   "fuente": "propia",
+   "puntos": 72,
+   "gancho_pantalla": null
+  }
+ },
+ "votos": [],
+ "gusto": {}
+}
