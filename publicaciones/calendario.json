@@ -3,16 +3,16 @@
  "actualizado": "2026-11-30",
  "redes": {
   "instagram": {
-   "ocupado_hasta": null,
-   "siguiente_libre": "2026-11-30T14:30"
+   "ocupado_hasta": "2026-11-30T14:30",
+   "siguiente_libre": "2026-11-30T19:30"
   },
   "youtube": {
-   "ocupado_hasta": null,
-   "siguiente_libre": "2026-11-30T14:30"
+   "ocupado_hasta": "2026-11-30T14:30",
+   "siguiente_libre": "2026-11-30T19:30"
   },
   "tiktok": {
-   "ocupado_hasta": null,
-   "siguiente_libre": "2026-11-30T14:30"
+   "ocupado_hasta": "2026-11-30T14:30",
+   "siguiente_libre": "2026-11-30T19:30"
   }
  },
  "ocupado_manual": [],
@@ -247,6 +247,33 @@
    "estado": "programado",
    "tipo": "anuncio_spyrex",
    "nota": "Anuncio de Spyrex a las 21:30 (no mueve los cursores). 30-nov: re-render con Por Eso.TV (@poreso.tv, logo, spyrex.bio) y reprogramado en las cuentas nuevas"
+  },
+  {
+   "video": "25-calendario-2037",
+   "red": "instagram",
+   "fecha": "2026-11-30T14:30",
+   "id": 447268711,
+   "uuid": "-8544497939445628898",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-8544497939445628898",
+   "estado": "programado"
+  },
+  {
+   "video": "25-calendario-2037",
+   "red": "youtube",
+   "fecha": "2026-11-30T14:30",
+   "id": 447268768,
+   "uuid": "-5142774457479315092",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=-5142774457479315092",
+   "estado": "programado"
+  },
+  {
+   "video": "25-calendario-2037",
+   "red": "tiktok",
+   "fecha": "2026-11-30T14:30",
+   "id": 447268821,
+   "uuid": "5182742859249371780",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415557&openWithPostUuid=5182742859249371780",
+   "estado": "programado"
   }
  ]
 }

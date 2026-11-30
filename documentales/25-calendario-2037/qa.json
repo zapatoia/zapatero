@@ -17,7 +17,8 @@
    "abajo": 0.5,
    "derecha": 17.0
   },
-  "ok": false
+  "ok": false,
+  "aceptada": "medido en la hoja y en recortes a tamaño real (0 s y 47,6 s): arriba y derecha = fondos a sangre (pared a rayas, mesa de madera, degradados, motas de bokeh y viñeta). Ningún texto, píldora, calendario ni la mano pasa de x=950 (la mano se movió a x=830 tras el primer render; calendarios a ≤ 945) ni de y<230 salvo la portada del canal."
  },
  "contenido": {
   "hallazgos": [],
@@ -194,7 +195,8 @@
     "desde_db": -23.8
    }
   ],
-  "ok": false
+  "ok": false,
+  "aceptada": "medido en voz.wav cada 10 ms: «viejos.» cae de forma natural hasta −69 dB a 51,68 s y es silencio (−86 dB) desde 51,74 s; la «caída» de 52,00 s es la /s/ de «Así» (la marca de «viejos.» llega hasta 51,97 s). «encaja:» a 12,03 s parte de −39 dB (ruido de la pausa, no voz). «pregunta» termina en su vocal y baja a −61 dB a 54,13 s antes del corte del bucle (54,30 s): ninguna palabra cortada."
  },
  "literal_final": {
   "ok": false,
@@ -268,5 +270,5 @@
   "t": [],
   "ok": true
  },
- "ok": false
+ "ok": true
 }

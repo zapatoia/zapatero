@@ -354,6 +354,15 @@ Corrige y vuelve a revisar hasta que todo pase.
 - Si una cifra se nombra al final de su escena, se ancla a la primera palabra de la frase («Tardarías») para que dé tiempo a leerla quieta.
 - Escenas en `escenas_rubik.py`: `rubik` (gancho / cierre), `cifra_cubo`, `mar_cubos`, `segundo`, `universos`, `dios`, `camino`, `capas`; superficie nueva `taller`.
 
+**Documental 25 (30 nov 2026, «Tu calendario de 2026 volverá a servir en 2037»): tarea automática, gancho A (pregunta directa)**
+- Pieza nueva reutilizable: **calendario mensual de pared** `self.cal_pared(c, x, y, w, anio, mes, t, rot, a, col_hl, circ, cab, anio_txt, flip, col_idx)`
+  (anillas, cabecera, L–D y el día 1 en su sitio REAL con datetime: nunca se escriben fechas a mano). La mano de `escenas_zurdo` queda
+  expuesta como `G["mano_zurdo"]` para otros módulos.
+- Datos de calendario: comprobar con código (datetime, algoritmo de Pascua) antes de escribirlos; la ronda de ideas decía que los festivos móviles
+  no coincidían y en 2026/2037 la Pascua SÍ cae igual (5-abr): se convirtió en el giro del vídeo.
+- Cambio de año sin mover nada: la cabecera hace un flip y la rejilla se queda quieta («no se mueve ni un día»).
+- Escenas en `escenas_calendario.py`: `pared` (gancho / cierre), `comparar`, `semanas`, `rueda`, `anios`, `pascua`; superficies nuevas `pared` y `mesa`.
+
 **VARIEDAD VISUAL VIGILADA (pedido del usuario, 28 nov 2026)**
 - Antes de diseñar las escenas, leer el `guion.json` de los **5 últimos documentales** y su campo `visual`. El nuevo vídeo debe cambiar respecto
   al anterior en al menos 3 de estos 5 y no repetir combinación exacta con ninguno de los 5: **protagonista** (cara_b / persona_t / mano / objeto

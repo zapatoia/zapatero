@@ -352,3 +352,4 @@
 - [2026-11-29-02](sessions/2026-11-29-02.md) — **cuenta nueva**, prueba de la tarea (22 hecho sin subir), automatización 1 vídeo × 2 ejecuciones, kit 2.0 v1, **ciclo de aprendizaje completo**.
 - [2026-11-30-01](sessions/2026-11-30-01.md) — **Spyrex**: README, web de venta (Netlify + Gumroad), kit limpio empaquetado y probado, 4 anuncios programados (2/5/9/12-dic 21:30), mención del kit en el primer comentario; tanda de anuncios mensual.
 - 2026-11-29 (tarea automática, prueba): documental 23 «¿Por qué nunca consigues resolver un cubo de Rubik?» (escenas_rubik.py: cubo 3D real reutilizable); programado IG/YT 3-dic 19:30, TikTok 4-dic 14:30. Log: docs/automatizacion/2026-11-29.md
+- 2026-11-30 07:47 (tarea automática): documental 25 «Tu calendario de 2026 volverá a servir en 2037» (escenas_calendario.py: calendario de pared reutilizable); programado IG/YT/TikTok 30-nov 14:30. Log: docs/automatizacion/2026-11-30.md
