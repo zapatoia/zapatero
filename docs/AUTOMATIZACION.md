@@ -78,6 +78,9 @@
    La **estructura** de cada vídeo (palabras en los 3 primeros s, primer corte, cortes/min, velocidad de la voz, cifra en el gancho…) la
    saca `registrar` sola del guion y los tiempos, y entra en los grupos del aprendizaje.
 2. **Idea (barata):**
+   - **COLA DEL USUARIO PRIMERO (1-dic):** si `ideas/banco.json → cola_usuario` tiene ideas, la de esta ejecución es la PRIMERA de la cola (ya pasó
+     la ronda y el abogado del diablo; trae ficha completa): producirla tal cual y **quitarla de la cola al usarla**. A las 07:47 la ronda se hace igual,
+     pero solo para dejar la `"siguiente"` de las 12:47 (si la cola tiene otra idea, las 12:47 usan la cola antes que la `"siguiente"`).
    - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
      señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json`, **de al menos 3 pilares distintos (máx. 2 por pilar)** (título,
      gancho, concepto, fuentes verificadas, nota, desglose con `cena`, `pilar`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**

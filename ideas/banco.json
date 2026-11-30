@@ -230,20 +230,6 @@
    "nota_reserva": "recomprobada 30-nov: duocare 55.135 (9× su media), 4 días; sigue en reserva"
   },
   {
-   "titulo": "¿Cuántas veces más vas a ver a tus padres?",
-   "puntos": 82,
-   "categoria": "tiempo/emocional",
-   "formula": "cuenta con tu tiempo",
-   "senal": "elporquepasaesto 539.215 (~1.300×)",
-   "estado": "aparcada",
-   "ronda": "2026-11-28-3ideas",
-   "nota_reserva": "30-nov: filtro duro (repite el ángulo «cuenta con tu tiempo» de #19, datos = supuestos). Sería 108/130 si se levantase; revisar cuando #19 tenga datos",
-   "voto_usuario": "voto usuario 1-dic: si (toca a los padres; pregunta incomoda que da morbo averiguar)",
-   "pilar": "vida",
-   "gancho_elegido_usuario": "¿Cuántas veces más vas a ver a tus padres?",
-   "gancho_pantalla": "¿CUÁNTAS VECES MÁS LOS VERÁS?"
-  },
-  {
    "titulo": "Cuenta hasta 99 con los dedos",
    "puntos": 77,
    "categoria": "reto/manos",
@@ -999,5 +985,57 @@
   "proyecto_atom",
   "resultaaquee"
  ],
- "series": []
+ "series": [],
+ "cola_usuario": [
+  {
+   "titulo": "¿Cuántas veces más vas a ver a tus padres?",
+   "pilar": "vida",
+   "categoria": "tu vida en números",
+   "formula": "pregunta directa",
+   "fijada": "usuario 1-dic: «que salga en uno de los vídeos de mañana»",
+   "ronda": "ideas/rondas/2026-11-30-prueba-generador.md",
+   "nota": 120.4,
+   "desglose": {
+    "gancho": 4,
+    "concepto": 4,
+    "patron": 3,
+    "hueco": 5,
+    "universal": 5,
+    "senal_competidores": 3,
+    "cena": 5,
+    "otra_senal": 2,
+    "encaje": 4.7,
+    "animable": 4,
+    "giro": 4,
+    "datos": 4,
+    "compartible": 5,
+    "arbitraje": 2,
+    "gusto": 5
+   },
+   "gancho": "¿Cuántas veces más vas a ver a tus padres?",
+   "gancho_tipo": "pregunta (elegido por el usuario)",
+   "ganchos_alternativos": [
+    "“Nos vemos pronto, mamá.” ¿Cuántas veces más?",
+    "Te quedan unos 400 días con tus padres."
+   ],
+   "gancho_pantalla": "¿CUÁNTAS VECES MÁS LES VERÁS?",
+   "escena_gancho": "Calendario de 365 casillas; se encienden solo ~20 (los días que los ves) y una mano las va tachando.",
+   "esqueleto": [
+    "Gancho",
+    "A los 65 años a tus padres les quedan de media ~22 años (INE 2024)",
+    "Con tus números: 20 días/año × 21,9 ≈ 437 días ≈ 1,2 años",
+    "Giro: lo que sí puedes cambiar (un fin de semana más al año cambia el número)",
+    "«Llámales hoy» + frase final que enlaza con el gancho (bucle)"
+   ],
+   "pasalo": "Pásaselo a tu madre (o al que dice «ya iré en Navidad»)",
+   "datos": [
+    {
+     "dato": "Esperanza de vida a los 65 años en España: 21,87 años (2024)",
+     "fuente": "https://ine.es/dyngs/Prensa/MNP2024.htm"
+    }
+   ],
+   "cautelas": "La cuenta de días es ilustrativa: presentarla como «con tus números», no como hecho. Pilar vida: nunca acabar triste, acabar con una acción de hoy.",
+   "duracion_s": "60-75"
+  }
+ ]
 }
