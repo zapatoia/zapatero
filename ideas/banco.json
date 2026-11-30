@@ -395,7 +395,8 @@
    "formula": "por qué",
    "senal": "Google «por qué» 2025",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "voto_usuario": "voto usuario 30-nov: si (si el gancho es visual: persona con la barriga sonando y transicion entrando dentro de la barriga)"
   },
   {
    "titulo": "¿Por qué hace frío en invierno si estamos más cerca del Sol?",
@@ -449,23 +450,6 @@
     "https://www.tomsguide.com/how-to/how-to-clean-iphone-charging-port"
    ],
    "aviso": "sin marcas (decir «móvil»); prudencia al meter objetos en el conector"
-  },
-  {
-   "titulo": "Cucarachas: qué hacer si tu casa se llena",
-   "gancho_pantalla": "¿CUCARACHAS EN CASA?",
-   "puntos": 98,
-   "categoria": "hogar/naturaleza",
-   "duracion_s": "50-60",
-   "senal": "quee_hacer_si 847.487 (136×, 13-nov)",
-   "estado": "reserva",
-   "ronda": "2026-11-30-prueba",
-   "concepto": "Gancho: luz de la cocina de noche, se escapa una cucaracha. Qué las atrae (agua, comida, grietas), cortar el agua primero, cebos mejor que sprays, sellar entradas. Giro: aguantan semanas sin comer pero pocos días sin agua; no es por suciedad. Pásaselo al compañero de piso.",
-   "fuentes": [
-    "https://ipm.ucanr.edu/home-and-landscape/cockroaches/",
-    "https://www.orkin.com/pests/cockroaches/cockroach-food",
-    "https://extensionpubs.unl.edu/publication/g1523/na/html/view"
-   ],
-   "serie": "«¿Qué hacer si…?» (1/3)"
   },
   {
    "titulo": "La lata, el hilo y el número pi",
@@ -571,7 +555,8 @@
    "fuentes": [
     "cálculo propio verificado con Python"
    ],
-   "ventana": "19–21 dic"
+   "ventana": "19–21 dic",
+   "voto_usuario": "voto usuario 30-nov: meh (el hook engancha pero duda de que el giro recompense)"
   },
   {
    "titulo": "La cremallera fracasó y su nombre vino de unas botas",
@@ -617,6 +602,156 @@
    "concepto": "Todos al cuarto siguiente y queda libre el 1; autobús infinito: cada uno al doble de su número. Paradoja de Hilbert.",
    "fuentes": [
     "URL pendiente (Wikipedia «Hilbert's paradox of the Grand Hotel», no abierta en esta ronda)"
+   ]
+  },
+  {
+   "titulo": "Haz desaparecer un círculo con tu propio ojo (punto ciego)",
+   "gancho_pantalla": "TAPA UN OJO Y MIRA LA CRUZ",
+   "categoria": "pruebalo_tu_ahora",
+   "formula": "F10",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Cierra el ojo derecho, mira la cruz y acerca el móvil: el círculo va a desaparecer. Todos tenemos un agujero sin visión donde el nervio sale del ojo, y el cerebro lo rellena con lo que hay alrededor.",
+   "escena": "Cruz a la izquierda y círculo a la derecha sobre fondo liso; una flecha indica acercar y alejar la pantalla.",
+   "pasalo": "al que dice que lo ve todo",
+   "voto_usuario": "voto usuario 30-nov: si (taparse un ojo es facilisimo; si el efecto visual funciona se queda a la explicacion)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "Doblar un papel 42 veces llegaría a la Luna",
+   "gancho_pantalla": "DOBLA UN PAPEL 42 VECES",
+   "categoria": "escala_imposible",
+   "formula": "F2",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Si pudieras doblar un papel 42 veces, su grosor llegaría hasta la Luna. En la vida real nadie pasa de 12 pliegues (récord con un papel de más de un kilómetro). Cuenta: 0,1 mm × 2^42 ≈ 440.000 km (dato por verificar).",
+   "escena": "Un papel que se pliega y la pila crece por la pantalla (2, 4, 8, 16…) hasta salirse del encuadre.",
+   "pasalo": "al que dice que 'solo es un papel'",
+   "voto_usuario": "voto usuario 30-nov: si (solo con un buen hook visual, el dato en si es tipico)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "¿Gira el agua al revés en Australia?",
+   "gancho_pantalla": "¿GIRA AL REVÉS EN AUSTRALIA?",
+   "categoria": "mito_giro",
+   "formula": "F3b",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "En Australia el agua se va por el desagüe al revés. ¿Verdad o mentira? El efecto Coriolis existe, pero a esa escala es minúsculo: el giro depende de cómo cae el agua y de la forma del lavabo.",
+   "escena": "Dos lavabos, uno en cada hemisferio, con flechas de giro opuestas.",
+   "pasalo": "al que lo contó en una cena",
+   "voto_usuario": "voto usuario 30-nov: meh (tipico de mito verdad/mentira, no es lo que mas le llama)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "El Everest no asomaría en la fosa de las Marianas",
+   "gancho_pantalla": "EL EVEREST NO ASOMARÍA",
+   "categoria": "escala_imposible",
+   "formula": "F2",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Pon el Everest en el punto más hondo del océano… y aún te quedarían más de 2 kilómetros hasta la superficie. El Everest mide 8.849 m y el fondo del Challenger Deep ronda los 10.935 m: sobran unos 2 km de agua por encima.",
+   "escena": "Una montaña hundiéndose por una columna de agua que se oscurece.",
+   "pasalo": "al que presume de haber subido una montaña",
+   "voto_usuario": "voto usuario 30-nov: si (hook y giro solidos)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "El brazo que sube solo (efecto Kohnstamm)",
+   "gancho_pantalla": "EMPUJA LA PARED 40 SEGUNDOS",
+   "categoria": "pruebalo_tu_ahora",
+   "formula": "F10",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Empuja la pared con el brazo, fuerte, durante 40 segundos. Ahora aléjate… y mira lo que hace tu brazo. Al soltar, el brazo se levanta solo sin que lo ordenes: el cerebro sigue mandando la orden de empujar. (Tiempo y explicación por verificar.)",
+   "escena": "Contador de 40 a 0 con un personaje empujando una pared, visto de lado; el espectador lo hace a la vez.",
+   "pasalo": "al que no cree que su cerebro le engañe",
+   "voto_usuario": "voto usuario 30-nov: meh (esta bien)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "El hotel infinito: lleno y aún te dan habitación",
+   "gancho_pantalla": "LLENO Y AÚN CABE UNO",
+   "categoria": "escala_imposible",
+   "formula": "F7",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Un hotel con infinitas habitaciones, todas ocupadas… y aun así cabe uno más. Y caben infinitos más: cada huésped pasa al doble de su número y quedan libres todas las impares.",
+   "escena": "Un pasillo infinito de puertas; todos los huéspedes se mueven una puerta a la derecha.",
+   "pasalo": "al que odia las matemáticas",
+   "voto_usuario": "voto usuario 30-nov: si",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "¿Y si saltáramos los 8.000 millones a la vez?",
+   "gancho_pantalla": "TODOS SALTAMOS A LA VEZ",
+   "categoria": "mito_giro",
+   "formula": "qué pasaría si",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "¿Y si los 8.000 millones de humanos saltáramos a la vez? No pasaría nada medible: la masa de toda la humanidad es minúscula frente a la de la Tierra. (Cifras por verificar.)",
+   "escena": "La Tierra vista desde el espacio con puntitos que despegan un instante.",
+   "pasalo": "al que pregunta 'qué pasaría si…' en cada cena",
+   "voto_usuario": "voto usuario 30-nov: si (muy visto pero siempre hay gente que no lo conoce)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "¿Cuántos cuadrados hay en una cuadrícula de 4×4?",
+   "gancho_pantalla": "¿CUÁNTOS CUADRADOS HAY?",
+   "categoria": "pruebalo_tu_ahora",
+   "formula": "F10",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "¿Cuántos cuadrados ves aquí? Si has dicho 16, te faltan 14. Son 30; y un tablero de ajedrez esconde 204.",
+   "escena": "Una cuadrícula que va resaltando cuadrados de 2×2, 3×3 y el grande.",
+   "pasalo": "al que dijo 16",
+   "voto_usuario": "voto usuario 30-nov: si (cuando dices que faltan 14 se queda intrigado)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "El primer segundo del reloj dura más (cronostasis)",
+   "gancho_pantalla": "EL PRIMER SEGUNDO DURA MÁS",
+   "categoria": "pruebalo_tu_ahora",
+   "formula": "F10",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Mira otra cosa… y de golpe mira el segundero de este reloj: el primer segundo parece durar más. Al mover los ojos, el cerebro rellena hacia atrás el tiempo que no vio. (Explicación por verificar.)",
+   "escena": "Un reloj con segundero; una flecha te dice que mires a un lado y vuelvas.",
+   "pasalo": "al que siempre llega tarde",
+   "voto_usuario": "voto usuario 30-nov: si",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
+   ]
+  },
+  {
+   "titulo": "Mira esto 30 segundos y luego una pared blanca (imagen persistente)",
+   "gancho_pantalla": "MIRA ESTO 30 SEGUNDOS",
+   "categoria": "pruebalo_tu_ahora",
+   "formula": "F10",
+   "estado": "reserva",
+   "ronda": "votacion-2026-11-30",
+   "concepto": "Mira este punto 30 segundos sin parpadear… y luego mira una pared blanca. Los conos de tus ojos se cansan y el cerebro ve los colores contrarios donde no hay nada.",
+   "escena": "Una imagen en colores invertidos con un punto central y un contador.",
+   "pasalo": "al que se cree inmune a las ilusiones",
+   "voto_usuario": "voto usuario 30-nov: si (experimento facil sin materiales, se queda por curiosidad)",
+   "fuentes": [
+    "por verificar (datos marcados en el giro)"
    ]
   }
  ],
@@ -705,6 +840,46 @@
    "titulo": "Lavadora cerrada cría moho (85), ver negro al levantarte (84), pajita (83), Burj 244 m (82), origen de OK (80), gotero (79)",
    "motivo": "fuera del top 15 por puntuación; recuperables",
    "ronda": "2026-11-30-prueba"
+  },
+  {
+   "titulo": "Te cambias el estómago por dentro cada pocos días",
+   "motivo": "voto del usuario 30-nov: no (el hook no llama y 'te cambias el estomago' no se entiende)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "El dedo que no puedes levantar",
+   "motivo": "voto del usuario 30-nov: no (lo del anular es muy tipico, ya se ha dicho mucho)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "Cucarachas: qué hacer si tu casa se llena",
+   "motivo": "voto del usuario 30-nov: no (ni el hook ni el giro son fuertes)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "¿Huevo crudo o cocido? Sin romperlo",
+   "motivo": "voto del usuario 30-nov: no (no cumple el criterio cena)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "Di el color, no la palabra (efecto Stroop)",
+   "motivo": "voto del usuario 30-nov: no (efecto Stroop ya muy machacado)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "Respiras un trozo del último aliento de Julio César",
+   "motivo": "voto del usuario 30-nov: no (no se entiende que pinta Julio Cesar)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "El atardecer más temprano NO es el día más corto",
+   "motivo": "voto del usuario 30-nov: no (no cumple el criterio cena, no lo contaria)",
+   "ronda": "votacion-2026-11-30"
+  },
+  {
+   "titulo": "El agujero en tu mano",
+   "motivo": "voto del usuario 30-nov: no (necesita un tubo de papel higienico; no todo el mundo lo tiene a mano)",
+   "ronda": "votacion-2026-11-30"
   }
  ],
  "rendimiento": {
