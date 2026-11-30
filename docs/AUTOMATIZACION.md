@@ -79,7 +79,7 @@
    saca `registrar` sola del guion y los tiempos, y entra en los grupos del aprendizaje.
 2. **Idea (barata):**
    - **07:47:** ronda de ideas con **un subagente** (herramienta Agent, `model: "sonnet"`) que sigue `.claude/skills/ideas/SKILL.md` (incluida la ROBUSTEZ de la
-     señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json` (título,
+     señal, el test de la cena y `ideas/votos.json → gusto` si existe) con datos frescos de Metricool y fuentes independientes, y devuelve las **5 MEJORES**, todas dentro de un pilar de `ideas/pilares.json`, **de al menos 3 pilares distintos (máx. 2 por pilar)** (título,
      gancho, concepto, fuentes verificadas, nota, desglose con `cena`, `pilar`) y guarda la ronda en `ideas/rondas/`. **Las 2 finales las elige el agente principal**
      (30-nov, usuario): relee las 5 fichas con el test de la cena y la variedad, descarta las de `cena` ≤ 2 y pasa el **ABOGADO DEL DIABLO** (`.claude/skills/ideas/SKILL.md`
      Fase 5b: la razón más fuerte por la que fracasaría cada una; si no se puede rebatir, cae). La 1.ª se produce ahora; la 2.ª se apunta en `ideas/banco.json` como

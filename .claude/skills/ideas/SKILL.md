@@ -158,7 +158,7 @@ alguien de 15 a 45 años en España); no da para 60–90 s; el gancho no se pued
 | Datos sólidos y fáciles (2–3 cifras con fuente) | ×1 |
 | **Compartible**: ¿a QUIÉN se lo mandarías? («pásaselo al que siempre va pegado»): destinatario claro y gracioso = 5 (los compartidos son lo que más alcance da; 29-nov) | **×3** |
 | **Arbitraje de idiomas**: triunfa en inglés y casi nadie lo ha hecho en español | **×1** (antes ×2) |
-| **TU GUSTO (1-dic):** se puntúa con `ideas/votos.json` y `ideas/pilares.json`, nunca a ojo: 5 = la idea es un «sí» del usuario (`voto_usuario`) o casi igual a uno, o cumple de lleno ≥ 2 reglas suyas y su pilar tiene `gusto` ≥ 0,75; 4 = encaja en un pilar con `gusto` ≥ 0,6 y no choca con nada; 3 = encaja en un pilar sin más; 2 = se parece a un «meh» o roza un motivo «no»; 1 = se parece a un «no» o choca con una regla (y entonces ya debería haber caído en la Fase 3). Guardar en `desglose` con la clave `gusto` | **×3** |
+| **TU GUSTO (1-dic):** se puntúa con `ideas/votos.json` y `ideas/pilares.json`, nunca a ojo: **ESTRICTO (1-dic: en la 1.ª prueba casi todas sacaban 5 y la nota no separaba):** 5 = SOLO si la idea es un «sí» del usuario (`voto_usuario`) o casi igual a uno Y su pilar tiene `gusto` ≥ 0,7 (en una ronda normal, como mucho 3–5 ideas llegan a 5); 4 = idea nueva que cumple de lleno ≥ 2 reglas suyas y su pilar tiene `gusto` ≥ 0,7; 3 = encaja en un pilar sin más, o su pilar tiene `gusto` < 0,5; 2 = se parece a un «meh» o roza un motivo «no»; 1 = se parece a un «no» o choca con una regla (y entonces ya debería haber caído en la Fase 3). Guardar en `desglose` con la clave `gusto` | **×3** |
 Máximo 140 (1-dic: «Tu gusto» ×3 entra y competidores, patrón y arbitraje bajan a ×1; el total no cambia). Se puntúa el **concepto entero**: un gancho bueno con desarrollo flojo pierde puntos. Ordenar y quedarse con el **top 10**. **Regla de chispa (30-nov): una idea con `cena` ≤ 2 NO pasa a las elegidas aunque su nota total sea alta** (suele ser un tema ya visto o sin gancho emocional); puede quedarse en la reserva.
 
 ## Fase 5 · Investigación del top 10
@@ -176,7 +176,7 @@ concreto de gancho o escena), la idea **cae** aunque tenga la nota más alta; si
 y la respuesta en la ronda (`abogado`).
 
 ## Fase 6 · Elegir N con variedad
-**Elección final con el modelo principal (usuario, 30-nov).** Si la ronda la hace un subagente (tarea diaria), el subagente devuelve las **5 mejores** (no las 2), cada una con ficha,
+**Elección final con el modelo principal (usuario, 30-nov).** Si la ronda la hace un subagente (tarea diaria), el subagente devuelve las **5 mejores** (no las 2) **de al menos 3 pilares distintos y como mucho 2 del mismo pilar** (1-dic: en la prueba salieron 3 de «vida» y ninguna de «cuerpo»; si un pilar se queda sin finalista, sube la mejor de ese pilar aunque tenga menos nota), cada una con ficha,
 desglose y fuentes; **las N finales las decide el agente principal** (el modelo más potente), releyendo las fichas con el test de la cena, la variedad, los vetos y el
 `gusto`. Es la fase que decide la calidad y cuesta poco uso (5 fichas). Si no hay margen de uso, se toman las 2 mejores del subagente que pasen la regla de chispa.
 Las N de más puntuación que sobrevivan al abogado del diablo, con estas condiciones: **todas dentro de un pilar** y nunca dos del mismo pilar seguidas; nunca dos de la misma categoría seguidas; máximo 2 de la misma fórmula por lote; competidores y canal ya NO obligan (1-dic: pesan menos que tu gusto); alternar ligeras («por qué te pasa…») y de «guau» (escala, qué pasaría si).
@@ -202,7 +202,7 @@ La ficha de cada elegida incluye el patrón de éxito y la ficha de competidor e
 Para cada elegida, el título/gancho que recibe `/lote` incluye la ficha: `TÍTULO — gancho: «…»; escena de gancho: …; esqueleto: …; datos y
 fuentes: …; cierre: …; compartir: «Pásaselo a…» (penúltima línea, dentro de la voz) + frase final abierta que enlaza con la primera
 (bucle); gancho_pantalla ≤ 6 palabras (será la PORTADA)`. Sin outro (29-nov). El lote decide el resto con su pipeline completo. Al terminar cada vídeo, mover la idea de
-«elegida» a `hechas` (con nº, ruta y, tras distribuir, fechas de publicación).
+«elegida» a `hechas` **y quitarla de la `reserva` si venía de ahí** (también los «sí» votados: una idea votada se usa UNA vez y desaparece de la reserva) (con nº, ruta y, tras distribuir, fechas de publicación).
 
 ## Informe (al final del lote, no antes)
 Tabla de las N elegidas (puntuación, señal que la respalda —Reel de competidor y sus «veces su media»—, por qué), 5 mejores de la reserva,
