@@ -21,7 +21,7 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
 - **Vídeos hechos**: volver a listar `documentales/[0-9]*/guion.json` (título) y añadir a `banco.json → hechas` los que falten (nº, título,
   categoría, fórmula, ruta). Así cuentan también los vídeos hechos fuera del flujo de ideas.
 - **Publicados**: leer `publicaciones/calendario.json → publicaciones` y casar cada vídeo con sus fechas por red.
-- Leer `ideas/pilares.json` (pilares con ejemplos de «sí» y «no») y **`ideas/gusto.json`** (reglas, gusto, motivos de los «no», ganchos y títulos «sí»; resumen pequeño que genera `tools/votos.py resumen`) ANTES de generar nada. **No leer `ideas/votos.json` entero** (es el historial y pasa de 80 KB).
+- Leer `ideas/pilares.json` (pilares con ejemplos de «sí» y «no») y **`ideas/gusto.json`** (reglas, gusto, TODOS los votos con su motivo y el gancho elegido, ganchos; resumen pequeño que genera `tools/votos.py resumen`) ANTES de generar nada. **No leer `ideas/votos.json` entero** (es el historial y pasa de 80 KB).
 - Leer `ideas/banco.json` (reserva, descartadas, vetos) y `documental-animado/SKILL.md` §7 (tono: pocas cifras, conceptos animados, gancho
   con acción, nada político salvo petición, explicaciones para un niño de 12 años).
 - Fecha de publicación prevista (siguientes huecos en `calendario.json`): efemérides y temporada de ESA semana.

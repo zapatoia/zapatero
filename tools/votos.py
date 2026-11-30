@@ -155,7 +155,11 @@ def resumen(silencio=False):
     escribir(RAIZ / "ideas/gusto.json", {"_doc": "Resumen del gusto del usuario para /ideas (lo genera tools/votos.py resumen; no editar a mano). "
              "El historial completo está en ideas/votos.json.", "votos": len(V), "gusto": g,
              "reglas": [r["texto"] for r in d.get("reglas", [])],
-             "si": [v["titulo"] for v in V if v["voto"] == "si"][-40:]})
+             "si": [v["titulo"] for v in V if v["voto"] == "si"][-40:],
+             # 1-dic: TODOS los votos en una línea (título · voto · motivo · pilar · gancho elegido): es lo que enseña el porqué de su gusto
+             "votos_resumidos": [" · ".join(x for x in (v["titulo"], v["voto"], v.get("motivo") or "", v.get("pilar") or "",
+                                  next((f"gancho elegido: {gv['texto']}" for gv in reversed(d.get("votos_ganchos", [])) if gv["titulo"] == v["titulo"]), ""))
+                                  if x) for v in V]})
     if silencio: return
     print(f"{len(V)} votos. Multiplicadores (solo grupos con ≥ {MIN_GRUPO} votos):")
     for k in ("por_categoria", "por_formula", "por_fuente", "por_pilar"): print(f"  {k}: {g[k] or 'aún sin grupos con votos suficientes'}")
