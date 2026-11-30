@@ -15,7 +15,7 @@ viral      móvil con un vídeo y su barra de reproducción: final_word (la barr
            gancho_word (marca del primer segundo), bucle_word (flecha circular: vuelve a empezar). clip: "clips/x.mp4".
 producto   logo + nombre (logo_word), portátil (kit_word) donde se instala el logo (instala_word), píldora «KIT PARA CLAUDE»,
            burbuja de mensaje (msg_word). Sin precio (decisión del usuario).
-perfil     tarjeta de perfil genérica (handle, bio) con el enlace (enlace_word: pulso + toque), avión de papel que vuela a «ese amigo»
+perfil     tarjeta de perfil (handle, bio, avatar = ruta a la foto de perfil, p. ej. "../../marca/poreso-perfil-1080.png") con el enlace (enlace_word: pulso + toque), avión de papel que vuela a «ese amigo»
            (comparte_word, amigo_word). link_txt.
 """
 import math
@@ -56,6 +56,13 @@ def instalar(V, G):
             self.img = skia.Image.fromarray(rgba, colorType=skia.kRGBA_8888_ColorType); self.idx = i
             return self.img
     CLIPS, MINI, ENV = {}, {}, {}
+    def avatar(self, rel):
+        if not rel: return None
+        if not hasattr(self, "_spx_avatar"):
+            p = Path(rel) if Path(rel).is_absolute() else (self.proy / rel)
+            if not p.exists(): p = Path.cwd() / rel
+            self._spx_avatar = skia.Image.open(str(p)) if p.exists() else None
+        return self._spx_avatar
     def clip(self, rel):
         p = str(self.proy / rel)
         if p not in CLIPS: CLIPS[p] = Clip(p)
@@ -452,8 +459,14 @@ def instalar(V, G):
         dt0 = t - e["t0"]; u0 = aparece(dt0, .25); k0 = resorte(dt0, 8, 11)
         c.save(); c.translate(CX, 500); c.scale(.9 + .1 * k0, .9 + .1 * k0); c.translate(-CX, -500)
         c.drawRRect(rrc(CX, 500, 820, 640, 40), relleno("#101734", u0)); c.drawRRect(rrc(CX, 500, 820, 640, 40), trazo("#2D3A70", 3, u0))
-        c.drawCircle(CX - 290, 320, 86, relleno(ORO, u0))
-        c.drawPath(skia.Path.Polygon([(CX - 312, 285), (CX - 312, 355), (CX - 250, 320)], True), relleno(ORO_T, u0))
+        av = avatar(self, s.get("avatar"))
+        if av is not None:                                                   # foto de perfil real del canal (logo), recortada en círculo
+            c.save(); pa = skia.Path(); pa.addCircle(CX - 290, 320, 86); c.clipPath(pa, doAntiAlias=True)
+            c.drawImageRect(av, skia.Rect.MakeXYWH(CX - 376, 234, 172, 172), skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint(Alphaf=u0))
+            c.restore()
+        else:
+            c.drawCircle(CX - 290, 320, 86, relleno(ORO, u0))
+            c.drawPath(skia.Path.Polygon([(CX - 312, 285), (CX - 312, 355), (CX - 250, 320)], True), relleno(ORO_T, u0))
         texto(c, s.get("handle", "@micanal"), CX - 170, 290, F(800, 46), PAPEL, alinear="i", alfa=u0)
         c.drawRRect(rrc(CX + 30, 352, 400, 50, 14), relleno(AZUL, u0)); texto(c, "Seguir", CX + 30, 352, F(800, 28), TINTA, alfa=u0)
         for k, l in enumerate(s.get("bio", [])):
