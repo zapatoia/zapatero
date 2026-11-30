@@ -17,6 +17,9 @@
 - **Aprendizaje:** `tools/aprendizaje.py` (medir → diagnosticar → experimentos → informe de los lunes). Ideas de reels que mande el usuario:
   `/analizar-reel`.
 
+- **Spyrex (30-nov):** el kit (solo animación + voz) se vende en Gumroad; web `web/spyrex/` (Netlify), paquete con `python3 tools/empaquetar_spyrex.py`,
+  anuncios en `anuncios/` (una tanda de 4 al mes, 21:30, recordársela). Los anuncios no dicen el precio. «Spyrex» se pronuncia «Spáirex» (tts).
+
 ## Reglas fijas (resumen; detalle en SKILL.md §7)
 - **Voz:** ElevenLabs, voice_id `851ejYcv2BoNPjrkw93G`, modelo **`eleven_v4` SIN etiquetas**, una toma corrida, verificada con Whisper.
   `ELEVENLABS_API_KEY` solo del entorno: **no guardarla ni imprimirla nunca**. No cambiar de voz por cuenta propia.

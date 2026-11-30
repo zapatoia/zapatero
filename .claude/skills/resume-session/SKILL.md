@@ -21,6 +21,9 @@ description: Retoma el proyecto en un chat nuevo. Lee CLAUDE.md, docs/PIPELINE_S
    con `estado: OK`). Si alguna falló o está pausada, decirlo lo primero en el resumen. No cambiarla sin que el usuario lo pida.
 3a. Ya hecho el 29-nov (no recordarlo más): prueba de la tarea, ciclo de aprendizaje completo (+ estructura automática y experimentos nuevos
    con veto), aprendizaje visual; kit 2.0 DESCARTADO por el usuario (no proponerlo).
+3d. **SPYREX (desde el 30-nov):** recordar en UNA línea la **tanda mensual de anuncios** (4 versiones nuevas cada mes, a las 21:30, cada 3–4 días;
+   la 1.ª tanda sale el 2, 5, 9 y 12-dic; la siguiente se prepara después del 12-dic con el gancho que mejor funcionó; ver `anuncios/` y
+   `docs/PIPELINE_STATE.md` §15). Si es la primera sesión tras el 30-nov, recordar también: enlace en la bio, web pública, fijar el anuncio.
 3c. **Mejoras pendientes que el usuario pidió recordar** (`docs/PIPELINE_STATE.md` §15, «Recordar al usuario»): mencionarlas en una línea al
    final del resumen mientras sigan pendientes: (1) ~~limpieza de MP4~~: HECHA el 29-nov (rama `medios`, `tools/medios.py`); (2) ~~clave de ElevenLabs con saldo~~: resuelto el 28-nov, ya no recordarlo.
 4. Responder en español, breve (máx. ~15 líneas):
