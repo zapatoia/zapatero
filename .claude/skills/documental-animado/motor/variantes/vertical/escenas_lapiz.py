@@ -190,7 +190,7 @@ def instalar(V, G):
     G["gato"] = gato
 
     # ---------------------------------------------------------------- escena: lápiz que escribe (gancho / cierre)
-    PX0, PY0, PANCHO = 210, 955, 600
+    PX0, PY0, PANCHO = 200, 955, 440
 
     def firma(u):
         """Punto de la firma (bucles de cursiva) para u en 0..1."""
@@ -234,13 +234,13 @@ def instalar(V, G):
         trazo_firma(c, 0, p)
         x, y = firma(p)
         lev = 6 * math.sin(p * 40) if 0 < p < 1 else 0
-        lapiz(c, x, y - 4 + lev * .3, 500, 36 + lev * .4)
+        lapiz(c, x, y - 4 + lev * .3, 430, 50 + lev * .4)
         banda(c)
         if cierre: return
         tc, tsu, tq = tw(self, e, s, "capas_word"), tw(self, e, s, "super_word"), tw(self, e, s, "preg_word")
         if t > tc - .15:                                                     # lupa sobre el trazo
             u = resorte(t - tc + .15, 8, 11); a = TI.clamp((t - tc + .15) / .2)
-            lx, ly, R = 600, 700, 190 * u
+            lx, ly, R = 560, 700, 190 * u
             fx, fy = firma(.3)
             c.drawLine(fx, fy, lx - R * .6, ly + R * .75, trazo("#FFFFFF", 2.5, .45 * a))
             c.drawLine(fx, fy, lx + R * .1, ly + R, trazo("#FFFFFF", 2.5, .45 * a))
@@ -259,11 +259,11 @@ def instalar(V, G):
             c.drawArc(skia.Rect(lx - R * .8, ly - R * .8, lx + R * .8, ly + R * .8), 200, 50, False, trazo("#FFFFFF", 8, .35 * a))
         if t > tsu:
             u = aparece(t - tsu, .15); k = resorte(t - tsu, 9, 12)
-            c.drawRRect(rrc(600, 430, 440, 84, 42), blur("#FFD23F", .5 * u, 22))
-            pill_pop(self, c, "SUPERMATERIAL", 600, 430, S, u, k, F(900, 46), "#7A5A00")
+            c.drawRRect(rrc(CX, 430, 440, 84, 42), blur("#FFD23F", .5 * u, 22))
+            pill_pop(self, c, "SUPERMATERIAL", CX, 430, S, u, k, F(900, 46), "#7A5A00")
         if t > tq:
             ds = t - tq; k = resorte(ds, 7, 9); u = aparece(ds, .1)
-            c.save(); c.translate(860, 1080 - 20 * abs(math.sin(ds * 5)) * math.exp(-ds * 2)); c.scale(.4 + .6 * k, .4 + .6 * k)
+            c.save(); c.translate(820, 1060 - 20 * abs(math.sin(ds * 5)) * math.exp(-ds * 2)); c.scale(.4 + .6 * k, .4 + .6 * k)
             c.drawCircle(0, 0, 70, blur("#FFD23F", .4 * u, 26)); texto(c, "?", 0, 0, F(900, 150), "#FFD23F", alfa=u, sombra=(4, 12, .5)); c.restore()
 
     # ---------------------------------------------------------------- escena: la mina por dentro
@@ -314,8 +314,8 @@ def instalar(V, G):
         tl, th, tat = tw(self, e, s, "libro_word"), tw(self, e, s, "hojas_word"), tw(self, e, s, "atomo_word")
         n = 8; sep = 26 + 34 * _io((t - th) / .8)
         foco = _io((t - tat) / .6)
-        bx, by = CX, 720 - 120 * foco
-        ws = 560 - 80 * foco
+        bx, by = CX, 720 - 230 * foco
+        ws = 560 - 180 * foco
         for k in range(n):
             ti = e["t0"] + .05 + .16 * k
             if t < ti: continue
@@ -328,7 +328,7 @@ def instalar(V, G):
             self.pildora(c, "COMO UN LIBRO", CX, 330, S, u, fnt=F(900, 48), fondo="#3A2A7A")
         if t > th:
             u = aparece(t - th - .3, .15)
-            self.pildora(c, "HOJAS DE CARBONO", CX, 1080 - 40 * foco + 1000 * (foco > .99), S, u * (1 - foco), fnt=F(800, 40), fondo="#1E4A6A")
+            self.pildora(c, "HOJAS DE CARBONO", CX, 1080, S, u * TI.clamp(1 - foco * 4), fnt=F(800, 40), fondo="#1E4A6A")
         if foco > 0:                                                          # corte de lado: una hoja = una fila de átomos
             a = foco; y0 = 980
             c.drawRRect(rrc(CX, y0, 800, 200, 30), relleno("#0A0F1C", .85 * a)); c.drawRRect(rrc(CX, y0, 800, 200, 30), trazo("#FFD23F", 3, .6 * a))
@@ -353,20 +353,20 @@ def instalar(V, G):
             c.drawLine(xx, yp + 10 + 30 * rng.random(), xx + 140, yp + 14 + 30 * rng.random(), trazo("#B9A884", 2, .4))
         c.drawRect(skia.Rect(-80, 1150, W + 80, 1320), lin(0, 1150, 0, 1300, ["#000000", "#000000"], .0))
         mov = TI.clamp((t - tr + .1) / 2.4)
-        px = 640 - 420 * _io(mov) + 6 * math.sin(t * 18) * (0 < mov < 1)
+        px = 560 - 380 * _io(mov) + 6 * math.sin(t * 18) * (0 < mov < 1)
         # copos que se quedan en el papel (detrás de la punta)
         nfl = 9
         for k in range(nfl):
             tk = tsu - .2 + .22 * k
             if t < tk: continue
-            u = _io((t - tk) / .35); fx = 640 - 50 * k - 10
+            u = _io((t - tk) / .35); fx = 560 - 45 * k - 10
             for q in range(2 + k % 2):
                 yy = yp - 9 - 12 * q - 30 * (1 - u)
                 c.drawRRect(rrc(fx + 6 * q, yy, 72 - 10 * q, 7, 3.5), relleno("#3A3E48", .95 * u))
                 for j in range(5): c.drawCircle(fx + 6 * q - 28 + 14 * j, yy, 4, relleno("#9FE8FF", .8 * u))
         # punta de grafito (capas) vista de lado
         c.save(); c.translate(px, yp - 8)
-        lapiz(c, 0, 0, 900, 52, 1, 150)
+        lapiz(c, 0, 0, 560, 58, 1, 150)
         c.restore()
         c.save(); c.translate(px, yp - 8)
         cl = skia.Path(); cl.moveTo(-6, 0); cl.lineTo(150, -190); cl.lineTo(240, -110); cl.close()
@@ -447,28 +447,28 @@ def instalar(V, G):
         # cinta: baja, se pega y sube arrancando una hoja
         ub = _io((t - tc + .5) / .5); us = _io((t - tc - .25) / .7)
         if t > tc - .5:
-            yb = by - 600 + 600 * ub - 360 * us
+            yb = by - 460 + 460 * ub - 300 * us
             if us > 0:                                                        # hoja arrancada pegada a la cinta
                 gl = TI.clamp((t - tg) / .4)
                 hoja_iso(c, bx, yb + 14, 380, 1, "#FFD23F" if gl > 0 else "#7FE3FF", brillo=gl * (.6 + .3 * math.sin(t * 4)), b=13, base="#30343C")
             c.save(); c.translate(bx, yb)
-            c.drawRRect(rrc(0, -260, 170, 520, 8), relleno("#F5E6B8", .55)); c.drawRRect(rrc(0, -260, 170, 520, 8), trazo("#FFFFFF", 2, .5))
-            for q in range(6): c.drawLine(-80, -230 + 90 * q, 80, -210 + 90 * q, trazo("#FFFFFF", 3, .12))
+            c.drawRRect(rrc(0, -150, 170, 300, 8), relleno("#F5E6B8", .55)); c.drawRRect(rrc(0, -150, 170, 300, 8), trazo("#FFFFFF", 2, .5))
+            for q in range(4): c.drawLine(-80, -260 + 90 * q, 80, -240 + 90 * q, trazo("#FFFFFF", 3, .12))
             c.restore()
             # rollo arriba
-            c.drawCircle(bx + 300, yb - 300, 90, relleno("#E9D8A0", .9)); c.drawCircle(bx + 300, yb - 300, 50, relleno("#8A7A50"))
-            c.drawCircle(bx + 300, yb - 300, 90, trazo("#FFFFFF", 3, .4))
+            ry_ = max(300, yb - 220); c.drawCircle(bx + 260, ry_, 80, relleno("#E9D8A0", .9)); c.drawCircle(bx + 260, ry_, 44, relleno("#8A7A50"))
+            c.drawCircle(bx + 260, ry_, 80, trazo("#FFFFFF", 3, .4))
         if t > tan:
             u = aparece(t - tan, .15); k = resorte(t - tan, 9, 12)
             pill_pop(self, c, "2004", 250, 330, S, u, k, F(900, 56), "#1E4A6A")
         if t > tg:
             u = aparece(t - tg - .1, .15)
-            self.pildora(c, "GRAFENO", CX + 230, 560 + 1000 * (t > tn + .2), S, u, fnt=F(900, 50), fondo="#7A5A00")
+            self.pildora(c, "GRAFENO", CX + 230, 560, S, u * TI.clamp((tn - t) / .2 + 1) * (t < tn + .2), fnt=F(900, 50), fondo="#7A5A00")
         if t > tn:                                                            # medalla
             ds = t - tn; k = resorte(ds, 7, 10); u = aparece(ds, .1)
-            mx, my = CX, 520
+            mx, my = CX - 40, 410
             c.save(); c.translate(mx, my - 40 * (1 - k)); c.scale(.3 + .7 * k, .3 + .7 * k)
-            c.drawLine(-60, -260, 0, -110, trazo("#2F6BFF", 26, u)); c.drawLine(60, -260, 0, -110, trazo("#E5322D", 26, u))
+            c.drawLine(-50, -175, 0, -110, trazo("#2F6BFF", 26, u)); c.drawLine(50, -175, 0, -110, trazo("#E5322D", 26, u))
             c.drawCircle(0, 0, 135, blur("#FFD23F", .55 * u, 30))
             c.drawCircle(0, 0, 120, skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeRadial((-40, -40), 200, [color("#FFF3B0", u), color("#E8B230", u), color("#A9741A", u)], [0, .55, 1])))
             c.drawCircle(0, 0, 96, trazo("#A9741A", 5, u))
