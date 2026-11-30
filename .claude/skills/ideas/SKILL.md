@@ -40,12 +40,12 @@ Cada ronda reconstruye el estado; lo guardado en `banco.json` es solo el histori
      corregido, cuerpo/sueño cotidiano, reto de números…) y ver qué patrón tiene más «veces su media».
    - **ROBUSTEZ DE LA SEÑAL (usuario, 30-nov: «no basarse solo en los Reels recientes con más interacciones de unas pocas cuentas»):**
      (a) **Cuentas apagadas:** si una cuenta tiene < 6 Reels en los últimos 30 días o su mediana reciente es muy baja (< 500 interacciones), marcarla
-     «apagada» en el archivo de fuentes: no aporta señal de la semana (sí patrones). (b) **Suelo:** ignorar Reels con < 1.000 interacciones salvo que su
-     cuenta tenga una mediana > 300. (c) **Un Reel suelto vale como máximo señal 3.** Sube a 4–5 solo si el TEMA o el PATRÓN lo respaldan ≥ 2 Reels de
+     «apagada» en el archivo de fuentes: no aporta señal de la semana (sí patrones). (b) **Suelo ABSOLUTO (2.ª versión, usuario 30-nov):** solo cuenta como Reel viral el que tiene **≥ 10.000 interacciones** (≥ 5.000 si su cuenta tiene mediana > 1.000).
+     Un «veces su media» alto sobre una mediana < 500 NO es señal por sí solo (la mediana baja lo infla): manda el número absoluto. Al puntuar, limitar «veces su media» a 50×. (c) **Un Reel suelto vale como máximo señal 3.** Sube a 4–5 solo si el TEMA o el PATRÓN lo respaldan ≥ 2 Reels de
      ≥ 2 cuentas distintas, o está EN RACHA con ≥ 10× y la cuenta tiene ≥ 6 Reels en 30 días. (d) **Pasada C, evergreen:** además de los últimos 30 días,
      mirar los últimos 90 (solo `IGCR01, IGCR05, IGCR09`, tramos de 7 días) y quedarse con lo que sigue funcionando semana tras semana: los temas
      atemporales pesan igual que los de la semana. (e) **Fuentes independientes de Instagram** (ver 2b y 3): web, Reddit, Shorts. (f) En el informe, pedir
-     al usuario que añada MÁS competidores en Metricool si hay < 15 cuentas activas.
+     al usuario que añada MÁS competidores en Metricool si hay < 15 cuentas activas. (g) **Fuente general de virales de IA (usuario 30-nov):** Metricool solo ve las cuentas que se le añaden (no hay forma legal de descubrir Reels virales en general: el scraping está prohibido). La mejor fuente general es el FEED del usuario: cuando vea un Reel viral de IA, que lo mande con `/analizar-reel` o añada su cuenta en Metricool → Competidores. Las fichas `reel analizado` valen 4 en la rúbrica. Pedirle en el informe 3–5 cuentas virales de IA nuevas al mes y retirar las que lleven 30 días apagadas.
    - Guardar el top 30 en `ideas/fuentes/competidores-AAAA-MM-DD.md` (tabla cuenta · fecha · interacciones · veces su media · tema · patrón).
    - Si un tema ganador ya es un vídeo nuestro (p. ej. la barba del 17 hizo 48 k en un competidor), es una confirmación: subir el peso de esa
      categoría y fórmula, no repetir el tema.
