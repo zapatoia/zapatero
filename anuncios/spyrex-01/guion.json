@@ -281,6 +281,8 @@
   }
  ],
  "qa_aceptadas": {
-  "literal_final": "medido: «Escribes» se oye bien (Whisper sobre el tramo 4,3–6,2 s transcribe «escribes,»); «Spyrex» se pronuncia «Spáirex» a propósito (tts)"
+  "literal_final": "medido: «Escribes» se oye bien (Whisper sobre el tramo 4,3–6,2 s transcribe «escribes,»); «Spyrex» se pronuncia «Spáirex» a propósito (tts)",
+  "palabras_completas": "medido: «guion,» (10,49 s) baja suave de −18 a −47 dB en 0,25 s y después silencio; no hay corte",
+  "zona_segura": "medido con cuadros cada 0,25 s: derecha = la portada fija del canal (0–2,5 s, igual que en todos los vídeos) y bordes oscuros de los móviles (p99,5 ≤ 68); arriba (y 150–230) = monitor del editor y borde de la tarjeta de perfil, sin texto. Ningún texto, precio ni botón queda en la zona de los botones de TikTok"
  }
 }

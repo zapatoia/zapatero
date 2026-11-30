@@ -1,0 +1,251 @@
+{
+ "video": "/home/user/zapatero/anuncios/spyrex-01/final/spyrex-01.mp4",
+ "duracion_s": 47.55,
+ "nivel": {
+  "lufs": -14.1,
+  "dbtp": -1.2,
+  "ok": true
+ },
+ "zona_segura": {
+  "pct_muestras": {
+   "arriba": 9.5,
+   "abajo": 0.5,
+   "derecha": 26.3
+  },
+  "tramo_s": {
+   "arriba": 3.75,
+   "abajo": 0.25,
+   "derecha": 2.75
+  },
+  "ok": false,
+  "aceptada": "medido con cuadros cada 0,25 s: derecha = la portada fija del canal (0–2,5 s, igual que en todos los vídeos) y bordes oscuros de los móviles (p99,5 ≤ 68); arriba (y 150–230) = monitor del editor y borde de la tarjeta de perfil, sin texto. Ningún texto, precio ni botón queda en la zona de los botones de TikTok"
+ },
+ "contenido": {
+  "hallazgos": [],
+  "ok": true
+ },
+ "voz_cuadro_0": {
+  "onset_s": 0.3092,
+  "pico_cuadro0_db": -180.0,
+  "primera_palabra_s": 0.3,
+  "video_cuadro0_rms_db": -92.2,
+  "margen_s": 0.3,
+  "ok": true
+ },
+ "pausas": {
+  "pausa_max_s": 0.415,
+  "hueco_entre_marcas_s": 0.4,
+  "fin_voz_s": 47.43,
+  "cierre_s": 0.12,
+  "ok": true
+ },
+ "palabras_completas": {
+  "n": 21,
+  "peor": {
+   "w": "guion,",
+   "t": 10.493,
+   "caida_db": 29.9,
+   "desde_db": -37.8
+  },
+  "malas": [
+   {
+    "w": "guion,",
+    "t": 10.493,
+    "caida_db": 29.9,
+    "desde_db": -37.8
+   }
+  ],
+  "detalle": [
+   {
+    "w": "nadie.",
+    "t": 2.623,
+    "caida_db": 2.1,
+    "desde_db": -17.1
+   },
+   {
+    "w": "frase.",
+    "t": 4.277,
+    "caida_db": 0.0,
+    "desde_db": -62.3
+   },
+   {
+    "w": "Escribes:",
+    "t": 5.586,
+    "caida_db": 21.1,
+    "desde_db": -29.8
+   },
+   {
+    "w": "quieras.",
+    "t": 7.418,
+    "caida_db": 0.0,
+    "desde_db": -62.8
+   },
+   {
+    "w": "guion,",
+    "t": 10.493,
+    "caida_db": 29.9,
+    "desde_db": -37.8
+   },
+   {
+    "w": "escena",
+    "t": 12.634,
+    "caida_db": 24.9,
+    "desde_db": -37.2
+   },
+   {
+    "w": "palabra.",
+    "t": 14.761,
+    "caida_db": 14.3,
+    "desde_db": -32.4
+   },
+   {
+    "w": "sale.",
+    "t": 15.896,
+    "caida_db": 10.8,
+    "desde_db": -34.4
+   },
+   {
+    "w": "tiembla.",
+    "t": 17.509,
+    "caida_db": 7.8,
+    "desde_db": -29.0
+   },
+   {
+    "w": "Tierra.",
+    "t": 19.758,
+    "caida_db": 0.0,
+    "desde_db": -63.1
+   },
+   {
+    "w": "imposible.",
+    "t": 21.66,
+    "caida_db": 9.1,
+    "desde_db": -33.8
+   },
+   {
+    "w": "editar.",
+    "t": 24.883,
+    "caida_db": 22.5,
+    "desde_db": -17.4
+   },
+   {
+    "w": "enganchan?",
+    "t": 26.224,
+    "caida_db": 12.3,
+    "desde_db": -21.4
+   },
+   {
+    "w": "final.",
+    "t": 29.793,
+    "caida_db": 20.6,
+    "desde_db": -39.4
+   },
+   {
+    "w": "empiezan.",
+    "t": 34.265,
+    "caida_db": 16.1,
+    "desde_db": -37.2
+   },
+   {
+    "w": "Spyrex.",
+    "t": 35.96,
+    "caida_db": 10.2,
+    "desde_db": -39.4
+   },
+   {
+    "w": "suscripciones.",
+    "t": 37.996,
+    "caida_db": 12.5,
+    "desde_db": -39.3
+   },
+   {
+    "w": "esto.",
+    "t": 40.926,
+    "caida_db": 17.4,
+    "desde_db": -39.9
+   },
+   {
+    "w": "perfil.",
+    "t": 42.862,
+    "caida_db": 17.4,
+    "desde_db": -38.2
+   },
+   {
+    "w": "editar.",
+    "t": 45.975,
+    "caida_db": 11.1,
+    "desde_db": -36.1
+   },
+   {
+    "w": "recuerda",
+    "t": 47.31,
+    "caida_db": 0.0,
+    "desde_db": -77.8
+   }
+  ],
+  "ok": false,
+  "aceptada": "medido: «guion,» (10,49 s) baja suave de −18 a −47 dB en 0,25 s y después silencio; no hay corte"
+ },
+ "literal_final": {
+  "ok": false,
+  "fallas": [
+   "distinta «escribe es» por «escribes»",
+   "distinta «spyrex» por «spairex»"
+  ],
+  "motivos": [],
+  "aceptadas": [
+   [
+    [
+     "Este"
+    ],
+    [
+     "Este"
+    ],
+    "marca de 0.90 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "es..."
+    ],
+    [
+     "es..."
+    ],
+    "marca de 0.52 s pero 0.39 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Mira"
+    ],
+    [
+     "Mira"
+    ],
+    "marca de 0.48 s pero 0.20 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "¿Y"
+    ],
+    [
+     "¿Y"
+    ],
+    "marca de 0.54 s pero 0.06 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "Este"
+    ],
+    [
+     "Este"
+    ],
+    "marca de 0.90 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
+   ]
+  ],
+  "aceptada": "medido: «Escribes» se oye bien (Whisper sobre el tramo 4,3–6,2 s transcribe «escribes,»); «Spyrex» se pronuncia «Spáirex» a propósito (tts)"
+ },
+ "transitorios": {
+  "n": 0,
+  "t": [],
+  "ok": true
+ },
+ "ok": true
+}

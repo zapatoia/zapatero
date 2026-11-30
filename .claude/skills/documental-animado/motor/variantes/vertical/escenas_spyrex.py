@@ -100,14 +100,14 @@ def instalar(V, G):
     def fondo(c, t, a="#121A3C", b="#060A1A", glow=ORO):
         c.drawRect(skia.Rect(-80, -80, W + 80, 2000), skia.Paint(Shader=skia.GradientShader.MakeLinear([(0, 0), (0, 1300)], [color(a), color(b)])))
         g = skia.Paint(AntiAlias=True, Color=color(glow, .10), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 160))
-        c.drawCircle(CX + 220 * math.sin(t * .23), 520 + 80 * math.cos(t * .31), 330, g)
+        c.drawCircle(CX + 90 * math.sin(t * .23), 640 + 60 * math.cos(t * .31), 300, g)
         for k in range(14):                                                  # rejilla muy suave
             c.drawLine(40 + 75 * k, 120, 40 + 75 * k, 1220, trazo("#FFFFFF", 1, .025))
         for k in range(15): c.drawLine(-20, 130 + 75 * k, W + 20, 130 + 75 * k, trazo("#FFFFFF", 1, .025))
         rng = np.random.default_rng(3)
         for k in range(26):                                                  # polvo de luz
-            x0, y0, v = rng.random() * W, rng.random() * 1200, .2 + rng.random() * .5
-            y_ = (y0 - t * 18 * v) % 1250; c.drawCircle(x0, y_, 1.5 + 2 * v, relleno("#FFFFFF", .10 + .25 * v * (.6 + .4 * math.sin(t * 2 + k))))
+            x0, y0, v = 40 + rng.random() * 880, rng.random() * 1000, .2 + rng.random() * .5
+            y_ = 170 + (y0 - t * 18 * v) % 1000; c.drawCircle(x0, y_, 1.5 + 2 * v, relleno("#FFFFFF", .10 + .25 * v * (.6 + .4 * math.sin(t * 2 + k))))
 
     def icono(c, ico, x, y, s, col, a=1.0):
         st = trazo(col, 5 * s, a)
@@ -165,7 +165,7 @@ def instalar(V, G):
             pantalla(c, img, CX, 360, 196, 348, 22)
             texto(c, "● REC", CX + 170, 220, F(800, 24, "JetBrainsMono"), "#FF5A4D", alfa=.0)
         # panel de la línea de tiempo
-        px0, px1, py0, py1 = 70, 970, 600, 1160
+        px0, px1, py0, py1 = 90, 945, 600, 1160
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(px0, py0, px1, py1), 26, 26), relleno("#0B1130", .92))
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(px0, py0, px1, py1), 26, 26), trazo("#2D3A70", 3))
         lab = F(700, 20, "JetBrainsMono")
@@ -187,7 +187,7 @@ def instalar(V, G):
                 c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x, 672, x + wth, 792), 10, 10), trazo("#FFFFFF", 2, .18))
         # onda de la voz (real) alrededor del cabezal
         env = envolvente(self); xc = CX; pps = 210.0
-        for k in range(-60, 61):
+        for k in range(-55, 56):
             x = xc + k * 7.5; tt = t + (x - xc) / pps
             v = float(env[int(tt * 100)]) if 0 <= tt * 100 < len(env) else 0.0
             h_ = 6 + 70 * v; pas = x < xc
@@ -198,20 +198,21 @@ def instalar(V, G):
             if w_["e"] < t - 2.6 or w_["s"] > t + 2.6: continue
             x = xc + (w_["s"] - t) * pps; wd = max(60, (w_["e"] - w_["s"]) * pps)
             act = w_["s"] <= t <= w_["e"] + .05
-            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x, 985, x + wd - 4, 1035), 10, 10), relleno(ORO if act else "#1A2450", .95))
+            rr_ = skia.RRect.MakeRectXY(skia.Rect(x, 985, x + wd - 4, 1035), 10, 10)
+            c.drawRRect(rr_, relleno(ORO if act else "#1A2450", .95))
+            c.save(); c.clipRRect(rr_, True)
             texto(c, w_["w"].strip("¿?¡!.,;:«»\"…"), x + 10, 1010, fw, ORO_T if act else "#C9D3F2", alinear="i")
+            c.restore()
         c.restore()
         # cabezal
-        c.drawLine(xc, 640, xc, 1120, trazo(ORO, 3))
+        c.drawLine(xc, 640, xc, 1045, trazo(ORO, 3))
         c.drawPath(skia.Path.Polygon([(xc - 16, 628), (xc + 16, 628), (xc, 648)], True), relleno(ORO))
-        mm = max(0.0, t); texto(c, f"00:{int(mm):02d}.{int(mm * 10) % 10}", xc, 1110, F(700, 24, "JetBrainsMono"), ORO, tnum=True)
+        mm = max(0.0, t); texto(c, f"00:{int(mm):02d}.{int(mm * 10) % 10}", xc, 1068, F(700, 24, "JetBrainsMono"), ORO, tnum=True)
         # píldora del gancho: 0 cortes
         tc = tw(self, e, s, "cero_word")
         if not cierre and t > tc:
             u = aparece(t - tc, .15); k_ = resorte(t - tc, 9, 12)
-            c.save(); c.translate(CX, 1212); c.scale(.8 + .2 * k_, .8 + .2 * k_)
-            self.pildora(c, "EDITADO A MANO · 0 CORTES", 0, 0, S, u, fnt=F(800, 32), fondo="#FF5A4D", col="#FFFFFF")
-            c.restore()
+            self.pildora(c, "EDITADO A MANO · 0 CORTES", CX, 1118 + 14 * (1 - k_), S, u, fnt=F(800, 30), fondo="#FF5A4D", col="#FFFFFF")
 
     # ---------------------------------------------------------------- 2 · la frase
     def e_prompt(self, c, e, t, S):
@@ -219,7 +220,7 @@ def instalar(V, G):
         te_, tf_, tenv = tw(self, e, s, "escribe_word"), tw(self, e, s, "fin_word"), tw(self, e, s, "enviado_word")
         dt0 = t - e["t0"]; u0 = aparece(dt0, .25); k0 = resorte(dt0, 8, 11)
         c.save(); c.translate(CX, 640); s_ = .92 + .08 * k0; c.scale(s_, s_); c.translate(-CX, -640)
-        x0, x1, y0, y1 = 80, 960, 230, 1090
+        x0, x1, y0, y1 = 95, 945, 230, 1090
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0, y0 + 20, x1, y1 + 20), 34, 34), skia.Paint(AntiAlias=True, Color=color("#000000", .5 * u0), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 30)))
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0, y0, x1, y1), 34, 34), relleno("#101734", u0))
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x0, y0, x1, y1), 34, 34), trazo("#2D3A70", 3, u0))
@@ -308,7 +309,7 @@ def instalar(V, G):
     # ---------------------------------------------------------------- 4 · el muro de vídeos
     def e_muro(self, c, e, t, S):
         s = e["spec"]; fondo(c, t, "#161236", "#07061A", AZUL)
-        cl = s.get("clips", []); xs = [CX - 280, CX + 280, CX]
+        cl = s.get("clips", []); xs = [CX - 250, CX + 250, CX]
         ts_ = [self.ta(q["word"], e) for q in cl]
         orden = sorted(range(len(cl)), key=lambda j: (t > ts_[j], ts_[j]))   # el último que entró, delante
         for j in orden:
@@ -334,7 +335,7 @@ def instalar(V, G):
         s = e["spec"]; fondo(c, t, "#121A3C", "#060A1A", "#FF5A4D")
         for k, it in enumerate(s.get("items", [])):
             tt = self.ta(it["word"], e); y = 330 + 250 * k; u = aparece(t - e["t0"] - .08 * k, .25)
-            c.drawRRect(rrc(CX, y, 860, 200, 32), relleno("#0F1634", .95 * u)); c.drawRRect(rrc(CX, y, 860, 200, 32), trazo("#2D3A70", 3, u))
+            c.drawRRect(rrc(CX, y, 820, 200, 32), relleno("#0F1634", .95 * u)); c.drawRRect(rrc(CX, y, 820, 200, 32), trazo("#2D3A70", 3, u))
             c.drawCircle(CX - 320, y, 62, relleno("#18224A", u)); icono(c, it.get("ico", "cam"), CX - 320, y, 1.35, PAPEL, u)
             uc = TI.clamp((t - tt) / .25)
             if uc > 0:
@@ -362,7 +363,7 @@ def instalar(V, G):
                 uq = resorte(t - tf_ - d, 7, 10) if t > tf_ + d else 0
                 if uq <= 0: continue
                 x = CX + rr * math.cos(an) * uq; y = 600 + rr * .95 * math.sin(an) * uq
-                if not (60 < x < 960 and 140 < y < 1150): continue
+                if not (80 < x < 925 and 190 < y < 1150): continue
                 cl = ORO if q % 3 == 0 else "#C9D3F2"
                 c.drawCircle(x, y - 14, 11, relleno(cl, .9 * TI.clamp(uq))); c.drawRRect(rrc(x, y + 9, 26, 22, 10), relleno(cl, .9 * TI.clamp(uq)))
         # el móvil con el vídeo
@@ -373,9 +374,9 @@ def instalar(V, G):
         # flecha circular del bucle
         if t > tb:
             ub = TI.clamp((t - tb) / .7)
-            arc = skia.Path(); arc.addArc(skia.Rect(-290, -420, 290, 420), -90, 340 * io(ub))
+            arc = skia.Path(); arc.addArc(skia.Rect(-260, -370, 260, 370), -90, 340 * io(ub))
             c.drawPath(arc, trazo(ORO, 12))
-            an = math.radians(-90 + 340 * io(ub)); ax, ay = 290 * math.cos(an), 420 * math.sin(an)
+            an = math.radians(-90 + 340 * io(ub)); ax, ay = 260 * math.cos(an), 370 * math.sin(an)
             c.drawCircle(ax, ay, 16, relleno(ORO))
         c.restore()
         # barra de reproducción
@@ -439,7 +440,7 @@ def instalar(V, G):
         te_, tc, ta_ = (tw(self, e, s, k) for k in ("enlace_word", "comparte_word", "amigo_word"))
         dt0 = t - e["t0"]; u0 = aparece(dt0, .25); k0 = resorte(dt0, 8, 11)
         c.save(); c.translate(CX, 500); c.scale(.9 + .1 * k0, .9 + .1 * k0); c.translate(-CX, -500)
-        c.drawRRect(rrc(CX, 500, 860, 640, 40), relleno("#101734", u0)); c.drawRRect(rrc(CX, 500, 860, 640, 40), trazo("#2D3A70", 3, u0))
+        c.drawRRect(rrc(CX, 500, 820, 640, 40), relleno("#101734", u0)); c.drawRRect(rrc(CX, 500, 820, 640, 40), trazo("#2D3A70", 3, u0))
         c.drawCircle(CX - 290, 320, 86, relleno(ORO, u0))
         c.drawPath(skia.Path.Polygon([(CX - 312, 285), (CX - 312, 355), (CX - 250, 320)], True), relleno(ORO_T, u0))
         texto(c, s.get("handle", "@micanal"), CX - 170, 290, F(800, 46), PAPEL, alinear="i", alfa=u0)
