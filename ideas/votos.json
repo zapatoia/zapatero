@@ -1,16 +1,7 @@
 {
  "_doc": "Votos del usuario sobre ideas (tools/votos.py). Lo lee /ideas Fase 1d.",
  "pendientes": {
-  "1": "¿Por qué tu voz suena rara grabada?",
-  "2": "¿Por qué una canción se te queda pegada?",
-  "3": "¿Por qué te despiertas justo antes de la alarma?",
-  "4": "¿Cuántos veranos te quedan?",
-  "5": "Tu corazón ya ha latido casi mil millones de veces",
-  "6": "¿Cuántos años de tu vida pasarás mirando el móvil?",
-  "7": "¿Por qué el espacio es negro si hay billones de estrellas?",
-  "8": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54",
-  "9": "Tu ojo dominante: el dedo que salta",
-  "10": "¿Por qué comemos 12 uvas en Nochevieja?"
+  "3": "¿Por qué te despiertas justo antes de la alarma?"
  },
  "propuestas": {
   "Aprieta tu uña: ¿qué dice lo que tarda en volver el rosa?": {
@@ -1408,6 +1399,150 @@
    "giro": "Si solo pones la P, un pestillo pequeño sujeta todo el coche. Orden: pedal, freno de mano y luego P.",
    "pasalo": null,
    "pilar": "explorar"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué tu voz suena rara grabada?",
+   "voto": "si",
+   "motivo": "relatable; el gancho debe remarcar la queja, tipo 'uy, qué mal suena mi voz'",
+   "categoria": "cuerpo",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿ESA ES MI VOZ?",
+   "escena": null,
+   "giro": "Tú te oyes también a través de los huesos del cráneo, que hacen la voz más grave; la del audio es la que oyen los demás.",
+   "pasalo": null,
+   "pilar": "cuerpo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué una canción se te queda pegada?",
+   "voto": "si",
+   "motivo": "nos pasa mucho y mucha gente no sabe por qué (el C tampoco le desagrada)",
+   "categoria": "cerebro",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "NO PUEDES SACARLA DE TU CABEZA",
+   "escena": null,
+   "giro": "El cerebro repite el trozo que no ha cerrado; terminar la canción o mascar chicle ayuda a cortarla (estudio de 2015, por verificar).",
+   "pasalo": null,
+   "pilar": "cuerpo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Cuántos veranos te quedan?",
+   "voto": "si",
+   "motivo": "cuenta algo que te gusta y lo que te queda (el C también vale)",
+   "categoria": "tu vida en números",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿CUÁNTOS VERANOS TE QUEDAN?",
+   "escena": null,
+   "giro": "Si tienes 25 años, te quedan unos 58; y veranos con tus amigos de ahora, todos juntos, muchísimos menos. Giro: organiza ese plan este año.",
+   "pasalo": null,
+   "pilar": "vida"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Tu corazón ya ha latido casi mil millones de veces",
+   "voto": "no",
+   "motivo": "ya sabe que el corazón late muchas veces, la cifra no sorprende",
+   "categoria": "tu vida en números",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "TU CORAZÓN YA LLEVA MIL MILLONES",
+   "escena": null,
+   "giro": "Unos 100.000 latidos al día: a los 25 años, unos 900 millones, sin un solo descanso. Giro: mientras ves esto ya ha latido 60 veces más.",
+   "pasalo": null,
+   "pilar": "vida"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Cuántos años de tu vida pasarás mirando el móvil?",
+   "voto": "si",
+   "motivo": "todo el que ve el vídeo está justo mirando el móvil",
+   "categoria": "tu vida en números",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "AÑOS MIRANDO EL MÓVIL",
+   "escena": null,
+   "giro": "Con unas 4 horas al día, en toda una vida suman más de 10 años despierto mirando una pantalla (cifra de uso en España por verificar). Giro: mira tu tiempo de pantalla de hoy.",
+   "pasalo": null,
+   "pilar": "vida"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué el espacio es negro si hay billones de estrellas?",
+   "voto": "meh",
+   "motivo": "no está mal, no de lo mejor",
+   "categoria": "espacio",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ EL CIELO ES NEGRO?",
+   "escena": null,
+   "giro": "Si el universo fuera infinito y eterno, el cielo brillaría entero; es negro porque tiene edad y la luz de lo más lejano aún no ha llegado.",
+   "pasalo": null,
+   "pilar": "escala"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54",
+   "voto": "no",
+   "motivo": "idea y giro flojos",
+   "categoria": "escala imposible",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "LLEGAMOS A MEDIANOCHE",
+   "escena": null,
+   "giro": "Comprimiendo 4.500 millones de años en 24 h, los humanos aparecemos en los últimos 6 segundos, y toda la historia escrita cabe en una décima.",
+   "pasalo": null,
+   "pilar": "escala"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Tu ojo dominante: el dedo que salta",
+   "voto": "no",
+   "motivo": "no le llama, sin motivo claro",
+   "categoria": "pruébalo tú ahora",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "SEÑALA ESTE PUNTO",
+   "escena": null,
+   "giro": "Señala el punto con el dedo y cierra un ojo y luego el otro: con uno el dedo salta. El que no salta es tu ojo dominante (en la mayoría, el derecho).",
+   "pasalo": null,
+   "pilar": "pruebalo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué comemos 12 uvas en Nochevieja?",
+   "voto": "si",
+   "motivo": "curiosidad; mucha gente no sabe por qué lo hace",
+   "categoria": "costumbres",
+   "formula": null,
+   "fuente": "propia",
+   "puntos": null,
+   "gancho": null,
+   "gancho_pantalla": "¿POR QUÉ 12 UVAS?",
+   "escena": null,
+   "giro": "La versión más contada: un excedente de uva en 1909 que los productores vendieron como «uvas de la suerte» (hay una versión anterior de 1880; por verificar).",
+   "pasalo": null,
+   "pilar": "explorar"
   }
  ],
  "gusto": {
@@ -1421,6 +1556,16 @@
     "n": 4,
     "gusto": 0.75,
     "mult": 1.15
+   },
+   "cerebro": {
+    "n": 3,
+    "gusto": 0.67,
+    "mult": 1.1
+   },
+   "tu vida en números": {
+    "n": 3,
+    "gusto": 0.67,
+    "mult": 1.1
    }
   },
   "por_formula": {
@@ -1442,7 +1587,7 @@
   },
   "por_fuente": {
    "propia": {
-    "n": 19,
+    "n": 28,
     "gusto": 0.61,
     "mult": 1.06
    },
@@ -1459,9 +1604,9 @@
   },
   "por_pilar": {
    "pruebalo": {
-    "n": 12,
-    "gusto": 0.42,
-    "mult": 0.95
+    "n": 13,
+    "gusto": 0.38,
+    "mult": 0.93
    },
    "retirado:cotidiano": {
     "n": 5,
@@ -1469,63 +1614,56 @@
     "mult": 0.76
    },
    "cuerpo": {
-    "n": 5,
-    "gusto": 0.8,
-    "mult": 1.18
+    "n": 7,
+    "gusto": 0.86,
+    "mult": 1.21
    },
    "escala": {
-    "n": 9,
-    "gusto": 0.83,
-    "mult": 1.2
+    "n": 11,
+    "gusto": 0.73,
+    "mult": 1.14
+   },
+   "vida": {
+    "n": 4,
+    "gusto": 0.75,
+    "mult": 1.15
    }
   },
   "rubrica": {
-   "n": 35,
+   "n": 44,
    "media_puntos_si": 84.8,
    "media_puntos_no": 88.9,
    "nota": "si la nota media de los «sí» no supera a la de los «no», la rúbrica no acierta con tu gusto"
   },
   "ganchos": {
    "situación": {
-    "mostrado": 3,
-    "elegido": 2,
-    "tasa": 0.67
-   },
-   "pregunta": {
-    "mostrado": 6,
-    "elegido": 2,
-    "tasa": 0.33
-   },
-   "afirmación": {
-    "mostrado": 4,
-    "elegido": 1,
-    "tasa": 0.25
-   },
-   "reto": {
-    "mostrado": 2,
-    "elegido": 1,
+    "mostrado": 8,
+    "elegido": 4,
     "tasa": 0.5
    },
-   "cifra": {
+   "pregunta": {
+    "mostrado": 11,
+    "elegido": 5,
+    "tasa": 0.45
+   },
+   "afirmación": {
+    "mostrado": 6,
+    "elegido": 1,
+    "tasa": 0.17
+   },
+   "reto": {
     "mostrado": 3,
+    "elegido": 1,
+    "tasa": 0.33
+   },
+   "cifra": {
+    "mostrado": 5,
     "elegido": 0,
     "tasa": 0.0
    }
   },
   "gancho_preferido": "situación",
   "motivos_no": [
-   {
-    "titulo": "Te cambias el estómago por dentro cada pocos días",
-    "motivo": "el hook no llama y 'te cambias el estomago' no se entiende"
-   },
-   {
-    "titulo": "El dedo que no puedes levantar",
-    "motivo": "lo del anular es muy tipico, ya se ha dicho mucho"
-   },
-   {
-    "titulo": "Cucarachas: qué hacer si tu casa se llena",
-    "motivo": "ni el hook ni el giro son fuertes"
-   },
    {
     "titulo": "¿Huevo crudo o cocido? Sin romperlo",
     "motivo": "no cumple el criterio cena"
@@ -1561,6 +1699,18 @@
    {
     "titulo": "Estacionas en cuesta: el freno de mano antes de la P",
     "motivo": "solo interesa a conductores; ni siendo conductor se quedaria"
+   },
+   {
+    "titulo": "Tu corazón ya ha latido casi mil millones de veces",
+    "motivo": "ya sabe que el corazón late muchas veces, la cifra no sorprende"
+   },
+   {
+    "titulo": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54",
+    "motivo": "idea y giro flojos"
+   },
+   {
+    "titulo": "Tu ojo dominante: el dedo que salta",
+    "motivo": "no le llama, sin motivo claro"
    }
   ],
   "actualizado": "2026-11-30"
@@ -1611,6 +1761,21 @@
    "fecha": "2026-11-30",
    "texto": "Un 'pruébalo' solo vale si el efecto funciona SIEMPRE y con dibujos 2D en pantalla (bostezos contagiosos no) y no es algo que ya sabe todo el mundo (cosquillas).",
    "votos": 35
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "El gancho de situación tiene que sonar a la reacción real de la persona (queja o sorpresa: «uy, qué mal suena mi voz»), no a una frase neutra.",
+   "votos": 44
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "Gustan mucho las ideas que tocan al espectador en ese mismo momento (estás mirando el móvil) y las costumbres que todo el mundo hace sin saber por qué (12 uvas).",
+   "votos": 44
+  },
+  {
+   "fecha": "2026-11-30",
+   "texto": "Una cifra sobre tu vida tiene que sorprender, no confirmar algo que ya intuyes (que el corazón late mucho no sorprende); mejor si habla de algo que te gusta y se acaba (veranos).",
+   "votos": 44
   }
  ],
  "votos_ganchos": [
@@ -1678,6 +1843,61 @@
     "afirmación",
     "pregunta",
     "reto"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué tu voz suena rara grabada?",
+   "elegido": "situación",
+   "texto": "Te escuchas en un audio de WhatsApp y piensas: ¿de verdad esa es mi voz?",
+   "mostrados": [
+    "situación",
+    "afirmación",
+    "pregunta"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué una canción se te queda pegada?",
+   "elegido": "situación",
+   "texto": "Llevas todo el día con la misma canción en la cabeza y ya no la soportas.",
+   "mostrados": [
+    "situación",
+    "reto",
+    "pregunta"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Cuántos veranos te quedan?",
+   "elegido": "pregunta",
+   "texto": "¿Cuántos veranos te quedan?",
+   "mostrados": [
+    "pregunta",
+    "cifra",
+    "situación"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Cuántos años de tu vida pasarás mirando el móvil?",
+   "elegido": "pregunta",
+   "texto": "¿Cuántos años de tu vida vas a pasar mirando el móvil?",
+   "mostrados": [
+    "pregunta",
+    "situación",
+    "cifra"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "¿Por qué comemos 12 uvas en Nochevieja?",
+   "elegido": "pregunta",
+   "texto": "¿Por qué comemos 12 uvas en Nochevieja?",
+   "mostrados": [
+    "pregunta",
+    "afirmación",
+    "situación"
    ]
   }
  ]

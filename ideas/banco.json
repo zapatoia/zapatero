@@ -317,7 +317,11 @@
    "formula": "por qué",
    "senal": "propia",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "pilar": "cuerpo",
+   "gancho_pantalla": "¿ESA ES MI VOZ?",
+   "voto_usuario": "voto usuario 1-dic: si (relatable; el gancho debe remarcar la queja, tipo 'uy, qué mal suena mi voz')",
+   "gancho_elegido_usuario": "Te escuchas en un audio de WhatsApp y… uy, qué mal suena mi voz. (Remarcar la queja: lo pidió el usuario.)"
   },
   {
    "titulo": "¿Por qué te despiertas justo antes de la alarma?",
@@ -335,7 +339,11 @@
    "formula": "origen",
    "senal": "temporada (publicar finales dic)",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "pilar": "explorar",
+   "gancho_pantalla": "¿POR QUÉ 12 UVAS?",
+   "voto_usuario": "voto usuario 1-dic: si (curiosidad; mucha gente no sabe por qué lo hace)",
+   "gancho_elegido_usuario": "¿Por qué comemos 12 uvas en Nochevieja?"
   },
   {
    "titulo": "¿Por qué se te pone la piel de gallina?",
@@ -362,7 +370,11 @@
    "formula": "por qué",
    "senal": "propia",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "pilar": "cuerpo",
+   "gancho_pantalla": "NO PUEDES SACARLA DE TU CABEZA",
+   "voto_usuario": "voto usuario 1-dic: si (nos pasa mucho y mucha gente no sabe por qué (el C tampoco le desagrada))",
+   "gancho_elegido_usuario": "Llevas todo el día con la misma canción en la cabeza y ya no la soportas."
   },
   {
    "titulo": "¿Por qué das un respingo justo al quedarte dormido?",
@@ -384,7 +396,10 @@
    "formula": "por qué",
    "senal": "Google «por qué» 2025",
    "estado": "reserva",
-   "ronda": "2026-11-28-prueba"
+   "ronda": "2026-11-28-prueba",
+   "pilar": "escala",
+   "gancho_pantalla": "¿POR QUÉ EL CIELO ES NEGRO?",
+   "voto_usuario": "voto usuario 1-dic: meh (no está mal, no de lo mejor)"
   },
   {
    "titulo": "¿Por qué te suenan las tripas?",
@@ -642,6 +657,34 @@
     "por verificar (datos marcados en el giro)"
    ],
    "pilar": "pruebalo"
+  },
+  {
+   "titulo": "¿Cuántos veranos te quedan?",
+   "categoria": "tu vida en números",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01b",
+   "concepto": "Si tienes 25 años, te quedan unos 58; y veranos con tus amigos de ahora, todos juntos, muchísimos menos. Giro: organiza ese plan este año.",
+   "fuentes": [
+    "por verificar"
+   ],
+   "pilar": "vida",
+   "gancho_pantalla": "¿CUÁNTOS VERANOS TE QUEDAN?",
+   "voto_usuario": "voto usuario 1-dic: si (cuenta algo que te gusta y lo que te queda (el C también vale))",
+   "gancho_elegido_usuario": "¿Cuántos veranos te quedan?"
+  },
+  {
+   "titulo": "¿Cuántos años de tu vida pasarás mirando el móvil?",
+   "categoria": "tu vida en números",
+   "estado": "reserva",
+   "ronda": "votacion-2026-12-01b",
+   "concepto": "Con unas 4 horas al día, en toda una vida suman más de 10 años despierto mirando una pantalla (cifra de uso en España por verificar). Giro: mira tu tiempo de pantalla de hoy.",
+   "fuentes": [
+    "por verificar"
+   ],
+   "pilar": "vida",
+   "gancho_pantalla": "AÑOS MIRANDO EL MÓVIL",
+   "voto_usuario": "voto usuario 1-dic: si (todo el que ve el vídeo está justo mirando el móvil)",
+   "gancho_elegido_usuario": "¿Cuántos años de tu vida vas a pasar mirando el móvil?"
   }
  ],
  "descartadas": [
@@ -824,6 +867,21 @@
    "titulo": "Tu móvil no está roto: está lleno de pelusa",
    "motivo": "duplicada de una idea ya votada o contra una regla del usuario (materiales, «qué hacer si»)",
    "ronda": "votacion-2026-12-01"
+  },
+  {
+   "titulo": "Tu corazón ya ha latido casi mil millones de veces",
+   "motivo": "voto del usuario 1-dic: no (ya sabe que el corazón late muchas veces, la cifra no sorprende)",
+   "ronda": "votacion-2026-12-01b"
+  },
+  {
+   "titulo": "Si la historia de la Tierra fuera un día, llegamos a las 23:59:54",
+   "motivo": "voto del usuario 1-dic: no (idea y giro flojos)",
+   "ronda": "votacion-2026-12-01b"
+  },
+  {
+   "titulo": "Tu ojo dominante: el dedo que salta",
+   "motivo": "voto del usuario 1-dic: no (no le llama, sin motivo claro)",
+   "ronda": "votacion-2026-12-01b"
   }
  ],
  "rendimiento": {
