@@ -23,6 +23,12 @@ Pregúntame solo lo que no puedas deducir, con opciones:
 5. ¿Cuántos vídeos al día y a qué horas se lanza la tarea automática? (en zapatero: 07:47 y 12:47, 1 vídeo cada una).
 6. **Privacidad:** esta repo debe ser **PRIVADA** si el kit es de pago o su licencia prohíbe redistribuirlo (léela en la Fase 1). Los MP4 necesitan una URL pública para Metricool: propón una repo pública aparte solo para MP4 (ver Fase 2, `medios`).
 
+## Fase 0b — Conocerme a mí (leer en `zapatoia/zapatero`, antes de la Fase 1)
+Mis preferencias no están solo en el código. Lee, en este orden: `CLAUDE.md`, `docs/PIPELINE_STATE.md`, la sección §7 «reglas del usuario» de
+`.claude/skills/documental-animado/SKILL.md` (todo lo que sea de contenido, voz, textos y revisión; ignora lo que sea del motor de dibujo),
+`docs/AUTOMATIZACION.md` entero, `docs/DISTRIBUCION.md`, y las 3 últimas sesiones de `docs/sessions/`. Escribe en `docs/PREFERENCIAS.md`
+de ESTA repo la lista de mis decisiones que apliquen aquí (con la fecha y de dónde sale cada una). Si dudas de si una aplica, pregúntame.
+
 ## Fase 1 — Estudiar el kit (solo leer, no modificar)
 - Lee su README, su licencia y su estructura. Escribe `docs/KIT.md` con: cómo se instala en Linux (y si hace falta un script), qué comando
   genera un vídeo a partir de una idea, qué entradas pide (guion, idea, plantilla…), dónde deja el MP4, cómo hace la voz y los subtítulos,
@@ -52,6 +58,8 @@ Copia estas piezas (lee cada una ENTERA antes de copiarla) y cambia solo lo que 
 | `docs/AUTOMATIZACION.md` | Guía paso a paso de la tarea diaria | Reescribir el paso 3 (producción) con los comandos del kit |
 | `docs/DISTRIBUCION.md`, `docs/METRICAS_APRENDIZAJE.md` | Cómo publicar y qué métricas pedir | IDs de Metricool |
 | `CLAUDE.md` y `docs/PIPELINE_STATE.md` | Reglas y estado vigente (≤ 15 KB) | Escribirlos nuevos para esta repo |
+| `docs/sessions/` + `docs/automatizacion/` | Historial de sesiones y log diario de la tarea | Carpetas nuevas vacías (mismo formato `AAAA-MM-DD-NN.md`) |
+| Spyrex (`producto/`, `web/`, `anuncios/`, `tools/empaquetar_spyrex.py`) | Mi producto: NO se porta | Nada, salvo que yo lo pida |
 
 Después, `CLAUDE.md` debe decir: al empezar, leer `docs/PIPELINE_STATE.md` y la última sesión (o `/resume-session`); al acabar, `/save-session`.
 
@@ -118,4 +126,6 @@ multiplicadores por pilar/gancho/duración, 1 de cada 2 vídeos prueba UNA varia
 4. `tools/aprendizaje.py registrar` y log del día.
 5. Solo si todo va bien y yo lo digo: crea la tarea diaria (horas de la Fase 0, sesión nueva en cada ejecución, conector de Metricool incluido,
    permiso de push directo a `main`) y apunta su id en `docs/AUTOMATIZACION.md` y en `docs/PIPELINE_STATE.md`.
-6. `/save-session`.
+6. **Inventario final:** compara la lista completa de `.claude/skills/`, `tools/`, `ideas/`, `config/`, `publicaciones/`, `aprendizaje/` y `docs/`
+   de `zapatero` con la de esta repo y dame una tabla: «portado / adaptado / no portado y por qué». No des el trabajo por terminado sin ella.
+7. `/save-session`.
